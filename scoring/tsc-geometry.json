@@ -1,0 +1,90 @@
+{
+  "astra-tsc-1": {
+    "source": "tscircuit.json",
+    "source_sha256": "bd7ecafb0284aba958ae082fe3caa92bad2c28ac38894ea59fb47f3da2bb384f",
+    "segments": 747,
+    "vias": 166,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 1.4210854715202004e-14,
+    "position_discrepancies": {}
+  },
+  "astra-tsc-2": {
+    "source": "solution.json",
+    "source_sha256": "1748dd298ab22418160905ec5a784d46b18a19096cf11aa2856072e120444177",
+    "segments": 775,
+    "vias": 175,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 5.5118121622406804e-08,
+    "position_discrepancies": {}
+  },
+  "claudemax-tsc-1": {
+    "source": "out-tsc/final_tscircuit_export.kicad_pcb",
+    "source_sha256": "d08b9a5e0855436617d55044c306540f0e02f954d4a26f82d6535f79f272bcce",
+    "segments": 2314,
+    "vias": 224,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 0.0,
+    "position_discrepancies": {}
+  },
+  "claudemax-tsc-2": {
+    "source": "work/runs/z3p/tscircuit_export.kicad_pcb",
+    "source_sha256": "8f245a58bfef37456119dc817fa45426f2e491b048bf967b1d2863c8873274b7",
+    "segments": 565,
+    "vias": 61,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 9.999999974752427e-07,
+    "position_discrepancies": {}
+  },
+  "codex-tsc-1": {
+    "source": "attempts/balanced8/five-ground1/route-output-physical.json",
+    "source_sha256": "15e4dd03e62445b77663ac7fe59c0da80d25074bbe607f792e0a36a86f79c706",
+    "segments": 3748,
+    "vias": 205,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 4.2857142545926763e-07,
+    "position_discrepancies": {}
+  },
+  "codex-tsc-2": {
+    "source": "out/autorouter/rest-output.json",
+    "source_sha256": "9fd6991f2cf8c89fc43cb4a685eaba38654f9813242373a45065bb69c08989bb",
+    "segments": 2003,
+    "vias": 321,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 1.4142135537782533e-06,
+    "position_discrepancies": {}
+  },
+  "fable-tsc-1": {
+    "source": "work/d6.json",
+    "source_sha256": "02670199b56a6bf33ebf79cc8cdf72a106617b3791672ab7ee3e832c5b894cf5",
+    "segments": 2387,
+    "vias": 207,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 1.1180339986377053e-06,
+    "position_discrepancies": {}
+  },
+  "fable-tsc-2": {
+    "source": "work/runs/q5/circuit.json",
+    "source_sha256": "09885e14003e062bdb4b8c8987a46db708f0f4cfe8c84f78a93ed9e3967cd24b",
+    "segments": 4931,
+    "vias": 190,
+    "unmatched_source": [],
+    "unmatched_board": [],
+    "movable_components": 77,
+    "max_position_delta_mm": 1.414213561314697e-06,
+    "position_discrepancies": {}
+  }
+}

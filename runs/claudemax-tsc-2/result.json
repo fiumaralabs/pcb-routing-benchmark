@@ -1,0 +1,533 @@
+{
+ "contestant": "claudemax-tsc-2",
+ "tool": "tscircuit 0.0.3350 (@tscircuit/core 0.0.2531, capacity-autorouter 0.0.1178), local autorouter",
+ "final_run": "z3p",
+ "board_mm": [
+  33.0,
+  31.0
+ ],
+ "board_area_mm2": 1023.0,
+ "layers": 6,
+ "footprints": 78,
+ "footprints_bottom": 0,
+ "drc": {
+  "unconnected": 93,
+  "parity": 0,
+  "errors": 29,
+  "warnings": 64,
+  "by_type": {
+   "warning:silk_over_copper": 41,
+   "error:clearance": 27,
+   "warning:silk_overlap": 18,
+   "warning:isolated_copper": 3,
+   "error:shorting_items": 2,
+   "warning:silk_edge_clearance": 1,
+   "warning:hole_to_hole": 1
+  }
+ },
+ "vias": 61,
+ "track_segments": 565,
+ "track_length_mm": 222.7,
+ "rf": {
+  "pad_to_pad_mm": {
+   "LTE J1.1-U3.35": 17.57,
+   "GNSS J10.1-U10.B9": 7.11,
+   "BLE U5.31-L4.1": 3.08,
+   "BLE J2.1-L6.2": 2.77
+  },
+  "copper": {
+   "/Host and flash/RF_MATCH1": {
+    "len": 2.7,
+    "vias": 0,
+    "widths": [
+     0.199
+    ]
+   },
+   "/Host and flash/RF_MATCH2": {
+    "len": 2.89,
+    "vias": 0,
+    "widths": [
+     0.199
+    ]
+   },
+   "/GNSS/GNSS_ANT": {
+    "len": 12.32,
+    "vias": 2,
+    "widths": [
+     0.199
+    ]
+   },
+   "/Host and flash/BLE_UFL": {
+    "len": 7.96,
+    "vias": 0,
+    "widths": [
+     0.199
+    ]
+   },
+   "/Modem and SIM/LTE_ANT": {
+    "len": 18.25,
+    "vias": 0,
+    "widths": [
+     0.199
+    ]
+   },
+   "/Host and flash/HOST_RF": {
+    "len": 3.72,
+    "vias": 0,
+    "widths": [
+     0.199
+    ]
+   }
+  }
+ },
+ "decoupling_median_mm": 5.27,
+ "decoupling_per_cap": {
+  "C31": [
+   1.89,
+   "U5.48",
+   "VDD_HOST_1V8"
+  ],
+  "C34": [
+   3.67,
+   "U5.47",
+   "VDD_HOST_1V8"
+  ],
+  "C80": [
+   10.3,
+   "U8.8",
+   "VDD_HOST_1V8"
+  ],
+  "C8": [
+   17.11,
+   "U1.2",
+   "VIN"
+  ],
+  "C37": [
+   1.86,
+   "U5.33",
+   "/Host and flash/HOST_DECA"
+  ],
+  "C22": [
+   2.41,
+   "U3.24",
+   "MODEM_IO_1V8"
+  ],
+  "C81": [
+   8.32,
+   "U8.8",
+   "VDD_HOST_1V8"
+  ],
+  "C6": [
+   5.88,
+   "U1.4",
+   "VIN"
+  ],
+  "C5": [
+   6.94,
+   "U1.4",
+   "VIN"
+  ],
+  "C43": [
+   2.85,
+   "U10.B1",
+   "VDD_HOST_1V8"
+  ],
+  "C39": [
+   2.05,
+   "U5.33",
+   "/Host and flash/HOST_DECA"
+  ],
+  "C9": [
+   11.06,
+   "U8.8",
+   "VDD_HOST_1V8"
+  ],
+  "C4": [
+   6.32,
+   "U1.4",
+   "VIN"
+  ],
+  "C26": [
+   14.73,
+   "U3.14",
+   "/SIM1_VOUT"
+  ],
+  "C33": [
+   2.48,
+   "U5.47",
+   "VDD_HOST_1V8"
+  ],
+  "C44": [
+   6.87,
+   "U5.30",
+   "/Host and flash/HOST_RESET_IC"
+  ],
+  "C3": [
+   18.36,
+   "U1.2",
+   "VIN"
+  ],
+  "C35": [
+   2.4,
+   "U5.45",
+   "/Host and flash/HOST_DECD"
+  ],
+  "C36": [
+   2.38,
+   "U5.33",
+   "/Host and flash/HOST_DECA"
+  ],
+  "C7": [
+   4.65,
+   "U1.4",
+   "VIN"
+  ],
+  "C32": [
+   2.0,
+   "U5.47",
+   "VDD_HOST_1V8"
+  ],
+  "C30": [
+   1.52,
+   "U10.B1",
+   "VDD_HOST_1V8"
+  ],
+  "C2": [
+   19.99,
+   "U1.2",
+   "VIN"
+  ],
+  "C1": [
+   13.54,
+   "U3.42",
+   "VIN"
+  ]
+ },
+ "router_stages": [
+  "[49.4s] autorouting:end phase 0 9 saved paths",
+  "[78.8s] autorouting:end phase 1 no paths (Saved routes must connect to a PCB port in this phase)",
+  "[210.9s] autorouting:end phase 2 no paths ([",
+  "[249.9s] autorouting:end phase 3 no paths ([",
+  "[290.7s] autorouting:error phase 4 Pipeline9 primary high-density routing failed: B01 failed: No path found for source_net_26; regional fallback failed: Failed to solve 1 nodes, cmn_524. err0: GrowShrinkHighDensityIntraNodeSolver faile"
+ ],
+ "config": {
+  "j20Bottom": true,
+  "routingDisabled": false,
+  "packGap": 0.15,
+  "pours": [
+   "inner1",
+   "inner3",
+   "inner4",
+   "top",
+   "bottom"
+  ],
+  "unbroken": [
+   "inner1",
+   "inner3",
+   "inner4"
+  ],
+  "viaInPad": true,
+  "viaPad": 0.35,
+  "phaseProps": [
+   {
+    "minTraceWidth": 0.199,
+    "minTraceToPadEdgeClearance": 0.15
+   }
+  ],
+  "pourNets": {
+   "inner3": "VIN",
+   "inner4": "VDD_HOST_1V8"
+  },
+  "traceWidth": 0.1,
+  "powerWidth": 0.2
+ },
+ "pack_order": [
+  "U3",
+  "U10",
+  "U5",
+  "U8",
+  "U1",
+  "Q1",
+  "Y1",
+  "J1",
+  "J10",
+  "J2",
+  "C31",
+  "C32",
+  "C33",
+  "C34",
+  "C35",
+  "L3",
+  "C36",
+  "C37",
+  "C39",
+  "FB2",
+  "C30",
+  "L4",
+  "C40",
+  "L5",
+  "C41",
+  "L6",
+  "C42",
+  "C7",
+  "C6",
+  "C5",
+  "C4",
+  "C1",
+  "C22",
+  "C26",
+  "C2",
+  "C3",
+  "L1",
+  "Y2",
+  "C8",
+  "C9",
+  "C43",
+  "C80",
+  "C81",
+  "C44",
+  "R33",
+  "C45",
+  "R34",
+  "R30",
+  "R31",
+  "R32",
+  "R80",
+  "R81",
+  "R66",
+  "R67",
+  "R68",
+  "R69",
+  "R70",
+  "R71",
+  "R72",
+  "R73",
+  "R74",
+  "R75",
+  "R21",
+  "R22",
+  "R23",
+  "C23",
+  "C24",
+  "C25",
+  "R24",
+  "R25",
+  "R26",
+  "C27",
+  "C28",
+  "C29",
+  "R27",
+  "R90",
+  "R91"
+ ],
+ "stage_nets": [
+  [
+   "/Modem and SIM/LTE_ANT",
+   "/GNSS/GNSS_ANT",
+   "/Host and flash/HOST_RF",
+   "/Host and flash/RF_MATCH1",
+   "/Host and flash/RF_MATCH2",
+   "/Host and flash/BLE_UFL"
+  ],
+  [
+   "/Host and flash/HOST_DECA",
+   "/Host and flash/HOST_DECD",
+   "/Host and flash/HOST_DCC",
+   "/Carrier pads/HOST_nRESET",
+   "/Host and flash/HOST_XC1",
+   "/Host and flash/HOST_XC2",
+   "/Host and flash/HOST_RESET_IC",
+   "/Host and flash/HOST_XL1",
+   "/Host and flash/HOST_XL2"
+  ],
+  [
+   "VDD_HOST_1V8"
+  ],
+  [
+   "VIN"
+  ],
+  [
+   "/Power/U1_SW",
+   "MODEM_IO_1V8",
+   "/SIM1_VOUT",
+   "/SIM2_VOUT"
+  ],
+  [
+   "/Host and flash/FLASH_RESET",
+   "/Host and flash/FLASH_CS",
+   "/Host and flash/FLASH_WP",
+   "/Host and flash/FLASH_MISO",
+   "/Host and flash/FLASH_MOSI",
+   "/Host and flash/FLASH_SCK"
+  ],
+  [
+   "/GNSS/GNSS_RESERVED_LINK",
+   "/GNSS/GNSS_F9",
+   "/GNSS/GNSS_HOST_RX",
+   "/GNSS/GNSS_G7",
+   "/GNSS/GNSS_HOST_TX"
+  ],
+  [
+   "/Carrier pads/CARRIER_I2C_SDA",
+   "/SIM1_DET_N",
+   "/Carrier pads/CARRIER_SPI_MISO",
+   "/Carrier pads/CARRIER_SPI_SCK",
+   "/Carrier pads/GPIO0_AIN0",
+   "/Carrier pads/GPIO1_AIN1",
+   "/Carrier pads/CARRIER_SPI_MOSI",
+   "/Carrier pads/GPIO3",
+   "/Carrier pads/GPIO4",
+   "/GPIO5",
+   "/Carrier pads/CARRIER_UART_TX",
+   "/Carrier pads/CARRIER_UART_RX",
+   "/Carrier pads/HOST_SWDIO",
+   "/Carrier pads/HOST_SWDCLK",
+   "/Carrier pads/CARRIER_SPI_CS",
+   "/Carrier pads/GPIO2",
+   "/Carrier pads/CARRIER_I2C_SCL"
+  ],
+  [
+   "/Host and flash/HOST_MODEM_STATUS",
+   "/Host and flash/HOST_MODEM_NETWORK",
+   "/CARRIER_MODEM_DEBUG_TX",
+   "/Modem interface/HOST_MODEM_RESET",
+   "/Host and flash/HOST_MODEM_CTS",
+   "/Host and flash/HOST_MODEM_RTS",
+   "/Modem interface/HOST_MODEM_POWERKEY",
+   "/Host and flash/HOST_MODEM_TX",
+   "/Host and flash/HOST_MODEM_RX",
+   "/MODEM_USB_DP",
+   "/MODEM_USB_DN",
+   "/MODEM_USB_VBUS",
+   "/CARRIER_MODEM_DEBUG_RX"
+  ],
+  [
+   "/Modem and SIM/SIM1_CLK_RAW",
+   "/SIM1_CLK",
+   "/SIM2_CLK",
+   "/SIM2_IO",
+   "/Modem and SIM/MODEM_STATUS",
+   "/Modem and SIM/MODEM_NETWORK",
+   "/Modem and SIM/SIM2_RST_RAW",
+   "/SIM2_RST",
+   "/Modem and SIM/MODEM_DEBUG_RX",
+   "/Modem and SIM/SIM1_RST_RAW",
+   "/SIM1_RST",
+   "/Modem and SIM/MODEM_RTS",
+   "/Modem and SIM/MODEM_CTS",
+   "/Modem and SIM/SIM2_CLK_RAW",
+   "/Modem and SIM/SIM2_IO_RAW",
+   "/Modem and SIM/MODEM_RX",
+   "/SIM1_IO",
+   "/Modem and SIM/MODEM_TX",
+   "/Modem and SIM/SIM1_IO_RAW",
+   "/Modem and SIM/MODEM_nRESET",
+   "/Modem and SIM/MODEM_POWERKEY",
+   "/Modem and SIM/MODEM_DEBUG_TX",
+   "/SIM2_DET"
+  ],
+  [
+   "GND"
+  ]
+ ],
+ "requirements_check": {
+  "footprints_top": 78,
+  "j20_offset_mm": [
+   0.0,
+   0.0
+  ],
+  "j20_rotation": 0,
+  "outline_mm": [
+   33.0,
+   31.0
+  ],
+  "min_courtyard_to_castellation_mm": 0.527,
+  "keep_in_required_mm": 0.5
+ },
+ "wall_clock": {
+  "start": "2026-12-14 12:23",
+  "end": "2026-12-14 14:45",
+  "approx_hours": 2.37
+ },
+ "cost_usd": 0.0,
+ "heypcb_used": false,
+ "frames": {
+  "count": 229,
+  "reconstructed": true
+ },
+ "status": "incomplete: tscircuit autorouter left 93 connections unrouted; 2 router-made shorts",
+ "generated": "2026-12-14 14:31:43",
+ "alternative_not_delivered": {
+  "path": "work/alt_a8/c1.kicad_pcb",
+  "why_not": "200 shorts + 1124 other DRC errors; connected only in ratsnest sense",
+  "unconnected": 3,
+  "parity": 0,
+  "errors": 1324,
+  "warnings": 313,
+  "by_type": {
+   "error:clearance": 499,
+   "error:solder_mask_bridge": 202,
+   "error:shorting_items": 200,
+   "error:hole_clearance": 199,
+   "error:items_not_allowed": 182,
+   "warning:isolated_copper": 115,
+   "warning:hole_to_hole": 101,
+   "warning:silk_over_copper": 55,
+   "error:copper_edge_clearance": 30,
+   "warning:silk_overlap": 29,
+   "error:tracks_crossing": 12,
+   "warning:track_dangling": 11,
+   "warning:via_dangling": 1,
+   "warning:silk_edge_clearance": 1
+  },
+  "vias": 666,
+  "track_segments": 12273,
+  "track_length_mm": 2697.0,
+  "decap_median_mm": 3.55,
+  "rf_copper": {
+   "/Host and flash/RF_MATCH1": {
+    "len": 4.39,
+    "vias": 0,
+    "widths": [
+     0.1
+    ]
+   },
+   "/Host and flash/RF_MATCH2": {
+    "len": 2.1,
+    "vias": 0,
+    "widths": [
+     0.1
+    ]
+   },
+   "/GNSS/GNSS_ANT": {
+    "len": 14.05,
+    "vias": 4,
+    "widths": [
+     0.1
+    ]
+   },
+   "/Host and flash/BLE_UFL": {
+    "len": 20.57,
+    "vias": 6,
+    "widths": [
+     0.1
+    ]
+   },
+   "/Modem and SIM/LTE_ANT": {
+    "len": 22.15,
+    "vias": 4,
+    "widths": [
+     0.1
+    ]
+   },
+   "/Host and flash/HOST_RF": {
+    "len": 20.71,
+    "vias": 4,
+    "widths": [
+     0.1
+    ]
+   }
+  }
+ },
+ "router_runs_total": 212
+}

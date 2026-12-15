@@ -1,0 +1,883 @@
+{
+  "footprints": 78,
+  "top": 78,
+  "bottom": 0,
+  "all_pad_records": 540,
+  "electrical_pads": 441,
+  "verified_pad_records": 540,
+  "named_nets": 126,
+  "dimensions_mm": [
+    33.0,
+    31.0
+  ],
+  "thickness_mm": 1.6,
+  "layers": 6,
+  "area_mm2": 1023,
+  "stackup_matches": true,
+  "project_matches": true,
+  "castellations": 56,
+  "edge_pitch_mm": 1.27,
+  "bottom_lands": 6,
+  "min_courtyard_gap_mm": 0.501,
+  "nearest_courtyard": [
+    "R91",
+    "27"
+  ],
+  "min_copper_pad_gap_mm": 0.676,
+  "nearest_pad": [
+    "R91.1#0",
+    "27"
+  ],
+  "segments": 747,
+  "track_length_mm": 771.399773,
+  "layer_length_mm": {
+    "F.Cu": 328.731389,
+    "In1.Cu": 7.459924,
+    "B.Cu": 254.35686,
+    "In2.Cu": 46.841095,
+    "In3.Cu": 72.5458,
+    "In4.Cu": 61.464706
+  },
+  "min_trace_mm": 0.1,
+  "via_count": 166,
+  "via_sizes_mm": {
+    "0.3/0.15": 159,
+    "0.4/0.2": 7
+  },
+  "pad_center_hits": 37,
+  "drill_hits": 40,
+  "land_overlaps": 43,
+  "vip": [
+    {
+      "location": [
+        112.204,
+        105.27
+      ],
+      "pin": "C31.1",
+      "net": "VDD_HOST_1V8",
+      "center": false,
+      "drill_overlap": false,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.024,
+        106.27
+      ],
+      "pin": "R73.1",
+      "net": "/Host and flash/HOST_MODEM_NETWORK",
+      "center": false,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        108.275,
+        91.45
+      ],
+      "pin": "U10.B1",
+      "net": "VDD_HOST_1V8",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        108.449,
+        88.545
+      ],
+      "pin": "U10.H1",
+      "net": "/GNSS/GNSS_HOST_TX",
+      "center": false,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        106.243,
+        106.485
+      ],
+      "pin": "C26.2",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        106.2365,
+        96.0325
+      ],
+      "pin": "R70.1",
+      "net": "/Host and flash/HOST_MODEM_RTS",
+      "center": false,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.6615,
+        108.1575
+      ],
+      "pin": "U8.6",
+      "net": "/Host and flash/FLASH_SCK",
+      "center": false,
+      "drill_overlap": false,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        110.15,
+        111.6
+      ],
+      "pin": "U8.9",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.6,
+        110.15
+      ],
+      "pin": "U8.9",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.6,
+        111.6
+      ],
+      "pin": "U8.9",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        110.15,
+        110.15
+      ],
+      "pin": "U8.9",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        109.724,
+        103.67
+      ],
+      "pin": "U5.3",
+      "net": "/Carrier pads/CARRIER_SPI_MISO",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        110.524,
+        103.97
+      ],
+      "pin": "U5.5",
+      "net": "/Carrier pads/GPIO0_AIN0",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.324,
+        103.97
+      ],
+      "pin": "U5.7",
+      "net": "/GNSS/GNSS_HOST_TX",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.724,
+        103.62
+      ],
+      "pin": "U5.8",
+      "net": "/GNSS/GNSS_HOST_RX",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        112.924,
+        103.97
+      ],
+      "pin": "U5.11",
+      "net": "/Host and flash/HOST_MODEM_STATUS",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        113.374,
+        104.02
+      ],
+      "pin": "U5.12",
+      "net": "/Host and flash/HOST_MODEM_NETWORK",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.2115,
+        100.0075
+      ],
+      "pin": "U5.16",
+      "net": "/Modem interface/HOST_MODEM_RESET",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.0865,
+        100.4575
+      ],
+      "pin": "U5.17",
+      "net": "/Host and flash/FLASH_SCK",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        113.7115,
+        100.8325
+      ],
+      "pin": "U5.18",
+      "net": "/GPIO5",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.0615,
+        101.2325
+      ],
+      "pin": "U5.19",
+      "net": "/Host and flash/FLASH_MOSI",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.3615,
+        101.6575
+      ],
+      "pin": "U5.20",
+      "net": "/Host and flash/FLASH_MISO",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.0615,
+        102.0325
+      ],
+      "pin": "U5.21",
+      "net": "/Host and flash/FLASH_CS",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.3615,
+        102.4575
+      ],
+      "pin": "U5.22",
+      "net": "VDD_HOST_1V8",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        114.0615,
+        102.8325
+      ],
+      "pin": "U5.23",
+      "net": "/Carrier pads/CARRIER_UART_TX",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        112.924,
+        98.095
+      ],
+      "pin": "U5.26",
+      "net": "/Carrier pads/HOST_SWDCLK",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        112.544,
+        97.815
+      ],
+      "pin": "U5.27",
+      "net": "/Carrier pads/CARRIER_SPI_CS",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        112.124,
+        98.37
+      ],
+      "pin": "U5.28",
+      "net": "/SIM1_DET_N",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.349,
+        98.095
+      ],
+      "pin": "U5.30",
+      "net": "/Host and flash/HOST_RESET_IC",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        110.124,
+        98.395
+      ],
+      "pin": "U5.33",
+      "net": "/Host and flash/HOST_DECA",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        108.4865,
+        102.8325
+      ],
+      "pin": "U5.38",
+      "net": "/Host and flash/HOST_MODEM_RX",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        108.1865,
+        102.0325
+      ],
+      "pin": "U5.40",
+      "net": "/Carrier pads/CARRIER_I2C_SDA",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        108.4865,
+        101.6325
+      ],
+      "pin": "U5.41",
+      "net": "/Host and flash/HOST_MODEM_RTS",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        108.1865,
+        101.2325
+      ],
+      "pin": "U5.42",
+      "net": "/Host and flash/HOST_MODEM_CTS",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.6,
+        100.0
+      ],
+      "pin": "U5.49",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        110.15,
+        101.45
+      ],
+      "pin": "U5.49",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.6,
+        101.45
+      ],
+      "pin": "U5.49",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        106.4865,
+        105.2075
+      ],
+      "pin": "R69.1",
+      "net": "/Host and flash/HOST_MODEM_RX",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        96.825,
+        113.3
+      ],
+      "pin": "R23.1",
+      "net": "/Modem and SIM/SIM1_IO_RAW",
+      "center": false,
+      "drill_overlap": false,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        111.667,
+        105.8685
+      ],
+      "pin": "Q1.4",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        99.9,
+        109.55
+      ],
+      "pin": "U3.10",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        88.675,
+        98.325
+      ],
+      "pin": "U3.36",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    },
+    {
+      "location": [
+        95.589,
+        112.409
+      ],
+      "pin": "C24.2",
+      "net": "GND",
+      "center": true,
+      "drill_overlap": true,
+      "layer": "F.Cu"
+    }
+  ],
+  "rf": {
+    "LTE_ANT": {
+      "total_mm": 2.3875,
+      "main_mm": 2.3875,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 605,
+      "reference_hits": 605
+    },
+    "GNSS_ANT": {
+      "total_mm": 1.35,
+      "main_mm": 1.35,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 345,
+      "reference_hits": 345
+    },
+    "HOST_RF": {
+      "total_mm": 1.554074,
+      "main_mm": 1.554074,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 420,
+      "reference_hits": 420
+    },
+    "RF_MATCH1": {
+      "total_mm": 1.711244,
+      "main_mm": 0.8375,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 450,
+      "reference_hits": 450
+    },
+    "RF_MATCH2": {
+      "total_mm": 1.675,
+      "main_mm": 0.825,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 435,
+      "reference_hits": 435
+    },
+    "BLE_UFL": {
+      "total_mm": 2.103033,
+      "main_mm": 1.225,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 550,
+      "reference_hits": 550
+    }
+  },
+  "rf_main_sum_mm": 8.179074,
+  "rf_all_mm": 10.780851,
+  "rf_reference_full": true,
+  "nets_mm": {
+    "BLE_UFL": 2.103033,
+    "CARRIER_I2C_SCL": 20.245637,
+    "CARRIER_I2C_SDA": 22.44221,
+    "CARRIER_MODEM_DEBUG_RX": 3.443808,
+    "CARRIER_MODEM_DEBUG_TX": 3.837006,
+    "CARRIER_SPI_CS": 5.302986,
+    "CARRIER_SPI_MISO": 16.072771,
+    "CARRIER_SPI_MOSI": 16.832464,
+    "CARRIER_SPI_SCK": 15.242136,
+    "CARRIER_UART_RX": 2.506371,
+    "CARRIER_UART_TX": 1.919975,
+    "FLASH_CS": 15.984241,
+    "FLASH_MISO": 14.716043,
+    "FLASH_MOSI": 8.317336,
+    "FLASH_RESET": 4.931981,
+    "FLASH_SCK": 10.72726,
+    "FLASH_WP": 3.711701,
+    "GND": 24.228809,
+    "GNSS_ANT": 1.35,
+    "GNSS_F9": 2.997487,
+    "GNSS_G7": 2.436396,
+    "GNSS_HOST_RX": 16.833631,
+    "GNSS_HOST_TX": 16.807285,
+    "GNSS_RESERVED_LINK": 0.5,
+    "GPIO0_AIN0": 14.747897,
+    "GPIO1_AIN1": 18.171246,
+    "GPIO2": 6.343377,
+    "GPIO3": 1.992462,
+    "GPIO4": 2.472056,
+    "GPIO5": 32.484977,
+    "HOST_DCC": 1.857107,
+    "HOST_DECA": 15.005687,
+    "HOST_DECD": 3.821016,
+    "HOST_MODEM_CTS": 9.22193,
+    "HOST_MODEM_NETWORK": 2.864949,
+    "HOST_MODEM_POWERKEY": 14.009626,
+    "HOST_MODEM_RESET": 13.376829,
+    "HOST_MODEM_RTS": 7.349138,
+    "HOST_MODEM_RX": 4.053122,
+    "HOST_MODEM_STATUS": 14.251093,
+    "HOST_MODEM_TX": 2.393503,
+    "HOST_RESET_IC": 4.760229,
+    "HOST_RF": 1.554074,
+    "HOST_SWDCLK": 3.453122,
+    "HOST_SWDIO": 2.525,
+    "HOST_XC1": 2.925305,
+    "HOST_XC2": 1.544975,
+    "HOST_XL1": 2.434924,
+    "HOST_XL2": 2.434924,
+    "HOST_nRESET": 5.531676,
+    "LTE_ANT": 2.3875,
+    "MODEM_CTS": 3.142462,
+    "MODEM_DEBUG_RX": 4.262742,
+    "MODEM_DEBUG_TX": 6.731371,
+    "MODEM_IO_1V8": 11.695584,
+    "MODEM_NETWORK": 13.424874,
+    "MODEM_POWERKEY": 17.721804,
+    "MODEM_RTS": 6.204773,
+    "MODEM_RX": 1.531066,
+    "MODEM_STATUS": 5.914823,
+    "MODEM_TX": 4.564214,
+    "MODEM_USB_DN": 13.759798,
+    "MODEM_USB_DP": 13.987615,
+    "MODEM_USB_VBUS": 13.724443,
+    "MODEM_nRESET": 8.133148,
+    "RF_MATCH1": 1.711244,
+    "RF_MATCH2": 1.675,
+    "SIM1_CLK": 6.058452,
+    "SIM1_CLK_RAW": 4.678427,
+    "SIM1_DET_N": 30.417798,
+    "SIM1_IO": 3.919544,
+    "SIM1_IO_RAW": 6.089392,
+    "SIM1_RST": 5.67665,
+    "SIM1_RST_RAW": 7.383452,
+    "SIM1_VOUT": 21.077796,
+    "SIM2_CLK": 2.766421,
+    "SIM2_CLK_RAW": 11.278427,
+    "SIM2_DET": 21.164214,
+    "SIM2_IO": 2.732107,
+    "SIM2_IO_RAW": 9.79528,
+    "SIM2_RST": 2.745711,
+    "SIM2_RST_RAW": 12.081245,
+    "SIM2_VOUT": 12.699264,
+    "U1_SW": 1.151777,
+    "VDD_HOST_1V8": 29.491798,
+    "VIN": 24.548753
+  },
+  "zones": {
+    "F.Cu": {
+      "net": "GND",
+      "polygons": 14,
+      "area_mm2": 672.246
+    },
+    "B.Cu": {
+      "net": "GND",
+      "polygons": 4,
+      "area_mm2": 796.125
+    },
+    "In1.Cu": {
+      "net": "GND",
+      "polygons": 1,
+      "area_mm2": 927.567
+    },
+    "In2.Cu": {
+      "net": "VIN",
+      "polygons": 1,
+      "area_mm2": 884.157
+    },
+    "In3.Cu": {
+      "net": "VDD_HOST_1V8",
+      "polygons": 1,
+      "area_mm2": 880.063
+    },
+    "In4.Cu": {
+      "net": "GND",
+      "polygons": 1,
+      "area_mm2": 907.122
+    }
+  },
+  "decoupling": {
+    "C31": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U5.10",
+      "mm": 1.1055,
+      "target": "U5.10",
+      "target_mm": 1.1055
+    },
+    "C34": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U5.48",
+      "mm": 1.995269,
+      "target": "U5.48",
+      "target_mm": 1.995269
+    },
+    "C80": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U10.B1",
+      "mm": 2.012251,
+      "target": "U10.B1",
+      "target_mm": 2.012251
+    },
+    "C8": {
+      "net": "VIN",
+      "nearest": "U1.4",
+      "mm": 1.240939,
+      "target": "U1.4",
+      "target_mm": 1.240939
+    },
+    "C37": {
+      "net": "/Host and flash/HOST_DECA",
+      "nearest": "U5.33",
+      "mm": 2.589598,
+      "target": "U5.33",
+      "target_mm": 2.589598
+    },
+    "C22": {
+      "net": "MODEM_IO_1V8",
+      "nearest": "U3.24",
+      "mm": 6.961,
+      "target": "U3.24",
+      "target_mm": 6.961
+    },
+    "C81": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U10.J4",
+      "mm": 1.028,
+      "target": "U10.J4",
+      "target_mm": 1.028
+    },
+    "C6": {
+      "net": "VIN",
+      "nearest": "U3.43",
+      "mm": 1.608772,
+      "target": "U3.43",
+      "target_mm": 1.608772
+    },
+    "C5": {
+      "net": "VIN",
+      "nearest": "U3.42",
+      "mm": 1.608772,
+      "target": "U3.42",
+      "target_mm": 1.608772
+    },
+    "C43": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U8.8",
+      "mm": 2.07,
+      "target": "U8.8",
+      "target_mm": 2.07
+    },
+    "C39": {
+      "net": "/Host and flash/HOST_DECA",
+      "nearest": "U5.43",
+      "mm": 3.046904,
+      "target": "U5.43",
+      "target_mm": 3.046904
+    },
+    "C9": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U1.6",
+      "mm": 1.240939,
+      "target": "U1.6",
+      "target_mm": 1.240939
+    },
+    "C4": {
+      "net": "VIN",
+      "nearest": "U3.42",
+      "mm": 1.642804,
+      "target": "U3.42",
+      "target_mm": 1.642804
+    },
+    "C26": {
+      "net": "/SIM1_VOUT",
+      "nearest": "U3.14",
+      "mm": 1.468,
+      "target": "U3.14",
+      "target_mm": 1.468
+    },
+    "C33": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U5.36",
+      "mm": 2.549126,
+      "target": "U5.36",
+      "target_mm": 2.549126
+    },
+    "C3": {
+      "net": "VIN",
+      "nearest": "U3.43",
+      "mm": 3.728204,
+      "target": "U3.43",
+      "target_mm": 3.728204
+    },
+    "C35": {
+      "net": "/Host and flash/HOST_DECD",
+      "nearest": "U5.45",
+      "mm": 3.019665,
+      "target": "U5.45",
+      "target_mm": 3.019665
+    },
+    "C36": {
+      "net": "/Host and flash/HOST_DECA",
+      "nearest": "U5.43",
+      "mm": 2.632531,
+      "target": "U5.43",
+      "target_mm": 2.632531
+    },
+    "C7": {
+      "net": "VIN",
+      "nearest": "U3.42",
+      "mm": 2.104704,
+      "target": "U3.42",
+      "target_mm": 2.104704
+    },
+    "C32": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U5.10",
+      "mm": 1.911352,
+      "target": "U5.22",
+      "target_mm": 2.673
+    },
+    "C30": {
+      "net": "VDD_HOST_1V8",
+      "nearest": "U5.36",
+      "mm": 3.29792,
+      "target": "U5.48",
+      "target_mm": 3.759522
+    },
+    "C2": {
+      "net": "VIN",
+      "nearest": "U3.42",
+      "mm": 3.587013,
+      "target": "U3.42",
+      "target_mm": 3.587013
+    },
+    "C1": {
+      "net": "VIN",
+      "nearest": "U3.43",
+      "mm": 2.199069,
+      "target": "U3.43",
+      "target_mm": 2.199069
+    }
+  },
+  "decoupling_count": 23,
+  "decoupling_target_median_mm": 2.104704,
+  "nearest_ic_median_mm": 2.07,
+  "all_cap_ic_median_mm": 2.087352,
+  "unrouted": 0,
+  "solver_jobs": {
+    "@tscircuit/krt-wasm": 143,
+    "@tscircuit/fanout-solver": 35,
+    "@tscircuit/core ViaStitchSolver": 31
+  }
+}

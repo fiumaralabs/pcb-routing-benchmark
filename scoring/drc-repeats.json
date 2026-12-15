@@ -1,0 +1,174 @@
+{
+  "claudemax-tsc-2": [
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 93,
+      "errors": 24,
+      "warnings": 64,
+      "errors_by_type": {
+        "clearance": 21,
+        "shorting_items": 3
+      },
+      "warnings_by_type": {
+        "isolated_copper": 3,
+        "silk_edge_clearance": 1,
+        "hole_to_hole": 1,
+        "silk_overlap": 18,
+        "silk_over_copper": 41
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 93,
+      "errors": 24,
+      "warnings": 64,
+      "errors_by_type": {
+        "clearance": 21,
+        "shorting_items": 3
+      },
+      "warnings_by_type": {
+        "isolated_copper": 3,
+        "silk_edge_clearance": 1,
+        "hole_to_hole": 1,
+        "silk_overlap": 18,
+        "silk_over_copper": 41
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 93,
+      "errors": 27,
+      "warnings": 64,
+      "errors_by_type": {
+        "clearance": 25,
+        "shorting_items": 2
+      },
+      "warnings_by_type": {
+        "isolated_copper": 3,
+        "silk_edge_clearance": 1,
+        "hole_to_hole": 1,
+        "silk_overlap": 18,
+        "silk_over_copper": 41
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 93,
+      "errors": 24,
+      "warnings": 64,
+      "errors_by_type": {
+        "clearance": 21,
+        "shorting_items": 3
+      },
+      "warnings_by_type": {
+        "isolated_copper": 3,
+        "silk_edge_clearance": 1,
+        "hole_to_hole": 1,
+        "silk_overlap": 18,
+        "silk_over_copper": 41
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    }
+  ],
+  "fable-tsc-1": [
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 0,
+      "errors": 81,
+      "warnings": 76,
+      "errors_by_type": {
+        "items_not_allowed": 13,
+        "clearance": 58,
+        "copper_edge_clearance": 6,
+        "track_width": 4
+      },
+      "warnings_by_type": {
+        "silk_edge_clearance": 1,
+        "silk_overlap": 25,
+        "silk_over_copper": 50
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 0,
+      "errors": 84,
+      "warnings": 76,
+      "errors_by_type": {
+        "items_not_allowed": 13,
+        "clearance": 61,
+        "copper_edge_clearance": 6,
+        "track_width": 4
+      },
+      "warnings_by_type": {
+        "silk_edge_clearance": 1,
+        "silk_overlap": 25,
+        "silk_over_copper": 50
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 0,
+      "errors": 81,
+      "warnings": 76,
+      "errors_by_type": {
+        "items_not_allowed": 13,
+        "clearance": 58,
+        "copper_edge_clearance": 6,
+        "track_width": 4
+      },
+      "warnings_by_type": {
+        "silk_edge_clearance": 1,
+        "silk_overlap": 25,
+        "silk_over_copper": 50
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 0,
+      "errors": 79,
+      "warnings": 76,
+      "errors_by_type": {
+        "items_not_allowed": 13,
+        "clearance": 56,
+        "copper_edge_clearance": 6,
+        "track_width": 4
+      },
+      "warnings_by_type": {
+        "silk_edge_clearance": 1,
+        "silk_overlap": 25,
+        "silk_over_copper": 50
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    }
+  ]
+}

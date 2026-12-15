@@ -1,0 +1,12 @@
+(footprint "Murata_LQM18PN2R2MGHD_land"
+  (version 20240108) (generator "fiumaralabs") (layer "F.Cu")
+  (descr "Candidate untested; Murata JELF243B_0047H-01 section 12.1; assembly review required")
+  (tags "Murata passive candidate")
+  (property "Reference" "REF**" (at 0 -1.4) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "Murata_LQM18PN2R2MGHD_land" (at 0 1.4) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr smd)
+  (fp_rect (start -0.8 -0.4) (end 0.8 0.4) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+  (fp_rect (start -1.3 -0.7) (end 1.3 0.7) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd rect (at -0.675 0) (size 0.65 0.7) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "2" smd rect (at 0.675 0) (size 0.65 0.7) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

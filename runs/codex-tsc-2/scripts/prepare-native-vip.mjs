@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import {AutoroutingPipelineSolver} from '@tscircuit/capacity-autorouter';
+const src=process.argv[2],dest=process.argv[3];
+const input=JSON.parse(fs.readFileSync(`attempts/${src}/rest-input.json`));input.allowViaInPad=true;
+const solver=new AutoroutingPipelineSolver(input);
+while(!solver.viaInPadTerminalSolver?.solved&&!solver.failed)solver.step();
+if(solver.failed)throw Error(solver.error);
+const native=solver.viaInPadTerminalSolver;
+fs.mkdirSync(`attempts/${dest}`,{recursive:true});fs.copyFileSync(`attempts/${src}/placement.json`,`attempts/${dest}/placement.json`);
+fs.writeFileSync(`attempts/${dest}/rest-input.json`,JSON.stringify(native.getOutputSimpleRouteJson()));
+fs.writeFileSync(`attempts/${dest}/via-in-pad-terminals.json`,JSON.stringify(native.viaInPadTerminals));
+console.log('Native via-in-pad offers',native.viaInPadTerminals.length);

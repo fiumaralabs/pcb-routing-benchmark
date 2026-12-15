@@ -1,0 +1,471 @@
+{
+ "placement": {
+  "footprints": 78,
+  "top": 78,
+  "bottom": 0,
+  "dnp": 13,
+  "pad_records_matched": 540,
+  "castellations": 56,
+  "bottom_ground_lands": 6,
+  "pitch_mm": 1.27,
+  "min_courtyard_to_castellation_mm": 0.54,
+  "minimum_courtyard_gap_mm": 0.03,
+  "visible_reference_fields_on_silkscreen": 13,
+  "keepouts_checked": [
+   "J1",
+   "J10",
+   "J2"
+  ]
+ },
+ "routing": {
+  "vias": 175,
+  "via_diameter_mm": 0.3,
+  "drill_mm": 0.15,
+  "ground_vias": 68,
+  "stitching_vias": 30,
+  "track_length_mm": 892.953589,
+  "segments": 775,
+  "width_min_mm": 0.1,
+  "width_max_mm": 0.5,
+  "layer_details": {
+   "F.Cu": {
+    "zone": "GND",
+    "clearance_mm": 0.15,
+    "filled_polygons": 8,
+    "segments": 476,
+    "length_mm": 329.8514
+   },
+   "In1.Cu": {
+    "zone": "GND",
+    "clearance_mm": 0.13,
+    "filled_polygons": 1,
+    "segments": 0,
+    "length_mm": 0
+   },
+   "In2.Cu": {
+    "zone": "VIN",
+    "clearance_mm": 0.13,
+    "filled_polygons": 1,
+    "segments": 98,
+    "length_mm": 163.671992
+   },
+   "In3.Cu": {
+    "zone": "VDD_HOST_1V8",
+    "clearance_mm": 0.13,
+    "filled_polygons": 2,
+    "segments": 46,
+    "length_mm": 93.550023
+   },
+   "In4.Cu": {
+    "zone": "GND",
+    "clearance_mm": 0.13,
+    "filled_polygons": 2,
+    "segments": 39,
+    "length_mm": 94.965721
+   },
+   "B.Cu": {
+    "zone": "GND",
+    "clearance_mm": 0.13,
+    "filled_polygons": 5,
+    "segments": 116,
+    "length_mm": 210.914453
+   }
+  },
+  "export_match": true,
+  "crystals": {
+   "/Host and flash/HOST_XL1": {
+    "len": 2.275,
+    "nv": 0,
+    "seg": 1,
+    "turn": 0
+   },
+   "/Host and flash/HOST_XL2": {
+    "len": 3.672056,
+    "nv": 0,
+    "seg": 4,
+    "turn": 3
+   },
+   "/Host and flash/HOST_XC2": {
+    "len": 2.380635,
+    "nv": 0,
+    "seg": 2,
+    "turn": 1
+   },
+   "/Host and flash/HOST_XC1": {
+    "len": 3.841726,
+    "nv": 0,
+    "seg": 9,
+    "turn": 8
+   }
+  },
+  "switch_node_mm": 1.175,
+  "drills_overlapping_smd_pads": 0,
+  "closest_drill_to_pad_mm": 0.065,
+  "adjacent_annuli": [
+   {
+    "net": "/Carrier pads/CARRIER_SPI_SCK",
+    "x": 10.26,
+    "y": -4.1,
+    "pad": "U5.4:19",
+    "edge_distance_mm": 0.1435,
+    "drill_margin_mm": 0.0685,
+    "annulus_margin_mm": -0.0065
+   },
+   {
+    "net": "/Carrier pads/GPIO1_AIN1",
+    "x": 11.06,
+    "y": -4.1,
+    "pad": "U5.6:21",
+    "edge_distance_mm": 0.1435,
+    "drill_margin_mm": 0.0685,
+    "annulus_margin_mm": -0.0065
+   },
+   {
+    "net": "/GNSS/GNSS_HOST_RX",
+    "x": 11.86,
+    "y": -4.1,
+    "pad": "U5.8:23",
+    "edge_distance_mm": 0.1435,
+    "drill_margin_mm": 0.0685,
+    "annulus_margin_mm": -0.0065
+   },
+   {
+    "net": "VDD_HOST_1V8",
+    "x": 12.66,
+    "y": -4.1,
+    "pad": "U5.10:25",
+    "edge_distance_mm": 0.1435,
+    "drill_margin_mm": 0.0685,
+    "annulus_margin_mm": -0.0065
+   },
+   {
+    "net": "/Host and flash/FLASH_WP",
+    "x": 13.85,
+    "y": -10.35,
+    "pad": "U8.3:6",
+    "edge_distance_mm": 0.1485,
+    "drill_margin_mm": 0.0735,
+    "annulus_margin_mm": -0.0015
+   },
+   {
+    "net": "/Host and flash/HOST_MODEM_STATUS",
+    "x": 7.6,
+    "y": 8.06,
+    "pad": "R72.1:2",
+    "edge_distance_mm": 0.14,
+    "drill_margin_mm": 0.065,
+    "annulus_margin_mm": -0.01
+   }
+  ],
+  "bends_by_router_trace": {
+   "len": 892.95359,
+   "nv": 175,
+   "seg": 775,
+   "corner": 494,
+   "acute": 0,
+   "right": 0,
+   "tiny": 68,
+   "large": 161
+  }
+ },
+ "rf": {
+  "nets": {
+   "/Modem and SIM/LTE_ANT": {
+    "length_mm": 2.45,
+    "layer": "F.Cu",
+    "width_mm": 0.199,
+    "vias": 0,
+    "reference": {
+     "plane": "In1.Cu",
+     "net": "GND",
+     "samples": 372,
+     "outside": 0
+    }
+   },
+   "/GNSS/GNSS_ANT": {
+    "length_mm": 2.26066,
+    "layer": "F.Cu",
+    "width_mm": 0.199,
+    "vias": 0,
+    "reference": {
+     "plane": "In1.Cu",
+     "net": "GND",
+     "samples": 360,
+     "outside": 0
+    }
+   },
+   "/Host and flash/HOST_RF": {
+    "length_mm": 1.65,
+    "layer": "F.Cu",
+    "width_mm": 0.199,
+    "vias": 0,
+    "reference": {
+     "plane": "In1.Cu",
+     "net": "GND",
+     "samples": 252,
+     "outside": 0
+    }
+   },
+   "/Host and flash/RF_MATCH1": {
+    "length_mm": 1.775,
+    "layer": "F.Cu",
+    "width_mm": 0.199,
+    "vias": 0,
+    "reference": {
+     "plane": "In1.Cu",
+     "net": "GND",
+     "samples": 273,
+     "outside": 0
+    }
+   },
+   "/Host and flash/RF_MATCH2": {
+    "length_mm": 1.8,
+    "layer": "F.Cu",
+    "width_mm": 0.199,
+    "vias": 0,
+    "reference": {
+     "plane": "In1.Cu",
+     "net": "GND",
+     "samples": 276,
+     "outside": 0
+    }
+   },
+   "/Host and flash/BLE_UFL": {
+    "length_mm": 2.2,
+    "layer": "F.Cu",
+    "width_mm": 0.199,
+    "vias": 0,
+    "reference": {
+     "plane": "In1.Cu",
+     "net": "GND",
+     "samples": 336,
+     "outside": 0
+    }
+   }
+  },
+  "all_rf_length_mm": 12.13566,
+  "vias": 0,
+  "gap_mm": 0.15,
+  "series_2_4ghz_length_mm": 4.725,
+  "sample_count": 1869,
+  "sample_misses": 0,
+  "shield_to_ground_via": [
+   {
+    "pad": "J1.2:4",
+    "mm": 0.8168
+   },
+   {
+    "pad": "J1.2:5",
+    "mm": 0.675
+   },
+   {
+    "pad": "J2.2:4",
+    "mm": 0.59
+   },
+   {
+    "pad": "J2.2:5",
+    "mm": 0.656
+   },
+   {
+    "pad": "J10.2:4",
+    "mm": 0.39118
+   },
+   {
+    "pad": "J10.2:5",
+    "mm": 0.77882
+   }
+  ]
+ },
+ "usb": {
+  "/MODEM_USB_DP": {
+   "length_mm": 11.249443,
+   "vias": 1,
+   "back_reference": {
+    "plane": "In4.Cu",
+    "net": "GND",
+    "samples": 1593,
+    "outside": 120
+   }
+  },
+  "/MODEM_USB_DN": {
+   "length_mm": 11.218377,
+   "vias": 1,
+   "back_reference": {
+    "plane": "In4.Cu",
+    "net": "GND",
+    "samples": 1584,
+    "outside": 119
+   }
+  }
+ },
+ "decoupling": {
+  "count": 23,
+  "median_mm": 2.897733,
+  "populated_median_mm": 3.027517,
+  "max_mm": 6.429751,
+  "measurements": [
+   {
+    "ref": "C1",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U3.42",
+    "mm": 1.655
+   },
+   {
+    "ref": "C2",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U3.42",
+    "mm": 2.773793
+   },
+   {
+    "ref": "C3",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U3.43",
+    "mm": 2.746985
+   },
+   {
+    "ref": "C4",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U3.43",
+    "mm": 1.610497
+   },
+   {
+    "ref": "C5",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U3.42",
+    "mm": 6.065905
+   },
+   {
+    "ref": "C6",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U1.2",
+    "mm": 3.162777
+   },
+   {
+    "ref": "C7",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U3.42",
+    "mm": 6.429751
+   },
+   {
+    "ref": "C8",
+    "net": "VIN",
+    "dnp": false,
+    "nearest_pin": "U1.2",
+    "mm": 1.3175
+   },
+   {
+    "ref": "C9",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U1.6",
+    "mm": 5.66959
+   },
+   {
+    "ref": "C22",
+    "net": "MODEM_IO_1V8",
+    "dnp": false,
+    "nearest_pin": "U3.24",
+    "mm": 2.262769
+   },
+   {
+    "ref": "C26",
+    "net": "/SIM1_VOUT",
+    "dnp": false,
+    "nearest_pin": "U3.14",
+    "mm": 2.161315
+   },
+   {
+    "ref": "C30",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U5.36",
+    "mm": 5.885893
+   },
+   {
+    "ref": "C31",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U5.10",
+    "mm": 5.616287
+   },
+   {
+    "ref": "C32",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U5.36",
+    "mm": 5.483968
+   },
+   {
+    "ref": "C33",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U5.36",
+    "mm": 2.897733
+   },
+   {
+    "ref": "C34",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U5.36",
+    "mm": 4.16226
+   },
+   {
+    "ref": "C35",
+    "net": "/Host and flash/HOST_DECD",
+    "dnp": false,
+    "nearest_pin": "U5.45",
+    "mm": 1.946023
+   },
+   {
+    "ref": "C36",
+    "net": "/Host and flash/HOST_DECA",
+    "dnp": false,
+    "nearest_pin": "U5.33",
+    "mm": 3.20111
+   },
+   {
+    "ref": "C37",
+    "net": "/Host and flash/HOST_DECA",
+    "dnp": false,
+    "nearest_pin": "U5.43",
+    "mm": 3.595289
+   },
+   {
+    "ref": "C39",
+    "net": "/Host and flash/HOST_DECA",
+    "dnp": false,
+    "nearest_pin": "U5.33",
+    "mm": 3.027517
+   },
+   {
+    "ref": "C43",
+    "net": "VDD_HOST_1V8",
+    "dnp": false,
+    "nearest_pin": "U8.8",
+    "mm": 1.625
+   },
+   {
+    "ref": "C80",
+    "net": "VDD_HOST_1V8",
+    "dnp": true,
+    "nearest_pin": "U10.B1",
+    "mm": 1.822004
+   },
+   {
+    "ref": "C81",
+    "net": "VDD_HOST_1V8",
+    "dnp": true,
+    "nearest_pin": "U10.J4",
+    "mm": 2.560703
+   }
+  ]
+ },
+ "board_sha256": "d61f4cb64977c66ecc78b4e72262174fa7583faefe1236a021de0e321220938b"
+}

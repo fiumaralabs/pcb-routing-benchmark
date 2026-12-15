@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env*
+.venv/
+.DS_Store
+*.kicad_prl
+*.lck
+*-backups/
+*.mp4
+video-x/qa/
+scoring/tmp/
+scoring/work/
+dist/

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "failures": [],
+  "original_footprints": 78,
+  "output_footprints": 78,
+  "input_pads": 540,
+  "output_pads": 540,
+  "all_top": true,
+  "copper_layers": 6,
+  "J20_position_mm": [
+    50.0,
+    50.0
+  ],
+  "J20_castellations": 56,
+  "project_unchanged": true
+}

@@ -1,0 +1,1 @@
+{"initially_fixed":["J20"],"packing_iterations":64573,"versions":{"tscircuit":"0.0.3350","@tscircuit/core":"0.0.2531","@tscircuit/krt-wasm":"0.1.10","@tscircuit/fanout-solver":"0.0.108","@tscircuit/copper-pour-solver":"0.0.74","calculate-packing":"0.0.90"},"core_packer":true,"solver_traces":209,"clearance_failures":0,"fill_regions":6,"brep_shapes":[50,1,2,2,6,16]}

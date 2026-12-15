@@ -1,0 +1,721 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T15:11:43",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "c1.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0957 mm)",
+            "items": [
+                {
+                    "description": "Via [/Modem interface/HOST_MODEM_POWERKEY] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.633202,
+                        "y": 45.829257
+                    },
+                    "uuid": "2f137a49-6585-4b51-836c-d09dd47abbc4"
+                },
+                {
+                    "description": "Pad 1 [GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 50.725,
+                        "y": 46.174999
+                    },
+                    "uuid": "6687807e-ee47-4636-a547-c6c61b99606e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'RF50' clearance 0.1500 mm; actual 0.1305 mm)",
+            "items": [
+                {
+                    "description": "Track [/Host and flash/HOST_RF] on F.Cu, length 1.1375 mm",
+                    "pos": {
+                        "x": 50.3125,
+                        "y": 40.51125
+                    },
+                    "uuid": "7ba28545-dc5e-4444-a61f-5d65584eb672"
+                },
+                {
+                    "description": "Via [/Host and flash/HOST_RESET_IC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.920198,
+                        "y": 40.891251
+                    },
+                    "uuid": "dd34ee62-dbf3-4d7b-ba0b-ddd1e8eb2b13"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1958 mm)",
+            "items": [
+                {
+                    "description": "Track [/Carrier pads/CARRIER_I2C_SDA] on In2.Cu, length 0.7145 mm",
+                    "pos": {
+                        "x": 46.988482,
+                        "y": 37.384408
+                    },
+                    "uuid": "4a7e83d3-c9e9-461b-afeb-1d87ebbff5b2"
+                },
+                {
+                    "description": "Via [/Host and flash/HOST_MODEM_RTS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.66334,
+                        "y": 37.114419
+                    },
+                    "uuid": "ecda0cea-2167-40e4-8ed5-98c59ed0dd50"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0807 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/SIM1_DET_N] of R27 on F.Cu",
+                    "pos": {
+                        "x": 54.82,
+                        "y": 43.70125
+                    },
+                    "uuid": "a7fe0aab-e760-46de-a74a-11fcd4e12cbc"
+                },
+                {
+                    "description": "Track [/SIM2_IO] on F.Cu, length 0.5460 mm",
+                    "pos": {
+                        "x": 54.90067,
+                        "y": 44.300205
+                    },
+                    "uuid": "fedd9eab-0cc3-403b-b54b-a5eb8610cd08"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1707 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 50.725,
+                        "y": 46.174999
+                    },
+                    "uuid": "6687807e-ee47-4636-a547-c6c61b99606e"
+                },
+                {
+                    "description": "Via [/Modem interface/HOST_MODEM_POWERKEY] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.633202,
+                        "y": 45.829257
+                    },
+                    "uuid": "2f137a49-6585-4b51-836c-d09dd47abbc4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1793 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [/Modem and SIM/MODEM_nRESET] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 50.725,
+                        "y": 45.474999
+                    },
+                    "uuid": "b6381dc7-f102-4228-8045-596d74e34151"
+                },
+                {
+                    "description": "Via [/Modem interface/HOST_MODEM_POWERKEY] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.633202,
+                        "y": 45.829257
+                    },
+                    "uuid": "2f137a49-6585-4b51-836c-d09dd47abbc4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 51.89,
+                        "y": 39.611749
+                    },
+                    "uuid": "0f0691fa-d0f2-4c60-a622-a6d3599b77db"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 48.569904,
+                        "y": 37.109352
+                    },
+                    "uuid": "1dfb0be7-d788-4ab5-b36e-829771f18c34"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 51.212943,
+                        "y": 41.732118
+                    },
+                    "uuid": "3c81c3c8-9d02-4b3e-a0e4-fc34f4178322"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 48.156113,
+                        "y": 36.27625
+                    },
+                    "uuid": "4089a2dc-71b5-4c89-ba5d-aa8c89219b6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 58.115,
+                        "y": 42.75125
+                    },
+                    "uuid": "66733118-bf11-48c9-909e-eef5331f1f85"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 57.869326,
+                        "y": 41.44625
+                    },
+                    "uuid": "8b751b7f-52a3-4f42-a601-8214138f7302"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 52.69,
+                        "y": 40.180883
+                    },
+                    "uuid": "a4b8d4b1-21bc-4322-8b1a-5af9800eb29a"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 51.459166,
+                        "y": 36.641044
+                    },
+                    "uuid": "b46310c6-8204-44b3-a011-cc48c7bfecf6"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit top GND' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 51.504497,
+                        "y": 39.481249
+                    },
+                    "uuid": "be542d32-0d95-43c2-9d0d-c1462cdae966"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 47.809392,
+                        "y": 47.200526
+                    },
+                    "uuid": "3b63bc9c-2a87-4d00-97a0-f4ebbb47be3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 63.075624,
+                        "y": 40.500238
+                    },
+                    "uuid": "4644706f-92ee-461e-9cf6-b4cdd4a0be0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 47.33244,
+                        "y": 44.095668
+                    },
+                    "uuid": "60b14fad-03b5-4301-a1b9-cbe4ed448e0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 43.883853,
+                        "y": 44.66744
+                    },
+                    "uuid": "67917805-4c53-4e8a-a8c4-0f527837dfe2"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 48.874098,
+                        "y": 43.878408
+                    },
+                    "uuid": "b49bd0ca-b8df-4421-bf0b-4eaa40fd4e91"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 59.850074,
+                        "y": 50.193842
+                    },
+                    "uuid": "d0144dcf-141e-44e1-9e64-5522b293777b"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 54.860415,
+                        "y": 44.89176
+                    },
+                    "uuid": "d308b56e-e5b9-431a-804b-6450e0c8cf93"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'tscircuit bottom GND' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 44.288778,
+                        "y": 44.066496
+                    },
+                    "uuid": "fe55ca4c-6c18-49de-b576-0961155ff0ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.914032,
+                        "y": 43.696224
+                    },
+                    "uuid": "0ddebcde-4a20-49fa-8306-893045177b97"
+                },
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.914779,
+                        "y": 43.696213
+                    },
+                    "uuid": "da8b0b17-7222-47d6-9485-c8bc4c6ed58e"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.717405,
+                        "y": 42.141025
+                    },
+                    "uuid": "4dfd40a4-d1b2-40f5-983b-f70497cb1c3a"
+                },
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.775399,
+                        "y": 42.226221
+                    },
+                    "uuid": "6e53180f-71b0-4234-bf53-d8fca3a3f715"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.717405,
+                        "y": 42.141025
+                    },
+                    "uuid": "4dfd40a4-d1b2-40f5-983b-f70497cb1c3a"
+                },
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.773676,
+                        "y": 42.219137
+                    },
+                    "uuid": "99d944da-54ff-46f3-a3a6-c25c48f381cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.775399,
+                        "y": 42.226221
+                    },
+                    "uuid": "6e53180f-71b0-4234-bf53-d8fca3a3f715"
+                },
+                {
+                    "description": "Via [VDD_HOST_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.773676,
+                        "y": 42.219137
+                    },
+                    "uuid": "99d944da-54ff-46f3-a3a6-c25c48f381cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0858 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 52.0
+                    },
+                    "uuid": "10b9f12c-bc6a-409d-a12b-a12c17210fe1"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.8,
+                        "y": 52.125
+                    },
+                    "uuid": "a8701039-08ab-4057-8ecf-053665fe3446"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0370 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.343,
+                        "y": 45.49125
+                    },
+                    "uuid": "1e3f5873-7305-4cee-a730-9a6f8f9f4fff"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.53,
+                        "y": 45.49125
+                    },
+                    "uuid": "c0bf9838-7a21-4b40-bc1c-073735747e9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1510 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 48.0
+                    },
+                    "uuid": "76caa4b0-91ba-4b50-b6ea-b8cc50de0161"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.2,
+                        "y": 48.225
+                    },
+                    "uuid": "b893f9f2-71a0-4b36-a866-5a4e44c74c1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0858 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 52.0
+                    },
+                    "uuid": "7ba56cff-b79c-4ec6-8a0c-4305c0160fd6"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.2,
+                        "y": 52.125
+                    },
+                    "uuid": "f29d85ec-2276-4592-a248-43672f80478c"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 51.725
+                    },
+                    "uuid": "7f8f8f91-2015-48e7-a020-91ac1b088295"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 52.0
+                    },
+                    "uuid": "e78e2926-ccbf-4428-bf7d-6f488ac74398"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1510 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 45.8,
+                        "y": 48.225
+                    },
+                    "uuid": "a47cb6f8-87cf-4a14-98f6-9296532c4a96"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 48.0
+                    },
+                    "uuid": "e76690db-87e7-4d11-a5fe-49ac6a7a6483"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        },
+        {
+            "description": "Copper sliver (B.Cu)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        }
+    ]
+}

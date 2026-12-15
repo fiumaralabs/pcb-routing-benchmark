@@ -1,0 +1,127 @@
+{
+ "boardJson": "/benchmark/runs/claudemax-tsc-1/work/board.json",
+ "j20Bottom": false,
+ "rfNets": [
+  "/Modem and SIM/LTE_ANT",
+  "/GNSS/GNSS_ANT",
+  "/Host and flash/HOST_RF",
+  "/Host and flash/RF_MATCH1",
+  "/Host and flash/RF_MATCH2",
+  "/Host and flash/BLE_UFL"
+ ],
+ "powerNets": [
+  "VIN",
+  "VDD_HOST_1V8"
+ ],
+ "boardProps": {
+  "width": "33mm",
+  "height": "31mm",
+  "layers": 6,
+  "placementDrcChecksDisabled": true,
+  "minTraceWidth": "0.1mm",
+  "minTraceToPadEdgeClearance": "0.1mm",
+  "minPadEdgeToPadEdgeClearance": "0.1mm",
+  "minViaHoleDiameter": "0.15mm",
+  "minViaPadDiameter": "0.36mm",
+  "minBoardEdgeClearance": "0.3mm",
+  "minViaEdgeToPadEdgeClearance": "0.1mm",
+  "minViaHoleEdgeToViaHoleEdgeClearance": "0.2mm",
+  "routeRemaining": true
+ },
+ "logEvents": [
+  "packing:start",
+  "packing:end",
+  "autorouting:start",
+  "autorouting:end",
+  "autorouting:progress"
+ ],
+ "courtyardInset": 0.35,
+ "dumpPackInput": null,
+ "groupProps": {
+  "width": "29.3mm",
+  "height": "27.3mm",
+  "pcbPack": true,
+  "pcbPackGap": "0.8mm",
+  "placementDrcChecksDisabled": true,
+  "minTraceWidth": "0.1mm",
+  "minTraceToPadEdgeClearance": "0.1mm",
+  "minPadEdgeToPadEdgeClearance": "0.1mm",
+  "minViaHoleDiameter": "0.15mm",
+  "minViaPadDiameter": "0.36mm",
+  "minBoardEdgeClearance": "0.3mm",
+  "minViaEdgeToPadEdgeClearance": "0.1mm",
+  "minViaHoleEdgeToViaHoleEdgeClearance": "0.2mm",
+  "nominalTraceWidth": "0.127mm",
+  "routeRemaining": true,
+  "preflightRoutingCheckPolicy": "none"
+ },
+ "j20TinyCourtyard": [
+  16.45,
+  15.45
+ ],
+ "innerGroups": [
+  {
+   "name": "G0",
+   "members": [
+    "U3"
+   ],
+   "props": {}
+  },
+  {
+   "name": "G_m1",
+   "members": [
+    "L4",
+    "C40",
+    "L5"
+   ],
+   "props": {
+    "pcbPack": true,
+    "pcbPackGap": "0.8mm"
+   }
+  },
+  {
+   "name": "G_m2",
+   "members": [
+    "C41",
+    "L6",
+    "C42"
+   ],
+   "props": {
+    "pcbPack": true,
+    "pcbPackGap": "0.8mm"
+   }
+  }
+ ],
+ "margins": {
+  "U3": {
+   "pcbMarginRight": "11.0mm"
+  }
+ },
+ "symmetricCourtyard": true,
+ "pours": [
+  {
+   "layer": "top",
+   "net": "GND",
+   "clearance": "0.2mm",
+   "boardEdgeMargin": "0.35mm"
+  },
+  {
+   "layer": "inner1",
+   "net": "GND",
+   "clearance": "0.2mm",
+   "boardEdgeMargin": "0.35mm"
+  },
+  {
+   "layer": "inner4",
+   "net": "GND",
+   "clearance": "0.2mm",
+   "boardEdgeMargin": "0.35mm"
+  },
+  {
+   "layer": "bottom",
+   "net": "GND",
+   "clearance": "0.2mm",
+   "boardEdgeMargin": "0.35mm"
+  }
+ ]
+}

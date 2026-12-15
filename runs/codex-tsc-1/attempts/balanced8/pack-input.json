@@ -1,0 +1,8024 @@
+{
+  "components": [
+    {
+      "componentId": "C1",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.95,
+        "height": 1.15
+      },
+      "pads": [
+        {
+          "padId": "C1:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.475,
+            "y": 0
+          },
+          "size": {
+            "x": 0.45,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "C1:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.475,
+            "y": 0
+          },
+          "size": {
+            "x": 0.45,
+            "y": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C2",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 4.65,
+        "height": 2.35
+      },
+      "pads": [
+        {
+          "padId": "C2:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.15,
+            "y": 1.8
+          }
+        },
+        {
+          "padId": "C2:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.15,
+            "y": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C22",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.95,
+        "height": 1.15
+      },
+      "pads": [
+        {
+          "padId": "C22:1:0",
+          "networkId": "MODEM_IO_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.475,
+            "y": 0
+          },
+          "size": {
+            "x": 0.45,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "C22:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.475,
+            "y": 0
+          },
+          "size": {
+            "x": 0.45,
+            "y": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C23",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C23:1:2",
+          "networkId": "/SIM1_CLK",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C23:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C24",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C24:1:2",
+          "networkId": "/SIM1_RST",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C24:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C25",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C25:1:2",
+          "networkId": "/SIM1_IO",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C25:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C26",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C26:1:2",
+          "networkId": "/SIM1_VOUT",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C26:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C27",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C27:1:2",
+          "networkId": "/SIM2_CLK",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C27:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C28",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C28:1:2",
+          "networkId": "/SIM2_RST",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C28:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C29",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C29:1:2",
+          "networkId": "/SIM2_IO",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C29:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C3",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 4.65,
+        "height": 2.35
+      },
+      "pads": [
+        {
+          "padId": "C3:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.15,
+            "y": 1.8
+          }
+        },
+        {
+          "padId": "C3:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.15,
+            "y": 1.8
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C30",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 2.85,
+        "height": 1.45
+      },
+      "pads": [
+        {
+          "padId": "C30:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.675,
+            "y": 0
+          },
+          "size": {
+            "x": 0.65,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "C30:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.675,
+            "y": 0
+          },
+          "size": {
+            "x": 0.65,
+            "y": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C31",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C31:1:2",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C31:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C32",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C32:1:2",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C32:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C33",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C33:1:2",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C33:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C34",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C34:1:2",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C34:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C35",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C35:1:2",
+          "networkId": "/Host and flash/HOST_DECD",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C35:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C36",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C36:1:2",
+          "networkId": "/Host and flash/HOST_DECA",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C36:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C37",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C37:1:2",
+          "networkId": "/Host and flash/HOST_DECA",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C37:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C39",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C39:1:2",
+          "networkId": "/Host and flash/HOST_DECA",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C39:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C4",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.87,
+        "height": 0.97
+      },
+      "pads": [
+        {
+          "padId": "C4:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        },
+        {
+          "padId": "C4:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C40",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C40:1:2",
+          "networkId": "/Host and flash/RF_MATCH1",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C40:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C41",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C41:1:2",
+          "networkId": "/Host and flash/RF_MATCH2",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C41:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C42",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C42:1:2",
+          "networkId": "/Host and flash/BLE_UFL",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C42:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C43",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C43:1:2",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C43:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C44",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C44:1:2",
+          "networkId": "/Host and flash/HOST_RESET_IC",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C44:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C45",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "C45:1:2",
+          "networkId": "/Carrier pads/HOST_nRESET",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "C45:2:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C5",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.87,
+        "height": 0.97
+      },
+      "pads": [
+        {
+          "padId": "C5:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        },
+        {
+          "padId": "C5:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C6",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.87,
+        "height": 0.97
+      },
+      "pads": [
+        {
+          "padId": "C6:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        },
+        {
+          "padId": "C6:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C7",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.87,
+        "height": 0.97
+      },
+      "pads": [
+        {
+          "padId": "C7:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        },
+        {
+          "padId": "C7:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C8",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 2.85,
+        "height": 1.45
+      },
+      "pads": [
+        {
+          "padId": "C8:1:0",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.675,
+            "y": 0
+          },
+          "size": {
+            "x": 0.65,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "C8:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.675,
+            "y": 0
+          },
+          "size": {
+            "x": 0.65,
+            "y": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C80",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.87,
+        "height": 0.97
+      },
+      "pads": [
+        {
+          "padId": "C80:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        },
+        {
+          "padId": "C80:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C81",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.87,
+        "height": 0.97
+      },
+      "pads": [
+        {
+          "padId": "C81:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        },
+        {
+          "padId": "C81:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.48,
+            "y": 0
+          },
+          "size": {
+            "x": 0.56,
+            "y": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "C9",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 2.85,
+        "height": 1.45
+      },
+      "pads": [
+        {
+          "padId": "C9:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.675,
+            "y": 0
+          },
+          "size": {
+            "x": 0.65,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "C9:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.675,
+            "y": 0
+          },
+          "size": {
+            "x": 0.65,
+            "y": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "FB2",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "FB2:1:2",
+          "networkId": "/Host and flash/HOST_DECD",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "FB2:2:3",
+          "networkId": "/Host and flash/HOST_DECA",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "J1",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": -0.225
+        },
+        "width": 4.55,
+        "height": 4.2
+      },
+      "pads": [
+        {
+          "padId": "J1:1:3",
+          "networkId": "/Modem and SIM/LTE_ANT",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -1.525
+          },
+          "size": {
+            "x": 1,
+            "y": 1.05
+          }
+        },
+        {
+          "padId": "J1:2:4",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.05,
+            "y": 2.2
+          }
+        },
+        {
+          "padId": "J1:2:5",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.05,
+            "y": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "J10",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": -0.225
+        },
+        "width": 4.55,
+        "height": 4.2
+      },
+      "pads": [
+        {
+          "padId": "J10:1:3",
+          "networkId": "/GNSS/GNSS_ANT",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -1.525
+          },
+          "size": {
+            "x": 1,
+            "y": 1.05
+          }
+        },
+        {
+          "padId": "J10:2:4",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.05,
+            "y": 2.2
+          }
+        },
+        {
+          "padId": "J10:2:5",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.05,
+            "y": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "J2",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": -0.225
+        },
+        "width": 4.55,
+        "height": 4.2
+      },
+      "pads": [
+        {
+          "padId": "J2:1:3",
+          "networkId": "/Host and flash/BLE_UFL",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -1.525
+          },
+          "size": {
+            "x": 1,
+            "y": 1.05
+          }
+        },
+        {
+          "padId": "J2:2:4",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.05,
+            "y": 2.2
+          }
+        },
+        {
+          "padId": "J2:2:5",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.475,
+            "y": 0
+          },
+          "size": {
+            "x": 1.05,
+            "y": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "J20",
+      "isStatic": true,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "ccwRotationOffset": 0,
+      "pads": [
+        {
+          "padId": "J20:1:0",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 8.255
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:2:2",
+          "networkId": "unconnected-(J20-Pin_2-Pad2)",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 6.985
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:3:3",
+          "networkId": "/CARRIER_MODEM_DEBUG_TX",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 5.715
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:4:4",
+          "networkId": "/CARRIER_MODEM_DEBUG_RX",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 4.445
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:5:5",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 3.175
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:6:7",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 1.905
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:7:8",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": 0.635
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:8:9",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -0.635
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:9:11",
+          "networkId": "unconnected-(J20-Pin_9-Pad9)",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -1.905
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:10:12",
+          "networkId": "unconnected-(J20-Pin_10-Pad10)",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -3.175
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:11:13",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -4.445
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:12:15",
+          "networkId": "/GPIO5",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -5.715
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:13:16",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -6.985
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:14:17",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -16.5,
+            "y": -8.255
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:15:19",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -10.255,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:16:21",
+          "networkId": "/SIM1_DET_N",
+          "type": "rect",
+          "offset": {
+            "x": -8.985,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:17:22",
+          "networkId": "/SIM1_IO",
+          "type": "rect",
+          "offset": {
+            "x": -7.715,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:18:23",
+          "networkId": "/SIM1_RST",
+          "type": "rect",
+          "offset": {
+            "x": -6.445,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:19:24",
+          "networkId": "/SIM1_CLK",
+          "type": "rect",
+          "offset": {
+            "x": -5.175,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:20:25",
+          "networkId": "/SIM1_VOUT",
+          "type": "rect",
+          "offset": {
+            "x": -3.905,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:21:26",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -2.635,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:22:27",
+          "networkId": "/Carrier pads/CARRIER_SPI_MISO",
+          "type": "rect",
+          "offset": {
+            "x": -1.365,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:23:28",
+          "networkId": "/Carrier pads/CARRIER_SPI_SCK",
+          "type": "rect",
+          "offset": {
+            "x": -0.095,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:24:29",
+          "networkId": "/Carrier pads/GPIO0_AIN0",
+          "type": "rect",
+          "offset": {
+            "x": 1.175,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:25:30",
+          "networkId": "/Carrier pads/GPIO1_AIN1",
+          "type": "rect",
+          "offset": {
+            "x": 2.445,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:26:31",
+          "networkId": "/Carrier pads/CARRIER_SPI_MOSI",
+          "type": "rect",
+          "offset": {
+            "x": 3.715,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:27:32",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.985,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:28:33",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 6.255,
+            "y": -15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:29:34",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -8.255
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:30:35",
+          "networkId": "/Carrier pads/CARRIER_I2C_SDA",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -6.985
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:31:36",
+          "networkId": "/Carrier pads/CARRIER_I2C_SCL",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -5.715
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:32:37",
+          "networkId": "/Carrier pads/CARRIER_UART_RX",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -4.445
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:33:38",
+          "networkId": "/Carrier pads/CARRIER_UART_TX",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -3.175
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:34:39",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -1.905
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:35:40",
+          "networkId": "/Carrier pads/GPIO4",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": -0.635
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:36:41",
+          "networkId": "/Carrier pads/GPIO3",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 0.635
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:37:42",
+          "networkId": "/Carrier pads/HOST_SWDIO",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 1.905
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:38:43",
+          "networkId": "/Carrier pads/HOST_SWDCLK",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 3.175
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:39:44",
+          "networkId": "/Carrier pads/CARRIER_SPI_CS",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 4.445
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:40:45",
+          "networkId": "/Carrier pads/GPIO2",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 5.715
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:41:46",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 6.985
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:42:47",
+          "networkId": "/Carrier pads/HOST_nRESET",
+          "type": "rect",
+          "offset": {
+            "x": 16.5,
+            "y": 8.255
+          },
+          "size": {
+            "x": 2,
+            "y": 1
+          }
+        },
+        {
+          "padId": "J20:43:48",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 8.255,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:44:49",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 6.985,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:45:50",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 5.715,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:46:51",
+          "networkId": "/MODEM_USB_DP",
+          "type": "rect",
+          "offset": {
+            "x": 4.445,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:47:52",
+          "networkId": "/MODEM_USB_DN",
+          "type": "rect",
+          "offset": {
+            "x": 3.175,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:48:53",
+          "networkId": "/MODEM_USB_VBUS",
+          "type": "rect",
+          "offset": {
+            "x": 1.905,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:49:54",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.635,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:50:55",
+          "networkId": "/SIM2_DET",
+          "type": "rect",
+          "offset": {
+            "x": -0.635,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:51:56",
+          "networkId": "/SIM2_CLK",
+          "type": "rect",
+          "offset": {
+            "x": -1.905,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:52:57",
+          "networkId": "/SIM2_RST",
+          "type": "rect",
+          "offset": {
+            "x": -3.175,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:53:58",
+          "networkId": "/SIM2_IO",
+          "type": "rect",
+          "offset": {
+            "x": -4.445,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:54:59",
+          "networkId": "/SIM2_VOUT",
+          "type": "rect",
+          "offset": {
+            "x": -5.715,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:55:60",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6.985,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        {
+          "padId": "J20:56:61",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.255,
+            "y": 15.5
+          },
+          "size": {
+            "x": 1,
+            "y": 2
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "L1",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 4.25,
+        "height": 4.25
+      },
+      "pads": [
+        {
+          "padId": "L1:1:0",
+          "networkId": "/Power/U1_SW",
+          "type": "rect",
+          "offset": {
+            "x": -1.55,
+            "y": 0
+          },
+          "size": {
+            "x": 0.6,
+            "y": 0.881
+          }
+        },
+        {
+          "padId": "L1:2:1",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 1.55,
+            "y": 0
+          },
+          "size": {
+            "x": 0.6,
+            "y": 0.881
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "L3",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 2.75,
+        "height": 1.35
+      },
+      "pads": [
+        {
+          "padId": "L3:1:0",
+          "networkId": "/Host and flash/HOST_DCC",
+          "type": "rect",
+          "offset": {
+            "x": -0.7,
+            "y": 0
+          },
+          "size": {
+            "x": 0.6,
+            "y": 0.8
+          }
+        },
+        {
+          "padId": "L3:2:1",
+          "networkId": "/Host and flash/HOST_DECD",
+          "type": "rect",
+          "offset": {
+            "x": 0.7,
+            "y": 0
+          },
+          "size": {
+            "x": 0.6,
+            "y": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "L4",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "L4:1:2",
+          "networkId": "/Host and flash/HOST_RF",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "L4:2:3",
+          "networkId": "/Host and flash/RF_MATCH1",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "L5",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "L5:1:2",
+          "networkId": "/Host and flash/RF_MATCH1",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "L5:2:3",
+          "networkId": "/Host and flash/RF_MATCH2",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "L6",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "L6:1:2",
+          "networkId": "/Host and flash/RF_MATCH2",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "L6:2:3",
+          "networkId": "/Host and flash/BLE_UFL",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "Q1",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.55,
+        "height": 1.75
+      },
+      "pads": [
+        {
+          "padId": "Q1:1:0",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.35,
+            "y": -0.425
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "Q1:2:1",
+          "networkId": "/Modem interface/HOST_MODEM_POWERKEY",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -0.425
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "Q1:3:2",
+          "networkId": "/Modem and SIM/MODEM_nRESET",
+          "type": "rect",
+          "offset": {
+            "x": 0.35,
+            "y": -0.425
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "Q1:4:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.35,
+            "y": 0.425
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "Q1:5:4",
+          "networkId": "/Modem interface/HOST_MODEM_RESET",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 0.425
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "Q1:6:5",
+          "networkId": "/Modem and SIM/MODEM_POWERKEY",
+          "type": "rect",
+          "offset": {
+            "x": -0.35,
+            "y": 0.425
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R21",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R21:1:0",
+          "networkId": "/Modem and SIM/SIM1_CLK_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R21:2:1",
+          "networkId": "/SIM1_CLK",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R22",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R22:1:0",
+          "networkId": "/Modem and SIM/SIM1_RST_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R22:2:1",
+          "networkId": "/SIM1_RST",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R23",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R23:1:0",
+          "networkId": "/Modem and SIM/SIM1_IO_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R23:2:1",
+          "networkId": "/SIM1_IO",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R24",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R24:1:0",
+          "networkId": "/Modem and SIM/SIM2_CLK_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R24:2:1",
+          "networkId": "/SIM2_CLK",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R25",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R25:1:0",
+          "networkId": "/Modem and SIM/SIM2_RST_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R25:2:1",
+          "networkId": "/SIM2_RST",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R26",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R26:1:0",
+          "networkId": "/Modem and SIM/SIM2_IO_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R26:2:1",
+          "networkId": "/SIM2_IO",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R27",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R27:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R27:2:1",
+          "networkId": "/SIM1_DET_N",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R30",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R30:1:2",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R30:2:3",
+          "networkId": "/Host and flash/FLASH_CS",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R31",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R31:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R31:2:1",
+          "networkId": "/Host and flash/FLASH_WP",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R32",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R32:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R32:2:1",
+          "networkId": "/Host and flash/FLASH_RESET",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R33",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R33:1:2",
+          "networkId": "/Carrier pads/HOST_nRESET",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R33:2:3",
+          "networkId": "/Host and flash/HOST_RESET_IC",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R34",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R34:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R34:2:1",
+          "networkId": "/Carrier pads/HOST_nRESET",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R66",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R66:1:0",
+          "networkId": "/Modem interface/HOST_MODEM_POWERKEY",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R66:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R67",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R67:1:0",
+          "networkId": "/Modem interface/HOST_MODEM_RESET",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R67:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R68",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R68:1:2",
+          "networkId": "/Host and flash/HOST_MODEM_TX",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R68:2:3",
+          "networkId": "/Modem and SIM/MODEM_RX",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R69",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R69:1:2",
+          "networkId": "/Host and flash/HOST_MODEM_RX",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R69:2:3",
+          "networkId": "/Modem and SIM/MODEM_TX",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R70",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R70:1:2",
+          "networkId": "/Host and flash/HOST_MODEM_RTS",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R70:2:3",
+          "networkId": "/Modem and SIM/MODEM_CTS",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R71",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R71:1:2",
+          "networkId": "/Host and flash/HOST_MODEM_CTS",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R71:2:3",
+          "networkId": "/Modem and SIM/MODEM_RTS",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R72",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R72:1:2",
+          "networkId": "/Host and flash/HOST_MODEM_STATUS",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R72:2:3",
+          "networkId": "/Modem and SIM/MODEM_STATUS",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R73",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R73:1:2",
+          "networkId": "/Host and flash/HOST_MODEM_NETWORK",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R73:2:3",
+          "networkId": "/Modem and SIM/MODEM_NETWORK",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R74",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R74:1:2",
+          "networkId": "/CARRIER_MODEM_DEBUG_TX",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R74:2:3",
+          "networkId": "/Modem and SIM/MODEM_DEBUG_RX",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R75",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.45,
+        "height": 0.75
+      },
+      "pads": [
+        {
+          "padId": "R75:1:2",
+          "networkId": "/CARRIER_MODEM_DEBUG_RX",
+          "type": "rect",
+          "offset": {
+            "x": -0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        },
+        {
+          "padId": "R75:2:3",
+          "networkId": "/Modem and SIM/MODEM_DEBUG_TX",
+          "type": "rect",
+          "offset": {
+            "x": 0.32,
+            "y": 0
+          },
+          "size": {
+            "x": 0.46,
+            "y": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R80",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R80:1:0",
+          "networkId": "/GNSS/GNSS_G7",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R80:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R81",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R81:1:0",
+          "networkId": "/GNSS/GNSS_F9",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R81:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R90",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R90:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R90:2:1",
+          "networkId": "/Carrier pads/CARRIER_I2C_SCL",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "R91",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 1.91,
+        "height": 0.99
+      },
+      "pads": [
+        {
+          "padId": "R91:1:0",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        },
+        {
+          "padId": "R91:2:1",
+          "networkId": "/Carrier pads/CARRIER_I2C_SDA",
+          "type": "rect",
+          "offset": {
+            "x": 0.51,
+            "y": 0
+          },
+          "size": {
+            "x": 0.54,
+            "y": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "U1",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 2.45,
+        "height": 1.95
+      },
+      "pads": [
+        {
+          "padId": "U1:1:0",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.7125,
+            "y": 0.5
+          },
+          "size": {
+            "x": 0.675,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "U1:2:1",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -0.7125,
+            "y": 0
+          },
+          "size": {
+            "x": 0.675,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "U1:3:2",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.7125,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.675,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "U1:4:3",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": 0.7125,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.675,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "U1:5:4",
+          "networkId": "/Power/U1_SW",
+          "type": "rect",
+          "offset": {
+            "x": 0.7125,
+            "y": 0
+          },
+          "size": {
+            "x": 0.675,
+            "y": 0.35
+          }
+        },
+        {
+          "padId": "U1:6:5",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 0.7125,
+            "y": 0.5
+          },
+          "size": {
+            "x": 0.675,
+            "y": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "U10",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 5.05,
+        "height": 5.05
+      },
+      "pads": [
+        {
+          "padId": "U10:A1:0",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.5,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A3:2",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A4:3",
+          "networkId": "unconnected-(U10-RTC_I-PadA4)",
+          "type": "rect",
+          "offset": {
+            "x": -0.5,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A5:4",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A6:5",
+          "networkId": "unconnected-(U10-EXTINT-PadA6)",
+          "type": "rect",
+          "offset": {
+            "x": 0.5,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A7:6",
+          "networkId": "unconnected-(U10-TIMEPULSE-PadA7)",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A8:7",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.5,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:A9:8",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": 2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:B1:9",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": 1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:B2:10",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.5,
+            "y": 1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:B8:11",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.5,
+            "y": 1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:B9:12",
+          "networkId": "/GNSS/GNSS_ANT",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": 1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C1:13",
+          "networkId": "unconnected-(U10-Reserved-PadC1)",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C3:14",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C4:15",
+          "networkId": "unconnected-(U10-~{RESET}-PadC4)",
+          "type": "rect",
+          "offset": {
+            "x": -0.5,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C5:16",
+          "networkId": "unconnected-(U10-Reserved-PadC5)",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C6:17",
+          "networkId": "unconnected-(U10-VCC_RF-PadC6)",
+          "type": "rect",
+          "offset": {
+            "x": 0.5,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C7:18",
+          "networkId": "unconnected-(U10-~{SAFEBOOT}-PadC7)",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:C9:19",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": 1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:D1:20",
+          "networkId": "unconnected-(U10-SDA-PadD1)",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": 0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:D2:21",
+          "networkId": "/GNSS/GNSS_RESERVED_LINK",
+          "type": "rect",
+          "offset": {
+            "x": -1.5,
+            "y": 0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:D9:22",
+          "networkId": "unconnected-(U10-Reserved-PadD9)",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": 0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:E1:23",
+          "networkId": "unconnected-(U10-SCL-PadE1)",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": 0
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:E2:24",
+          "networkId": "/GNSS/GNSS_RESERVED_LINK",
+          "type": "rect",
+          "offset": {
+            "x": -1.5,
+            "y": 0
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:E3:25",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": 0
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:E4:26",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.5,
+            "y": 0
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:E7:27",
+          "networkId": "unconnected-(U10-Reserved-PadE7)",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": 0
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:E9:28",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": 0
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:F1:29",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:F3:30",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:F4:31",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.5,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:F7:32",
+          "networkId": "unconnected-(U10-PIO6-PadF7)",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:F9:33",
+          "networkId": "/GNSS/GNSS_F9",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": -0.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G1:34",
+          "networkId": "/GNSS/GNSS_HOST_RX",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G3:35",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G4:36",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.5,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G5:37",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G6:38",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.5,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G7:39",
+          "networkId": "/GNSS/GNSS_G7",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:G9:40",
+          "networkId": "unconnected-(U10-Reserved-PadG9)",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": -1
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:H1:41",
+          "networkId": "/GNSS/GNSS_HOST_TX",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": -1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:H8:42",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.5,
+            "y": -1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:H9:43",
+          "networkId": "unconnected-(U10-LNA_EN-PadH9)",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": -1.5
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J1:44",
+          "networkId": "unconnected-(U10-Reserved-PadJ1)",
+          "type": "rect",
+          "offset": {
+            "x": -2,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J2:45",
+          "networkId": "unconnected-(U10-Reserved-PadJ2)",
+          "type": "rect",
+          "offset": {
+            "x": -1.5,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J3:46",
+          "networkId": "unconnected-(U10-Reserved-PadJ3)",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J4:47",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -0.5,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J5:48",
+          "networkId": "unconnected-(U10-V_BCKP-PadJ5)",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J6:49",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.5,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J7:50",
+          "networkId": "unconnected-(U10-Reserved-PadJ7)",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J8:51",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.5,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        },
+        {
+          "padId": "U10:J9:52",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "size": {
+            "x": 0.27,
+            "y": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "U3",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 18.25,
+        "height": 17.35
+      },
+      "pads": [
+        {
+          "padId": "U3:1:0",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6.6,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -5.5,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:3:2",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -4.4,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:4:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -3.3,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:5:4",
+          "networkId": "unconnected-(U3-RESERVED-Pad5)",
+          "type": "rect",
+          "offset": {
+            "x": -2.2,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:6:5",
+          "networkId": "unconnected-(U3-RFC1-Pad6)",
+          "type": "rect",
+          "offset": {
+            "x": -1.1,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:7:6",
+          "networkId": "/Modem and SIM/MODEM_POWERKEY",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:8:7",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.1,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:9:8",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2.2,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:10:9",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 3.3,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:11:10",
+          "networkId": "/Modem and SIM/SIM1_IO_RAW",
+          "type": "rect",
+          "offset": {
+            "x": 4.4,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:12:11",
+          "networkId": "/Modem and SIM/SIM1_RST_RAW",
+          "type": "rect",
+          "offset": {
+            "x": 5.5,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:13:12",
+          "networkId": "/Modem and SIM/SIM1_CLK_RAW",
+          "type": "rect",
+          "offset": {
+            "x": 6.6,
+            "y": -7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:14:13",
+          "networkId": "/SIM1_VOUT",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": -4.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:15:14",
+          "networkId": "/Modem and SIM/MODEM_nRESET",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": -3.3
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:16:15",
+          "networkId": "/Modem and SIM/MODEM_NETWORK",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": -2.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:17:16",
+          "networkId": "/Modem and SIM/MODEM_RX",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": -1.1
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:18:17",
+          "networkId": "/Modem and SIM/MODEM_TX",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": 0
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:19:18",
+          "networkId": "unconnected-(U3-UART1_DTR-Pad19)",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": 1.1
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:20:19",
+          "networkId": "unconnected-(U3-UART1_RI-Pad20)",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": 2.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:21:20",
+          "networkId": "unconnected-(U3-RESERVED-Pad21)",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": 3.3
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:22:21",
+          "networkId": "/Modem and SIM/MODEM_RTS",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": 4.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:23:22",
+          "networkId": "/Modem and SIM/MODEM_CTS",
+          "type": "rect",
+          "offset": {
+            "x": 6.6,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:24:23",
+          "networkId": "MODEM_IO_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 5.5,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:25:24",
+          "networkId": "/Modem and SIM/MODEM_STATUS",
+          "type": "rect",
+          "offset": {
+            "x": 4.4,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:26:25",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 3.3,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:27:26",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2.2,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:28:27",
+          "networkId": "unconnected-(U3-UART2_RXD-Pad28)",
+          "type": "rect",
+          "offset": {
+            "x": 1.1,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:29:28",
+          "networkId": "unconnected-(U3-UART2_TXD-Pad29)",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:30:29",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.1,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:31:30",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -2.2,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:32:31",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -3.3,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:33:32",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -4.4,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:34:33",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -5.5,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:35:34",
+          "networkId": "/Modem and SIM/LTE_ANT",
+          "type": "rect",
+          "offset": {
+            "x": -6.6,
+            "y": 7.1
+          },
+          "size": {
+            "x": 0.6,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:36:35",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": 4.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:37:36",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": 3.3
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:38:37",
+          "networkId": "/Modem and SIM/MODEM_DEBUG_RX",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": 2.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:39:38",
+          "networkId": "/Modem and SIM/MODEM_DEBUG_TX",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": 1.1
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:40:39",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": 0
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:41:40",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": -1.1
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:42:41",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": -2.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:43:42",
+          "networkId": "VIN",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": -3.3
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:44:43",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": -4.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:45:44",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -4.8,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:46:45",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -3.6,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:47:46",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -2.4,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:48:47",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.2,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:49:48",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:50:49",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.2,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:51:50",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2.4,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:52:51",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 3.6,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:53:52",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.8,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:54:53",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": -2.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:55:54",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": -1.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:56:55",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": 0
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:57:56",
+          "networkId": "unconnected-(U3-RESERVED-Pad57)",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": 1.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:58:57",
+          "networkId": "unconnected-(U3-RESERVED-Pad58)",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": 2.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:59:58",
+          "networkId": "/MODEM_USB_DP",
+          "type": "rect",
+          "offset": {
+            "x": 4.8,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:60:59",
+          "networkId": "/MODEM_USB_DN",
+          "type": "rect",
+          "offset": {
+            "x": 3.6,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:61:60",
+          "networkId": "/MODEM_USB_VBUS",
+          "type": "rect",
+          "offset": {
+            "x": 2.4,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:62:61",
+          "networkId": "/Modem and SIM/SIM2_CLK_RAW",
+          "type": "rect",
+          "offset": {
+            "x": 1.2,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:63:62",
+          "networkId": "/Modem and SIM/SIM2_RST_RAW",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:64:63",
+          "networkId": "/Modem and SIM/SIM2_IO_RAW",
+          "type": "rect",
+          "offset": {
+            "x": -1.2,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:65:64",
+          "networkId": "/SIM2_VOUT",
+          "type": "rect",
+          "offset": {
+            "x": -2.4,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:66:65",
+          "networkId": "unconnected-(U3-UART2_RTS-Pad66)",
+          "type": "rect",
+          "offset": {
+            "x": -3.6,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:67:66",
+          "networkId": "unconnected-(U3-UART2_CTS-Pad67)",
+          "type": "rect",
+          "offset": {
+            "x": -4.8,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:68:67",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": 2.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:69:68",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": 1.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:70:69",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": 0
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:71:70",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": -1.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:72:71",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": -2.4
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:73:72",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -4.2,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:74:73",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -3,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:75:74",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.8,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:76:75",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.6,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:77:76",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.6,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:78:77",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.8,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:79:78",
+          "networkId": "/SIM2_DET",
+          "type": "rect",
+          "offset": {
+            "x": 3,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:80:79",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.2,
+            "y": -3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:81:80",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.2,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:82:81",
+          "networkId": "unconnected-(U3-RESERVED-Pad82)",
+          "type": "rect",
+          "offset": {
+            "x": 3,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:83:82",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.8,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:84:83",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.6,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:85:84",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.6,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:86:85",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.8,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:87:86",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -3,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:88:87",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -4.2,
+            "y": 3.2
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:89:88",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.8,
+            "y": -0.9
+          },
+          "size": {
+            "x": 1.3,
+            "y": 1.3
+          }
+        },
+        {
+          "padId": "U3:90:89",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": -0.9
+          },
+          "size": {
+            "x": 1.3,
+            "y": 1.3
+          }
+        },
+        {
+          "padId": "U3:91:90",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.8,
+            "y": -0.9
+          },
+          "size": {
+            "x": 1.3,
+            "y": 1.3
+          }
+        },
+        {
+          "padId": "U3:92:91",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 1.8,
+            "y": 0.9
+          },
+          "size": {
+            "x": 1.3,
+            "y": 1.3
+          }
+        },
+        {
+          "padId": "U3:93:92",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 0.9
+          },
+          "size": {
+            "x": 1.3,
+            "y": 1.3
+          }
+        },
+        {
+          "padId": "U3:94:93",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -1.8,
+            "y": 0.9
+          },
+          "size": {
+            "x": 1.3,
+            "y": 1.3
+          }
+        },
+        {
+          "padId": "U3:95:94",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": -5.5
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:96:95",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 8.05,
+            "y": 5.5
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:97:96",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": 5.5
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:98:97",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -8.05,
+            "y": -5.5
+          },
+          "size": {
+            "x": 1,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U3:99:98",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:100:99",
+          "networkId": "unconnected-(U3-RFC2-Pad100)",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": -5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:101:100",
+          "networkId": "unconnected-(U3-RFC3-Pad101)",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": -3.6
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:102:101",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": 3.6
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:103:102",
+          "networkId": "unconnected-(U3-RESERVED-Pad103)",
+          "type": "rect",
+          "offset": {
+            "x": 6,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:104:103",
+          "networkId": "unconnected-(U3-COEX0-Pad104)",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": 5
+          },
+          "size": {
+            "x": 0.7,
+            "y": 1
+          }
+        },
+        {
+          "padId": "U3:105:104",
+          "networkId": "unconnected-(U3-COEX1-Pad105)",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": 3.6
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:106:105",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -6,
+            "y": -3.6
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:107:106",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.2,
+            "y": -1.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:108:107",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.2,
+            "y": 0
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        },
+        {
+          "padId": "U3:109:108",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 4.2,
+            "y": 1.2
+          },
+          "size": {
+            "x": 1,
+            "y": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "U5",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 7.3,
+        "height": 7.3
+      },
+      "pads": [
+        {
+          "padId": "U5:1:16",
+          "networkId": "/Host and flash/HOST_XL1",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": 2.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:2:17",
+          "networkId": "/Host and flash/HOST_XL2",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": 1.8
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:3:18",
+          "networkId": "/Carrier pads/CARRIER_SPI_MISO",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": 1.4
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:4:19",
+          "networkId": "/Carrier pads/CARRIER_SPI_SCK",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": 1
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:5:20",
+          "networkId": "/Carrier pads/GPIO0_AIN0",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": 0.6
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:6:21",
+          "networkId": "/Carrier pads/GPIO1_AIN1",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": 0.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:7:22",
+          "networkId": "/GNSS/GNSS_HOST_TX",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": -0.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:8:23",
+          "networkId": "/GNSS/GNSS_HOST_RX",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": -0.6
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:9:24",
+          "networkId": "/Carrier pads/CARRIER_SPI_MOSI",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": -1
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:10:25",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": -1.4
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:11:26",
+          "networkId": "/Host and flash/HOST_MODEM_STATUS",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": -1.8
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:12:27",
+          "networkId": "/Host and flash/HOST_MODEM_NETWORK",
+          "type": "rect",
+          "offset": {
+            "x": -2.9375,
+            "y": -2.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:13:28",
+          "networkId": "/Carrier pads/GPIO3",
+          "type": "rect",
+          "offset": {
+            "x": 2.2,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:14:29",
+          "networkId": "/Carrier pads/GPIO4",
+          "type": "rect",
+          "offset": {
+            "x": 1.8,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:15:30",
+          "networkId": "/Modem interface/HOST_MODEM_POWERKEY",
+          "type": "rect",
+          "offset": {
+            "x": 1.4,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:16:31",
+          "networkId": "/Modem interface/HOST_MODEM_RESET",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:17:32",
+          "networkId": "/Host and flash/FLASH_SCK",
+          "type": "rect",
+          "offset": {
+            "x": 0.6,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:18:33",
+          "networkId": "/GPIO5",
+          "type": "rect",
+          "offset": {
+            "x": 0.2,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:19:34",
+          "networkId": "/Host and flash/FLASH_MOSI",
+          "type": "rect",
+          "offset": {
+            "x": -0.2,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:20:35",
+          "networkId": "/Host and flash/FLASH_MISO",
+          "type": "rect",
+          "offset": {
+            "x": -0.6,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:21:36",
+          "networkId": "/Host and flash/FLASH_CS",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:22:37",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": -1.4,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:23:38",
+          "networkId": "/Carrier pads/CARRIER_UART_TX",
+          "type": "rect",
+          "offset": {
+            "x": -1.8,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:24:39",
+          "networkId": "/Carrier pads/CARRIER_UART_RX",
+          "type": "rect",
+          "offset": {
+            "x": -2.2,
+            "y": -2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:25:40",
+          "networkId": "/Carrier pads/HOST_SWDIO",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": -2.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:26:41",
+          "networkId": "/Carrier pads/HOST_SWDCLK",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": -1.8
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:27:42",
+          "networkId": "/Carrier pads/CARRIER_SPI_CS",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": -1.4
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:28:43",
+          "networkId": "/SIM1_DET_N",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": -1
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:29:44",
+          "networkId": "/Carrier pads/GPIO2",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": -0.6
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:30:45",
+          "networkId": "/Host and flash/HOST_RESET_IC",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": -0.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:31:46",
+          "networkId": "/Host and flash/HOST_RF",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": 0.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:32:47",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": 0.6
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:33:48",
+          "networkId": "/Host and flash/HOST_DECA",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": 1
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:34:49",
+          "networkId": "/Host and flash/HOST_XC1",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": 1.4
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:35:50",
+          "networkId": "/Host and flash/HOST_XC2",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": 1.8
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:36:51",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 2.9375,
+            "y": 2.2
+          },
+          "size": {
+            "x": 0.875,
+            "y": 0.2
+          }
+        },
+        {
+          "padId": "U5:37:52",
+          "networkId": "/Host and flash/HOST_MODEM_TX",
+          "type": "rect",
+          "offset": {
+            "x": -2.2,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:38:53",
+          "networkId": "/Host and flash/HOST_MODEM_RX",
+          "type": "rect",
+          "offset": {
+            "x": -1.8,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:39:54",
+          "networkId": "/Carrier pads/CARRIER_I2C_SCL",
+          "type": "rect",
+          "offset": {
+            "x": -1.4,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:40:55",
+          "networkId": "/Carrier pads/CARRIER_I2C_SDA",
+          "type": "rect",
+          "offset": {
+            "x": -1,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:41:56",
+          "networkId": "/Host and flash/HOST_MODEM_RTS",
+          "type": "rect",
+          "offset": {
+            "x": -0.6,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:42:57",
+          "networkId": "/Host and flash/HOST_MODEM_CTS",
+          "type": "rect",
+          "offset": {
+            "x": -0.2,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:43:58",
+          "networkId": "/Host and flash/HOST_DECA",
+          "type": "rect",
+          "offset": {
+            "x": 0.2,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:44:59",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.6,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:45:60",
+          "networkId": "/Host and flash/HOST_DECD",
+          "type": "rect",
+          "offset": {
+            "x": 1,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:46:61",
+          "networkId": "/Host and flash/HOST_DCC",
+          "type": "rect",
+          "offset": {
+            "x": 1.4,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:47:62",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 1.8,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:48:63",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 2.2,
+            "y": 2.9375
+          },
+          "size": {
+            "x": 0.2,
+            "y": 0.875
+          }
+        },
+        {
+          "padId": "U5:49:64",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "size": {
+            "x": 4.6,
+            "y": 4.6
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "U8",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 7.25,
+        "height": 6.75
+      },
+      "pads": [
+        {
+          "padId": "U8:1:4",
+          "networkId": "/Host and flash/FLASH_CS",
+          "type": "rect",
+          "offset": {
+            "x": -2.85,
+            "y": 1.905
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:2:5",
+          "networkId": "/Host and flash/FLASH_MISO",
+          "type": "rect",
+          "offset": {
+            "x": -2.85,
+            "y": 0.635
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:3:6",
+          "networkId": "/Host and flash/FLASH_WP",
+          "type": "rect",
+          "offset": {
+            "x": -2.85,
+            "y": -0.635
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:4:7",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -2.85,
+            "y": -1.905
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:5:8",
+          "networkId": "/Host and flash/FLASH_MOSI",
+          "type": "rect",
+          "offset": {
+            "x": 2.85,
+            "y": -1.905
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:6:9",
+          "networkId": "/Host and flash/FLASH_SCK",
+          "type": "rect",
+          "offset": {
+            "x": 2.85,
+            "y": -0.635
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:7:10",
+          "networkId": "/Host and flash/FLASH_RESET",
+          "type": "rect",
+          "offset": {
+            "x": 2.85,
+            "y": 0.635
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:8:11",
+          "networkId": "VDD_HOST_1V8",
+          "type": "rect",
+          "offset": {
+            "x": 2.85,
+            "y": 1.905
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.6
+          }
+        },
+        {
+          "padId": "U8:9:12",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "size": {
+            "x": 3.4,
+            "y": 4
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "Y1",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 2.95,
+        "height": 2.45
+      },
+      "pads": [
+        {
+          "padId": "Y1:1:0",
+          "networkId": "/Host and flash/HOST_XC1",
+          "type": "rect",
+          "offset": {
+            "x": 0.7,
+            "y": 0.55
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.8
+          }
+        },
+        {
+          "padId": "Y1:2:1",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": -0.7,
+            "y": 0.55
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.8
+          }
+        },
+        {
+          "padId": "Y1:3:2",
+          "networkId": "/Host and flash/HOST_XC2",
+          "type": "rect",
+          "offset": {
+            "x": -0.7,
+            "y": -0.55
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.8
+          }
+        },
+        {
+          "padId": "Y1:4:3",
+          "networkId": "GND",
+          "type": "rect",
+          "offset": {
+            "x": 0.7,
+            "y": -0.55
+          },
+          "size": {
+            "x": 0.9,
+            "y": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "componentId": "Y2",
+      "courtyard": {
+        "offsetFromCenter": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 4.15,
+        "height": 2.55
+      },
+      "pads": [
+        {
+          "padId": "Y2:1:0",
+          "networkId": "/Host and flash/HOST_XL1",
+          "type": "rect",
+          "offset": {
+            "x": -1.25,
+            "y": 0
+          },
+          "size": {
+            "x": 1.1,
+            "y": 1.9
+          }
+        },
+        {
+          "padId": "Y2:2:1",
+          "networkId": "/Host and flash/HOST_XL2",
+          "type": "rect",
+          "offset": {
+            "x": 1.25,
+            "y": 0
+          },
+          "size": {
+            "x": 1.1,
+            "y": 1.9
+          }
+        }
+      ]
+    }
+  ],
+  "obstacles": [
+    {
+      "obstacleId": "keepin-J20:1:0",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 8.255
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:2:2",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 6.985
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:3:3",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 5.715
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:4:4",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 4.445
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:5:5",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 3.175
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:6:7",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 1.905
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:7:8",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": 0.635
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:8:9",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -0.635
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:9:11",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -1.905
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:10:12",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -3.175
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:11:13",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -4.445
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:12:15",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -5.715
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:13:16",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -6.985
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:14:17",
+      "absoluteCenter": {
+        "x": -16.5,
+        "y": -8.255
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:15:19",
+      "absoluteCenter": {
+        "x": -10.255,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:16:21",
+      "absoluteCenter": {
+        "x": -8.985,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:17:22",
+      "absoluteCenter": {
+        "x": -7.715,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:18:23",
+      "absoluteCenter": {
+        "x": -6.445,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:19:24",
+      "absoluteCenter": {
+        "x": -5.175,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:20:25",
+      "absoluteCenter": {
+        "x": -3.905,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:21:26",
+      "absoluteCenter": {
+        "x": -2.635,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:22:27",
+      "absoluteCenter": {
+        "x": -1.365,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:23:28",
+      "absoluteCenter": {
+        "x": -0.095,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:24:29",
+      "absoluteCenter": {
+        "x": 1.175,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:25:30",
+      "absoluteCenter": {
+        "x": 2.445,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:26:31",
+      "absoluteCenter": {
+        "x": 3.715,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:27:32",
+      "absoluteCenter": {
+        "x": 4.985,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:28:33",
+      "absoluteCenter": {
+        "x": 6.255,
+        "y": -15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:29:34",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -8.255
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:30:35",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -6.985
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:31:36",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -5.715
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:32:37",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -4.445
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:33:38",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -3.175
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:34:39",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -1.905
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:35:40",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": -0.635
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:36:41",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 0.635
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:37:42",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 1.905
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:38:43",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 3.175
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:39:44",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 4.445
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:40:45",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 5.715
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:41:46",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 6.985
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:42:47",
+      "absoluteCenter": {
+        "x": 16.5,
+        "y": 8.255
+      },
+      "width": 2.7,
+      "height": 1.7
+    },
+    {
+      "obstacleId": "keepin-J20:43:48",
+      "absoluteCenter": {
+        "x": 8.255,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:44:49",
+      "absoluteCenter": {
+        "x": 6.985,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:45:50",
+      "absoluteCenter": {
+        "x": 5.715,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:46:51",
+      "absoluteCenter": {
+        "x": 4.445,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:47:52",
+      "absoluteCenter": {
+        "x": 3.175,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:48:53",
+      "absoluteCenter": {
+        "x": 1.905,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:49:54",
+      "absoluteCenter": {
+        "x": 0.635,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:50:55",
+      "absoluteCenter": {
+        "x": -0.635,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:51:56",
+      "absoluteCenter": {
+        "x": -1.905,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:52:57",
+      "absoluteCenter": {
+        "x": -3.175,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:53:58",
+      "absoluteCenter": {
+        "x": -4.445,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:54:59",
+      "absoluteCenter": {
+        "x": -5.715,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:55:60",
+      "absoluteCenter": {
+        "x": -6.985,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    },
+    {
+      "obstacleId": "keepin-J20:56:61",
+      "absoluteCenter": {
+        "x": -8.255,
+        "y": 15.5
+      },
+      "width": 1.7,
+      "height": 2.7
+    }
+  ],
+  "weightedConnections": [
+    {
+      "padIds": [
+        "U3:1:0"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:2:1"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:3:2"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:4:3"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:5:4"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:6:5"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:7:6"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:8:7"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:9:8"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:10:9"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:11:10"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:12:11"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:13:12"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:14:13"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:15:14"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:16:15"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:17:16"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:18:17"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:19:18"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:20:19"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:21:20"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:22:21"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:23:22"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:24:23"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:25:24"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:26:25"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:27:26"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:28:27"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:29:28"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:30:29"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:31:30"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:32:31"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:33:32"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:34:33"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:36:35"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:37:36"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:38:37"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:39:38"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:40:39"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:41:40"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:42:41"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:43:42"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:44:43"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:45:44"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:46:45"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:47:46"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:48:47"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:49:48"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:50:49"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:51:50"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:52:51"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:53:52"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:54:53"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:55:54"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:56:55"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:57:56"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:58:57"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:59:58"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:60:59"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:61:60"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:62:61"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:63:62"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:64:63"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:65:64"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:66:65"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:67:66"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:68:67"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:69:68"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:70:69"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:71:70"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:72:71"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:73:72"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:74:73"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:75:74"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:76:75"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:77:76"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:78:77"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:79:78"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:80:79"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:81:80"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:82:81"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:83:82"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:84:83"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:85:84"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:86:85"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:87:86"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:88:87"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:89:88"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:90:89"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:91:90"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:92:91"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:93:92"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:94:93"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:95:94"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:96:95"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:97:96"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:98:97"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:99:98"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:100:99"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:101:100"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:102:101"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:103:102"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:104:103"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:105:104"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:106:105"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:107:106"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:108:107"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    },
+    {
+      "padIds": [
+        "U3:109:108"
+      ],
+      "weight": 0,
+      "ignoreWeakConnections": true
+    }
+  ],
+  "packFirst": [
+    "J1",
+    "U3",
+    "U5",
+    "L4",
+    "C40",
+    "L5",
+    "C41",
+    "L6",
+    "C42",
+    "J2",
+    "U8",
+    "U10",
+    "J10",
+    "FB2",
+    "C36",
+    "C37",
+    "C39",
+    "C22",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C43",
+    "U1",
+    "L1",
+    "L3",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C8",
+    "C9",
+    "Y2",
+    "Y1",
+    "Q1",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R31",
+    "R32",
+    "R34",
+    "R66",
+    "R67",
+    "R80",
+    "R81",
+    "R90",
+    "R91",
+    "C5",
+    "C6",
+    "C7",
+    "C80",
+    "C81",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C44",
+    "C45",
+    "R30",
+    "R33",
+    "R68",
+    "R69",
+    "R70",
+    "R71",
+    "R72",
+    "R73",
+    "R74",
+    "R75"
+  ],
+  "minGap": 0.15,
+  "bounds": {
+    "minX": -15,
+    "maxX": 15,
+    "minY": -14,
+    "maxY": 14
+  },
+  "packOrderStrategy": "largest_to_smallest",
+  "packPlacementStrategy": "minimum_sum_squared_distance_to_network",
+  "afterModemWeights": []
+}

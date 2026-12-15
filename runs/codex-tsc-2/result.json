@@ -1,0 +1,760 @@
+{
+  "footprints": 78,
+  "top_footprints": 78,
+  "copper_layers": 6,
+  "width_mm": 33,
+  "height_mm": 31,
+  "area_mm2": 1023,
+  "vias": 321,
+  "track_segments": 2003,
+  "track_length_mm": 1730.7097,
+  "zones": 35,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "drc_errors": 6,
+  "drc_warnings": 37,
+  "violations_by_type": {
+    "clearance": 3,
+    "hole_clearance": 3,
+    "isolated_copper": 17,
+    "hole_to_hole": 10,
+    "copper_sliver": 10
+  },
+  "rf": {
+    "/Modem and SIM/LTE_ANT": {
+      "length_mm": 2.425,
+      "vias": 0,
+      "widths_mm": [
+        0.199
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/GNSS/GNSS_ANT": {
+      "length_mm": 1.375,
+      "vias": 0,
+      "widths_mm": [
+        0.199
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/Host and flash/HOST_RF": {
+      "length_mm": 1.1375,
+      "vias": 0,
+      "widths_mm": [
+        0.199
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/Host and flash/RF_MATCH1": {
+      "length_mm": 1.6,
+      "vias": 0,
+      "widths_mm": [
+        0.199
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/Host and flash/RF_MATCH2": {
+      "length_mm": 1.6,
+      "vias": 0,
+      "widths_mm": [
+        0.199
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    "/Host and flash/BLE_UFL": {
+      "length_mm": 2.0674,
+      "vias": 0,
+      "widths_mm": [
+        0.199
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    }
+  },
+  "capacitor_to_connected_ic_pin_distances": [
+    {
+      "capacitor": "C31",
+      "ic": "U5",
+      "ic_pin": "10",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 7.4697
+    },
+    {
+      "capacitor": "C34",
+      "ic": "U8",
+      "ic_pin": "8",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 3.3205
+    },
+    {
+      "capacitor": "C80",
+      "ic": "U8",
+      "ic_pin": "8",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 3.4987
+    },
+    {
+      "capacitor": "C8",
+      "ic": "U1",
+      "ic_pin": "2",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 1.7924
+    },
+    {
+      "capacitor": "C37",
+      "ic": "U5",
+      "ic_pin": "33",
+      "cap_pin": "1",
+      "net": "/Host and flash/HOST_DECA",
+      "distance_mm": 1.4941
+    },
+    {
+      "capacitor": "C22",
+      "ic": "U3",
+      "ic_pin": "24",
+      "cap_pin": "1",
+      "net": "MODEM_IO_1V8",
+      "distance_mm": 2.2078
+    },
+    {
+      "capacitor": "C81",
+      "ic": "U8",
+      "ic_pin": "8",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 4.7644
+    },
+    {
+      "capacitor": "C6",
+      "ic": "U1",
+      "ic_pin": "2",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 1.1267
+    },
+    {
+      "capacitor": "C5",
+      "ic": "U1",
+      "ic_pin": "2",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 3.5112
+    },
+    {
+      "capacitor": "C43",
+      "ic": "U8",
+      "ic_pin": "8",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 5.172
+    },
+    {
+      "capacitor": "C39",
+      "ic": "U5",
+      "ic_pin": "43",
+      "cap_pin": "1",
+      "net": "/Host and flash/HOST_DECA",
+      "distance_mm": 1.2628
+    },
+    {
+      "capacitor": "C9",
+      "ic": "U5",
+      "ic_pin": "10",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 6.9091
+    },
+    {
+      "capacitor": "C4",
+      "ic": "U1",
+      "ic_pin": "2",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 3.4986
+    },
+    {
+      "capacitor": "C26",
+      "ic": "U3",
+      "ic_pin": "14",
+      "cap_pin": "1",
+      "net": "/SIM1_VOUT",
+      "distance_mm": 6.1918
+    },
+    {
+      "capacitor": "C33",
+      "ic": "U8",
+      "ic_pin": "8",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 5.6042
+    },
+    {
+      "capacitor": "C3",
+      "ic": "U1",
+      "ic_pin": "2",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 4.9122
+    },
+    {
+      "capacitor": "C35",
+      "ic": "U5",
+      "ic_pin": "45",
+      "cap_pin": "1",
+      "net": "/Host and flash/HOST_DECD",
+      "distance_mm": 1.5222
+    },
+    {
+      "capacitor": "C36",
+      "ic": "U5",
+      "ic_pin": "33",
+      "cap_pin": "1",
+      "net": "/Host and flash/HOST_DECA",
+      "distance_mm": 3.3726
+    },
+    {
+      "capacitor": "C7",
+      "ic": "U3",
+      "ic_pin": "42",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 1.6235
+    },
+    {
+      "capacitor": "C32",
+      "ic": "U10",
+      "ic_pin": "J4",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 1.2031
+    },
+    {
+      "capacitor": "C30",
+      "ic": "U5",
+      "ic_pin": "10",
+      "cap_pin": "1",
+      "net": "VDD_HOST_1V8",
+      "distance_mm": 7.5411
+    },
+    {
+      "capacitor": "C2",
+      "ic": "U3",
+      "ic_pin": "43",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 2.3816
+    },
+    {
+      "capacitor": "C1",
+      "ic": "U3",
+      "ic_pin": "43",
+      "cap_pin": "1",
+      "net": "VIN",
+      "distance_mm": 4.2078
+    }
+  ],
+  "decoupling_distance_method": "Shortest straight-line distance from each capacitor non-ground pad to an IC power_in/power_out or DEC regulator-decoupling pin on the same net; schematic pin definitions from c1.net.",
+  "capacitor_to_ic_median_mm": 3.4986,
+  "verification": {
+    "all_input_parts_present": true,
+    "project_unchanged": true
+  },
+  "status": "time_budget_completed_with_drc_violations",
+  "fabrication_ready": false,
+  "selected_candidate": "repair26",
+  "all_track_errors_diagnostic_count": 8,
+  "remaining_violation_details": "remaining-violations.json",
+  "rf_clearance_violations": [
+    {
+      "description": "Clearance violation (netclass 'RF50' clearance 0.1500 mm; actual 0.1305 mm)",
+      "items": [
+        {
+          "description": "Track [/Host and flash/HOST_RF] on F.Cu, length 1.1375 mm",
+          "pos": {
+            "x": 50.3125,
+            "y": 40.51125
+          },
+          "uuid": "7ba28545-dc5e-4444-a61f-5d65584eb672"
+        },
+        {
+          "description": "Via [/Host and flash/HOST_RESET_IC] on F.Cu - B.Cu",
+          "pos": {
+            "x": 50.920198,
+            "y": 40.891251
+          },
+          "uuid": "dd34ee62-dbf3-4d7b-ba0b-ddd1e8eb2b13"
+        }
+      ],
+      "severity": "error",
+      "type": "clearance"
+    }
+  ],
+  "errors_by_type": {
+    "clearance": 3,
+    "hole_clearance": 3
+  },
+  "warnings_by_type": {
+    "isolated_copper": 17,
+    "hole_to_hole": 10,
+    "copper_sliver": 10
+  },
+  "audit": {
+    "passed": true,
+    "failures": [],
+    "original_footprints": 78,
+    "output_footprints": 78,
+    "input_pads": 540,
+    "output_pads": 540,
+    "all_top": true,
+    "copper_layers": 6,
+    "J20_position_mm": [
+      50.0,
+      50.0
+    ],
+    "J20_castellations": 56,
+    "project_unchanged": true
+  },
+  "rf_reference": {
+    "/GNSS/GNSS_ANT": {
+      "samples": 29,
+      "covered_samples": 29,
+      "centerline_ground_reference_percent": 100.0,
+      "length_mm": 1.375
+    },
+    "/Host and flash/BLE_UFL": {
+      "samples": 45,
+      "covered_samples": 45,
+      "centerline_ground_reference_percent": 100.0,
+      "length_mm": 2.0674
+    },
+    "/Host and flash/HOST_RF": {
+      "samples": 24,
+      "covered_samples": 24,
+      "centerline_ground_reference_percent": 100.0,
+      "length_mm": 1.1375
+    },
+    "/Host and flash/RF_MATCH1": {
+      "samples": 38,
+      "covered_samples": 38,
+      "centerline_ground_reference_percent": 100.0,
+      "length_mm": 1.6
+    },
+    "/Host and flash/RF_MATCH2": {
+      "samples": 38,
+      "covered_samples": 38,
+      "centerline_ground_reference_percent": 100.0,
+      "length_mm": 1.6
+    },
+    "/Modem and SIM/LTE_ANT": {
+      "samples": 50,
+      "covered_samples": 50,
+      "centerline_ground_reference_percent": 100.0,
+      "length_mm": 2.425
+    }
+  },
+  "rf_coplanar_screening": {
+    "method": "Samples 0.05 mm inside the nominal top GND pour beyond the 0.16 mm RF copper-edge gap; excludes 0.15 mm at each track-segment end. Geometric screening only, not impedance verification.",
+    "nets": {
+      "/GNSS/GNSS_ANT": {
+        "samples": 23,
+        "both_sides_ground_percent": 52.17,
+        "left_ground_percent": 52.17,
+        "right_ground_percent": 52.17
+      },
+      "/Host and flash/BLE_UFL": {
+        "samples": 31,
+        "both_sides_ground_percent": 16.13,
+        "left_ground_percent": 16.13,
+        "right_ground_percent": 16.13
+      },
+      "/Host and flash/HOST_RF": {
+        "samples": 18,
+        "both_sides_ground_percent": 0.0,
+        "left_ground_percent": 0.0,
+        "right_ground_percent": 72.22
+      },
+      "/Host and flash/RF_MATCH1": {
+        "samples": 22,
+        "both_sides_ground_percent": 0.0,
+        "left_ground_percent": 4.55,
+        "right_ground_percent": 4.55
+      },
+      "/Host and flash/RF_MATCH2": {
+        "samples": 22,
+        "both_sides_ground_percent": 9.09,
+        "left_ground_percent": 9.09,
+        "right_ground_percent": 9.09
+      },
+      "/Modem and SIM/LTE_ANT": {
+        "samples": 44,
+        "both_sides_ground_percent": 29.55,
+        "left_ground_percent": 50.0,
+        "right_ground_percent": 29.55
+      }
+    }
+  },
+  "physical_audit": {
+    "outline_segments": 4,
+    "outline_width_mm": 33.0,
+    "outline_height_mm": 31.0,
+    "board_thickness_mm": 1.6,
+    "copper_layer_count": 6,
+    "minimum_track_width_mm": 0.1,
+    "via_diameters_mm": [
+      0.3
+    ],
+    "via_drills_mm": [
+      0.15
+    ],
+    "all_vias_through": true,
+    "trace_nets_by_layer": {
+      "F.Cu": [
+        "/CARRIER_MODEM_DEBUG_RX",
+        "/CARRIER_MODEM_DEBUG_TX",
+        "/Carrier pads/CARRIER_I2C_SCL",
+        "/Carrier pads/CARRIER_I2C_SDA",
+        "/Carrier pads/CARRIER_SPI_CS",
+        "/Carrier pads/CARRIER_SPI_MISO",
+        "/Carrier pads/CARRIER_SPI_MOSI",
+        "/Carrier pads/CARRIER_SPI_SCK",
+        "/Carrier pads/CARRIER_UART_RX",
+        "/Carrier pads/CARRIER_UART_TX",
+        "/Carrier pads/GPIO0_AIN0",
+        "/Carrier pads/GPIO1_AIN1",
+        "/Carrier pads/GPIO2",
+        "/Carrier pads/GPIO3",
+        "/Carrier pads/GPIO4",
+        "/Carrier pads/HOST_SWDCLK",
+        "/Carrier pads/HOST_SWDIO",
+        "/Carrier pads/HOST_nRESET",
+        "/GNSS/GNSS_ANT",
+        "/GNSS/GNSS_F9",
+        "/GNSS/GNSS_G7",
+        "/GNSS/GNSS_HOST_RX",
+        "/GNSS/GNSS_HOST_TX",
+        "/GNSS/GNSS_RESERVED_LINK",
+        "/GPIO5",
+        "/Host and flash/BLE_UFL",
+        "/Host and flash/FLASH_CS",
+        "/Host and flash/FLASH_MISO",
+        "/Host and flash/FLASH_MOSI",
+        "/Host and flash/FLASH_RESET",
+        "/Host and flash/FLASH_SCK",
+        "/Host and flash/FLASH_WP",
+        "/Host and flash/HOST_DCC",
+        "/Host and flash/HOST_DECA",
+        "/Host and flash/HOST_DECD",
+        "/Host and flash/HOST_MODEM_CTS",
+        "/Host and flash/HOST_MODEM_NETWORK",
+        "/Host and flash/HOST_MODEM_RTS",
+        "/Host and flash/HOST_MODEM_RX",
+        "/Host and flash/HOST_MODEM_STATUS",
+        "/Host and flash/HOST_MODEM_TX",
+        "/Host and flash/HOST_RESET_IC",
+        "/Host and flash/HOST_RF",
+        "/Host and flash/HOST_XC1",
+        "/Host and flash/HOST_XC2",
+        "/Host and flash/HOST_XL1",
+        "/Host and flash/HOST_XL2",
+        "/Host and flash/RF_MATCH1",
+        "/Host and flash/RF_MATCH2",
+        "/MODEM_USB_DN",
+        "/MODEM_USB_DP",
+        "/MODEM_USB_VBUS",
+        "/Modem and SIM/LTE_ANT",
+        "/Modem and SIM/MODEM_CTS",
+        "/Modem and SIM/MODEM_DEBUG_RX",
+        "/Modem and SIM/MODEM_DEBUG_TX",
+        "/Modem and SIM/MODEM_NETWORK",
+        "/Modem and SIM/MODEM_POWERKEY",
+        "/Modem and SIM/MODEM_RTS",
+        "/Modem and SIM/MODEM_RX",
+        "/Modem and SIM/MODEM_STATUS",
+        "/Modem and SIM/MODEM_TX",
+        "/Modem and SIM/MODEM_nRESET",
+        "/Modem and SIM/SIM1_CLK_RAW",
+        "/Modem and SIM/SIM1_IO_RAW",
+        "/Modem and SIM/SIM1_RST_RAW",
+        "/Modem and SIM/SIM2_CLK_RAW",
+        "/Modem and SIM/SIM2_IO_RAW",
+        "/Modem and SIM/SIM2_RST_RAW",
+        "/Modem interface/HOST_MODEM_POWERKEY",
+        "/Modem interface/HOST_MODEM_RESET",
+        "/Power/U1_SW",
+        "/SIM1_DET_N",
+        "/SIM1_IO",
+        "/SIM1_RST",
+        "/SIM1_VOUT",
+        "/SIM2_CLK",
+        "/SIM2_DET",
+        "/SIM2_IO",
+        "/SIM2_RST",
+        "/SIM2_VOUT",
+        "GND",
+        "MODEM_IO_1V8",
+        "VDD_HOST_1V8",
+        "VIN"
+      ],
+      "In1.Cu": [],
+      "In2.Cu": [
+        "/CARRIER_MODEM_DEBUG_TX",
+        "/Carrier pads/CARRIER_I2C_SDA",
+        "/Carrier pads/CARRIER_SPI_CS",
+        "/Carrier pads/CARRIER_SPI_SCK",
+        "/Carrier pads/CARRIER_UART_RX",
+        "/Carrier pads/CARRIER_UART_TX",
+        "/Carrier pads/GPIO4",
+        "/Carrier pads/HOST_nRESET",
+        "/GNSS/GNSS_G7",
+        "/GNSS/GNSS_HOST_TX",
+        "/GPIO5",
+        "/Host and flash/FLASH_MOSI",
+        "/Host and flash/FLASH_SCK",
+        "/Host and flash/HOST_MODEM_CTS",
+        "/Host and flash/HOST_MODEM_RX",
+        "/Host and flash/HOST_MODEM_STATUS",
+        "/Host and flash/HOST_RESET_IC",
+        "/Host and flash/HOST_XC1",
+        "/Host and flash/HOST_XL1",
+        "/MODEM_USB_DN",
+        "/MODEM_USB_DP",
+        "/Modem and SIM/MODEM_CTS",
+        "/Modem and SIM/MODEM_RX",
+        "/Modem and SIM/MODEM_TX",
+        "/Modem interface/HOST_MODEM_POWERKEY",
+        "/Modem interface/HOST_MODEM_RESET",
+        "/SIM1_CLK",
+        "/SIM1_DET_N",
+        "/SIM1_RST",
+        "/SIM2_DET",
+        "/SIM2_RST",
+        "VDD_HOST_1V8",
+        "VIN"
+      ],
+      "In3.Cu": [
+        "/Carrier pads/CARRIER_I2C_SCL",
+        "/Carrier pads/CARRIER_SPI_MISO",
+        "/Carrier pads/CARRIER_SPI_SCK",
+        "/Carrier pads/CARRIER_UART_RX",
+        "/Carrier pads/CARRIER_UART_TX",
+        "/Carrier pads/GPIO1_AIN1",
+        "/Carrier pads/GPIO3",
+        "/Carrier pads/HOST_SWDIO",
+        "/Carrier pads/HOST_nRESET",
+        "/GNSS/GNSS_F9",
+        "/GNSS/GNSS_HOST_TX",
+        "/Host and flash/FLASH_MOSI",
+        "/Host and flash/FLASH_SCK",
+        "/Host and flash/HOST_DECA",
+        "/Host and flash/HOST_MODEM_RTS",
+        "/Host and flash/HOST_MODEM_RX",
+        "/Host and flash/HOST_XC2",
+        "/Host and flash/HOST_XL2",
+        "/MODEM_USB_DP",
+        "/Modem and SIM/MODEM_POWERKEY",
+        "/Modem and SIM/MODEM_STATUS",
+        "/Modem and SIM/SIM2_IO_RAW",
+        "/Modem interface/HOST_MODEM_POWERKEY",
+        "/SIM1_IO",
+        "/SIM2_CLK",
+        "/SIM2_DET",
+        "MODEM_IO_1V8",
+        "VDD_HOST_1V8"
+      ],
+      "In4.Cu": [
+        "/CARRIER_MODEM_DEBUG_RX",
+        "/Carrier pads/CARRIER_I2C_SCL",
+        "/Carrier pads/CARRIER_I2C_SDA",
+        "/Carrier pads/CARRIER_SPI_MISO",
+        "/Carrier pads/CARRIER_SPI_SCK",
+        "/Carrier pads/CARRIER_UART_RX",
+        "/Carrier pads/GPIO4",
+        "/Carrier pads/HOST_nRESET",
+        "/GNSS/GNSS_HOST_RX",
+        "/GNSS/GNSS_HOST_TX",
+        "/Host and flash/FLASH_MISO",
+        "/Host and flash/FLASH_SCK",
+        "/Host and flash/HOST_DCC",
+        "/Host and flash/HOST_MODEM_NETWORK",
+        "/Host and flash/HOST_MODEM_RX",
+        "/Host and flash/HOST_RESET_IC",
+        "/Modem and SIM/MODEM_NETWORK",
+        "/Modem and SIM/MODEM_POWERKEY",
+        "/Modem and SIM/MODEM_nRESET",
+        "/Modem and SIM/SIM2_IO_RAW",
+        "/SIM1_CLK",
+        "/SIM1_DET_N",
+        "/SIM1_RST",
+        "/SIM2_CLK",
+        "/SIM2_IO",
+        "/SIM2_VOUT",
+        "VDD_HOST_1V8"
+      ],
+      "B.Cu": [
+        "/Carrier pads/CARRIER_SPI_MOSI",
+        "/Carrier pads/CARRIER_UART_RX",
+        "/Carrier pads/CARRIER_UART_TX",
+        "/Carrier pads/GPIO0_AIN0",
+        "/Carrier pads/GPIO1_AIN1",
+        "/Carrier pads/GPIO2",
+        "/Carrier pads/HOST_SWDCLK",
+        "/Host and flash/FLASH_CS",
+        "/Host and flash/HOST_MODEM_TX",
+        "/MODEM_USB_DN",
+        "/MODEM_USB_DP",
+        "/MODEM_USB_VBUS",
+        "/Modem and SIM/SIM2_CLK_RAW",
+        "/Modem and SIM/SIM2_IO_RAW",
+        "/SIM2_CLK",
+        "/SIM2_DET",
+        "/SIM2_IO",
+        "GND",
+        "VDD_HOST_1V8"
+      ]
+    },
+    "reference_fields_visible": 78,
+    "reference_layers": {
+      "F.Silkscreen": 12,
+      "F.Fab": 66
+    },
+    "project_sha256": "f89b023f84179998282aec8eb362250f1c44caff82deb507aaf2b0f1282128d1",
+    "passed": true
+  },
+  "native_copper_audit": {
+    "passed": true,
+    "native_tracks_and_vias": 2324,
+    "output_tracks_and_vias": 2324,
+    "missing_or_changed_copper_primitives": 0,
+    "extra_copper_primitives": 0,
+    "native_zone_shapes": 35,
+    "output_zone_shapes": 35,
+    "zone_outlines_and_holes_match": true,
+    "method": "Exact integer-nanometre comparison of the native route and pour output after the documented coordinate/layer conversion, including per-segment widths and via deduplication; consecutive duplicate polygon vertices are normalized."
+  },
+  "castellation_keep_in": {
+    "method": "All non-J20 footprint courtyards constrained to the continuous inner 30 x 28 mm rectangle by the native packer and independently checked.",
+    "courtyard_overlap_count": 0,
+    "outside_keep_in_count": 0,
+    "minimum_required_clearance_mm": 0.5
+  },
+  "routing_method": {
+    "placement": "tscircuit calculate-packing PackSolver2; hierarchical RF groups, only J20 fixed",
+    "routing": "tscircuit capacity autorouter with native fanout and automatic repair/reroute trials",
+    "pour": "tscircuit CopperPourPipelineSolver BRep output; imported as already-filled polygons without KiCad refill",
+    "physical_copper_layers": 6,
+    "signal_routing_layers": 5,
+    "reserved_reference_layer": "In1.Cu GND",
+    "rf_geometry": {
+      "track_width_mm": 0.199,
+      "nominal_coplanar_gap_mm": 0.15,
+      "pour_trace_clearance_mm": 0.16,
+      "continuous_top_coplanar_ground": false,
+      "impedance": "50 ohm target geometry; top ground flanks interrupted near pads and other copper; no field-solver or measured impedance verification"
+    },
+    "ground_pour_layers": [
+      "bottom",
+      "inner1",
+      "top"
+    ],
+    "automatic_reference_label_count": 11,
+    "reference_label_policy": {
+      "source": "attempts/repair26/labels-silk-clear.json",
+      "preserved_reference_data": true,
+      "unplaced_reference_layer": "F.Fab",
+      "fabrication_positions": "native component packing centers",
+      "hide_unplaced_silkscreen": true
+    },
+    "manual_component_placement": false,
+    "manual_copper_routing_or_editing": false
+  },
+  "wall_clock": {
+    "start_utc": "2026-12-14T11:23:47.452792+00:00",
+    "end_utc": "2026-12-14T14:23:36.233573+00:00",
+    "seconds": 10788.768,
+    "limit_seconds": 10800
+  },
+  "cost": {
+    "heyPCB_usd": 0,
+    "external_routing_api_usd": 0,
+    "llm_cost_usd": null,
+    "note": "No paid external PCB service used. Model billing was not available."
+  },
+  "versions": {
+    "tscircuit": "0.0.3350",
+    "@tscircuit/core": "0.0.2531",
+    "@tscircuit/capacity-autorouter": "0.0.1178",
+    "@tscircuit/fanout-solver": "0.0.108",
+    "@tscircuit/copper-pour-solver": "0.0.74",
+    "calculate-packing": "0.0.90",
+    "Node": "v22.23.4",
+    "Bun": "1.3.13",
+    "KiCad": "10.0.5"
+  },
+  "recording": {
+    "frames": 395,
+    "phases": {
+      "place": 218,
+      "route": 170,
+      "pour": 7
+    },
+    "reconstructed_frames": 384,
+    "log": "frames/log.jsonl",
+    "note": "Actual packing snapshots and native autorouter outputs retained; trace and pour reveals are explicitly marked reconstructed."
+  },
+  "visual_verdict": [
+    "The large modem occupies the lower left, the host sits above it, and flash is at the lower right; the castellation ring remains clear.",
+    "The LTE, GNSS and 2.4 GHz connector groups sit close to their associated devices, with short RF paths on the top layer.",
+    "Dense via fanout and long internal signal runs remain visible; the sparse silkscreen is clearer, while the fabrication drawing carries the remaining references."
+  ],
+  "tool_limitations": [
+    "The native router produced connected geometry but did not satisfy every KiCad copper and hole-spacing check within the time budget.",
+    "Pipeline 9 trials encountered CK ran out of iterations and static reachability failures.",
+    "Pipeline 10 rejected the board because it requires exactly two BGAs; this board has one.",
+    "Pipeline 11 simplification was rejected by its own DRC regression guard."
+  ],
+  "artifacts": {
+    "project_archive": "c1-deliverables.zip",
+    "recording_archive": "c1-recording.zip",
+    "assembly": "assembly.png",
+    "assembly_svg": "assembly.svg",
+    "board": "out/c1.kicad_pcb",
+    "project": "out/c1.kicad_pro",
+    "combined": "combined.png",
+    "top3d": "top3d.png",
+    "drc": "drc.json",
+    "all_track_errors": "drc-all-track-errors.json",
+    "autorouter_data": "out/autorouter",
+    "frames": "frames"
+  },
+  "board_sha256": "9858ea471f7ecabd1d3add78c532974b384375ec613de84fc91fe12ee957f5c2",
+  "requirements": {
+    "all_78_footprints_on_top": true,
+    "original_j20_pad_geometry_and_nets": true,
+    "component_keep_in_and_courtyards": true,
+    "six_layers_and_required_physical_geometry": true,
+    "native_placement_and_copper_audit": true,
+    "zero_unconnected": true,
+    "zero_drc_errors": false,
+    "zero_schematic_parity_issues": true,
+    "rf_top_layer_0199mm_no_vias": true,
+    "rf_centerline_in1_ground_coverage": true,
+    "continuous_grounded_coplanar_rf_demonstrated": false,
+    "verified_50ohm_impedance": false,
+    "recording_150_to_400_frames": true
+  }
+}

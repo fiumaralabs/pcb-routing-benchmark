@@ -1,0 +1,154 @@
+{"frame": 1, "t": 1342.5, "phase": "place", "step": "parked (input)", "placed": 1, "vias": 0, "unrouted": 315}
+{"frame": 2, "t": 1789.0, "phase": "place", "step": "J20 edge pads + 33x31 outline", "placed": 2, "vias": 0, "unrouted": 314}
+{"frame": 3, "t": 1805.6, "phase": "place", "step": "U3 nRF93M1 modem + J1 LTE U.FL", "placed": 4, "vias": 0, "unrouted": 314}
+{"frame": 4, "t": 1811.8, "phase": "place", "step": "R74/R75 modem debug 1k, in line with pads 3/4", "placed": 6, "vias": 0, "unrouted": 314}
+{"frame": 5, "t": 1814.3, "phase": "place", "step": "modem VIN HF bank C1/C4-C7 at U3.42/43", "placed": 10, "vias": 0, "unrouted": 315}
+{"frame": 6, "t": 1816.3, "phase": "place", "step": "C2/C3 100uF modem bulk", "placed": 12, "vias": 0, "unrouted": 315}
+{"frame": 7, "t": 1818.9, "phase": "place", "step": "SIM2 22R/33pF filters between modem escape ring and top pads", "placed": 18, "vias": 0, "unrouted": 315}
+{"frame": 8, "t": 1823.5, "phase": "place", "step": "R72/R70 STATUS/CTS 1k + C22 MODEM_IO bypass at modem top row", "placed": 21, "vias": 0, "unrouted": 315}
+{"frame": 9, "t": 1825.1, "phase": "place", "step": "U5 nRF54L15 host, bottom-right near host edge pads", "placed": 22, "vias": 0, "unrouted": 315}
+{"frame": 10, "t": 1828.7, "phase": "place", "step": "host DC/DC corner: L3, FB2, DECD/DECA caps, VDD caps", "placed": 30, "vias": 0, "unrouted": 315}
+{"frame": 11, "t": 1831.8, "phase": "place", "step": "Y1 32 MHz + Y2 32.768 kHz at XC/XL pins, VDD10/22/36 caps", "placed": 35, "vias": 0, "unrouted": 315}
+{"frame": 12, "t": 1837.5, "phase": "place", "step": "BLE pi-match L4-L6/C40-C42 + J2 U.FL straight above U5 ANT", "placed": 43, "vias": 0, "unrouted": 315}
+{"frame": 13, "t": 1840.3, "phase": "place", "step": "U8 QSPI flash + pull-ups + bypass, right column", "placed": 48, "vias": 0, "unrouted": 315}
+{"frame": 14, "t": 1842.4, "phase": "place", "step": "nRESET RC: R33/R34/C45", "placed": 51, "vias": 0, "unrouted": 315}
+{"frame": 15, "t": 1845.2, "phase": "place", "step": "modem UART 1k column R68/R69/R71/R73 + Q1 POWERKEY/RESET FETs at modem right side", "placed": 56, "vias": 0, "unrouted": 315}
+{"frame": 16, "t": 1849.8, "phase": "place", "step": "R66/R67 gate pull-downs, R27 SIM1_DET pull-up", "placed": 59, "vias": 0, "unrouted": 315}
+{"frame": 17, "t": 1852.9, "phase": "place", "step": "SIM1 22R/33pF filters under modem SIM1 pins", "placed": 65, "vias": 0, "unrouted": 315}
+{"frame": 18, "t": 1855.4, "phase": "place", "step": "TPS628437 1V8 buck: U1, L1, C8 in, C9 out", "placed": 69, "vias": 0, "unrouted": 315}
+{"frame": 19, "t": 1857.4, "phase": "place", "step": "U10 MIA-M10Q GNSS + J10 U.FL in bottom-left corner", "placed": 71, "vias": 0, "unrouted": 315}
+{"frame": 20, "t": 1860.4, "phase": "place", "step": "GNSS bypass/0R + SIM1 VOUT cap", "placed": 76, "vias": 0, "unrouted": 315}
+{"frame": 21, "t": 1862.4, "phase": "place", "step": "R90/R91 I2C pull-ups \u2014 all 78 placed", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": 22, "t": 1990.8, "phase": "route", "step": "RF50: LTE_ANT J1->U3.35 (3.5 mm) and GNSS_ANT J10->U10.B9 (1.9 mm), straight on F.Cu", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": 23, "t": 2089.6, "phase": "route", "step": "RF50: BLE pi-match chain U5.31-L4-L5-L6-J2 with shunts C40/C41/C42", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": 24, "t": 2467.9, "phase": "route", "step": "power: In1 GND plane, In3 1V8 plane + VIN island, F.Cu VIN pour, 19 power vias", "placed": 78, "vias": 20, "unrouted": 326}
+{"frame": 25, "t": 2568.6, "phase": "route", "step": "power: 1V8 decoupling stubs + VIN feed to buck on In3, zones filled", "placed": 78, "vias": 20, "unrouted": 250}
+{"frame": 26, "t": 3077.7, "phase": "route", "step": "Freerouting pass 1 (420 s budget, F/In2/In4/B)", "placed": 78, "vias": 94, "unrouted": 16, "reconstructed": false}
+{"frame": 27, "t": 3430.7, "phase": "route", "step": "Freerouting pass 2 (9 open nets, 300 s)", "placed": 78, "vias": 97, "unrouted": 14, "reconstructed": false}
+{"frame": 28, "t": 3676.9, "phase": "route", "step": "rip-up: back to manual RF/power state to fix DC/DC corner congestion", "placed": 78, "vias": 20, "unrouted": 250}
+{"frame": 29, "t": 3724.0, "phase": "place", "step": "decongest: DECA/DECD filter shifted left, C40 off the GPIO/SWD pins", "placed": 78, "vias": 20, "unrouted": 250}
+{"frame": 30, "t": 3809.0, "phase": "route", "step": "hand-routed DC/DC corner: DCC, DECD, DECA (+In4 link)", "placed": 78, "vias": 22, "unrouted": 242}
+{"frame": 31, "t": 3814.7, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 22, "unrouted": 241, "reconstructed": true}
+{"frame": 32, "t": 3820.4, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_CLK (+7 items)", "placed": 78, "vias": 22, "unrouted": 239, "reconstructed": true}
+{"frame": 33, "t": 3826.1, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_IO (+6 items)", "placed": 78, "vias": 22, "unrouted": 237, "reconstructed": true}
+{"frame": 34, "t": 3831.8, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_RST (+10 items)", "placed": 78, "vias": 22, "unrouted": 235, "reconstructed": true}
+{"frame": 35, "t": 3837.5, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 24, "unrouted": 231, "reconstructed": true}
+{"frame": 36, "t": 3843.2, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_CTS (+2 items)", "placed": 78, "vias": 24, "unrouted": 230, "reconstructed": true}
+{"frame": 37, "t": 3848.9, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_USB_DN (+6 items)", "placed": 78, "vias": 24, "unrouted": 229, "reconstructed": true}
+{"frame": 38, "t": 3854.5, "phase": "route", "step": "Freerouting pass 3 reveal: FLASH_RESET (+2 items)", "placed": 78, "vias": 24, "unrouted": 228, "reconstructed": true}
+{"frame": 39, "t": 3860.2, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_STATUS (+3 items)", "placed": 78, "vias": 24, "unrouted": 227, "reconstructed": true}
+{"frame": 40, "t": 3865.9, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_IO_1V8 (+3 items)", "placed": 78, "vias": 24, "unrouted": 226, "reconstructed": true}
+{"frame": 41, "t": 3871.6, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_USB_DP (+4 items)", "placed": 78, "vias": 24, "unrouted": 225, "reconstructed": true}
+{"frame": 42, "t": 3877.3, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_RST_RAW (+3 items)", "placed": 78, "vias": 24, "unrouted": 224, "reconstructed": true}
+{"frame": 43, "t": 3883.0, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_CLK_RAW (+3 items)", "placed": 78, "vias": 24, "unrouted": 223, "reconstructed": true}
+{"frame": 44, "t": 3888.7, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_USB_VBUS (+6 items)", "placed": 78, "vias": 25, "unrouted": 222, "reconstructed": true}
+{"frame": 45, "t": 3894.4, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_IO_RAW (+3 items)", "placed": 78, "vias": 25, "unrouted": 221, "reconstructed": true}
+{"frame": 46, "t": 3900.1, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 25, "unrouted": 215, "reconstructed": true}
+{"frame": 47, "t": 3905.8, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_VOUT (+5 items)", "placed": 78, "vias": 26, "unrouted": 214, "reconstructed": true}
+{"frame": 48, "t": 3911.5, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_nRESET (+10 items)", "placed": 78, "vias": 26, "unrouted": 211, "reconstructed": true}
+{"frame": 49, "t": 3917.2, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 27, "unrouted": 207, "reconstructed": true}
+{"frame": 50, "t": 3922.9, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_RTS (+2 items)", "placed": 78, "vias": 27, "unrouted": 206, "reconstructed": true}
+{"frame": 51, "t": 3928.6, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 27, "unrouted": 199, "reconstructed": true}
+{"frame": 52, "t": 3934.3, "phase": "route", "step": "Freerouting pass 3 reveal: FLASH_MOSI (+10 items)", "placed": 78, "vias": 28, "unrouted": 199, "reconstructed": true}
+{"frame": 53, "t": 3940.0, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 28, "unrouted": 194, "reconstructed": true}
+{"frame": 54, "t": 3945.6, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_DEBUG_RX (+2 items)", "placed": 78, "vias": 28, "unrouted": 193, "reconstructed": true}
+{"frame": 55, "t": 3951.3, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_MODEM_DEBUG_TX (+3 items)", "placed": 78, "vias": 28, "unrouted": 192, "reconstructed": true}
+{"frame": 56, "t": 3957.0, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_DEBUG_TX (+2 items)", "placed": 78, "vias": 28, "unrouted": 191, "reconstructed": true}
+{"frame": 57, "t": 3962.7, "phase": "route", "step": "Freerouting pass 3 reveal: FLASH_WP (+2 items)", "placed": 78, "vias": 28, "unrouted": 190, "reconstructed": true}
+{"frame": 58, "t": 3968.4, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_MODEM_DEBUG_RX (+3 items)", "placed": 78, "vias": 28, "unrouted": 189, "reconstructed": true}
+{"frame": 59, "t": 3974.1, "phase": "route", "step": "Freerouting pass 3 reveal: SIM2_DET (+5 items)", "placed": 78, "vias": 29, "unrouted": 188, "reconstructed": true}
+{"frame": 60, "t": 3979.8, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_TX (+2 items)", "placed": 78, "vias": 29, "unrouted": 187, "reconstructed": true}
+{"frame": 61, "t": 3985.5, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 29, "unrouted": 180, "reconstructed": true}
+{"frame": 62, "t": 3991.2, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 30, "unrouted": 173, "reconstructed": true}
+{"frame": 63, "t": 3996.9, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_RX (+2 items)", "placed": 78, "vias": 30, "unrouted": 172, "reconstructed": true}
+{"frame": 64, "t": 4002.6, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_RESET (+15 items)", "placed": 78, "vias": 31, "unrouted": 172, "reconstructed": true}
+{"frame": 65, "t": 4008.3, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 32, "unrouted": 166, "reconstructed": true}
+{"frame": 66, "t": 4014.0, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_POWERKEY (+9 items)", "placed": 78, "vias": 32, "unrouted": 166, "reconstructed": true}
+{"frame": 67, "t": 4019.7, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_NETWORK (+2 items)", "placed": 78, "vias": 32, "unrouted": 165, "reconstructed": true}
+{"frame": 68, "t": 4025.4, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_TX (+14 items)", "placed": 78, "vias": 34, "unrouted": 165, "reconstructed": true}
+{"frame": 69, "t": 4031.1, "phase": "route", "step": "Freerouting pass 3 reveal: GPIO2 (+9 items)", "placed": 78, "vias": 36, "unrouted": 164, "reconstructed": true}
+{"frame": 70, "t": 4036.7, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 37, "unrouted": 160, "reconstructed": true}
+{"frame": 71, "t": 4042.4, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_nRESET (+8 items)", "placed": 78, "vias": 39, "unrouted": 159, "reconstructed": true}
+{"frame": 72, "t": 4048.1, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 39, "unrouted": 154, "reconstructed": true}
+{"frame": 73, "t": 4053.8, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_RESET_IC (+9 items)", "placed": 78, "vias": 41, "unrouted": 155, "reconstructed": true}
+{"frame": 74, "t": 4059.5, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_RX (+10 items)", "placed": 78, "vias": 44, "unrouted": 155, "reconstructed": true}
+{"frame": 75, "t": 4065.2, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_CTS (+8 items)", "placed": 78, "vias": 46, "unrouted": 154, "reconstructed": true}
+{"frame": 76, "t": 4070.9, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 46, "unrouted": 151, "reconstructed": true}
+{"frame": 77, "t": 4076.6, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 46, "unrouted": 144, "reconstructed": true}
+{"frame": 78, "t": 4082.3, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 46, "unrouted": 139, "reconstructed": true}
+{"frame": 79, "t": 4088.0, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 46, "unrouted": 135, "reconstructed": true}
+{"frame": 80, "t": 4093.7, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_SWDCLK (+8 items)", "placed": 78, "vias": 46, "unrouted": 134, "reconstructed": true}
+{"frame": 81, "t": 4099.4, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_SPI_CS (+9 items)", "placed": 78, "vias": 47, "unrouted": 133, "reconstructed": true}
+{"frame": 82, "t": 4105.1, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_SWDIO (+7 items)", "placed": 78, "vias": 47, "unrouted": 132, "reconstructed": true}
+{"frame": 83, "t": 4110.8, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_POWERKEY (+16 items)", "placed": 78, "vias": 49, "unrouted": 132, "reconstructed": true}
+{"frame": 84, "t": 4116.5, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+9 items)", "placed": 78, "vias": 50, "unrouted": 131, "reconstructed": true}
+{"frame": 85, "t": 4122.2, "phase": "route", "step": "Freerouting pass 3 reveal: MODEM_POWERKEY (+9 items)", "placed": 78, "vias": 52, "unrouted": 130, "reconstructed": true}
+{"frame": 86, "t": 4127.8, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 53, "unrouted": 127, "reconstructed": true}
+{"frame": 87, "t": 4133.5, "phase": "route", "step": "Freerouting pass 3 reveal: FLASH_MISO (+15 items)", "placed": 78, "vias": 56, "unrouted": 126, "reconstructed": true}
+{"frame": 88, "t": 4139.2, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_RESET (+8 items)", "placed": 78, "vias": 59, "unrouted": 126, "reconstructed": true}
+{"frame": 89, "t": 4144.9, "phase": "route", "step": "Freerouting pass 3 reveal: GPIO3 (+8 items)", "placed": 78, "vias": 60, "unrouted": 125, "reconstructed": true}
+{"frame": 90, "t": 4150.6, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 63, "unrouted": 118, "reconstructed": true}
+{"frame": 91, "t": 4156.3, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_XC1 (+6 items)", "placed": 78, "vias": 63, "unrouted": 117, "reconstructed": true}
+{"frame": 92, "t": 4162.0, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_XC2 (+4 items)", "placed": 78, "vias": 63, "unrouted": 116, "reconstructed": true}
+{"frame": 93, "t": 4167.7, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 63, "unrouted": 111, "reconstructed": true}
+{"frame": 94, "t": 4173.4, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_STATUS (+16 items)", "placed": 78, "vias": 67, "unrouted": 110, "reconstructed": true}
+{"frame": 95, "t": 4179.1, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_RESET_IC (+10 items)", "placed": 78, "vias": 68, "unrouted": 107, "reconstructed": true}
+{"frame": 96, "t": 4184.8, "phase": "route", "step": "Freerouting pass 3 reveal: GPIO4 (+9 items)", "placed": 78, "vias": 68, "unrouted": 106, "reconstructed": true}
+{"frame": 97, "t": 4190.5, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_DET_N (+9 items)", "placed": 78, "vias": 69, "unrouted": 108, "reconstructed": true}
+{"frame": 98, "t": 4196.2, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_RST_RAW (+7 items)", "placed": 78, "vias": 71, "unrouted": 107, "reconstructed": true}
+{"frame": 99, "t": 4201.9, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_IO_RAW (+2 items)", "placed": 78, "vias": 71, "unrouted": 106, "reconstructed": true}
+{"frame": 100, "t": 4207.6, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_CLK_RAW (+2 items)", "placed": 78, "vias": 71, "unrouted": 105, "reconstructed": true}
+{"frame": 101, "t": 4213.3, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_NETWORK (+9 items)", "placed": 78, "vias": 73, "unrouted": 104, "reconstructed": true}
+{"frame": 102, "t": 4218.9, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_POWERKEY (+16 items)", "placed": 78, "vias": 75, "unrouted": 102, "reconstructed": true}
+{"frame": 103, "t": 4224.6, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_UART_TX (+13 items)", "placed": 78, "vias": 77, "unrouted": 101, "reconstructed": true}
+{"frame": 104, "t": 4230.3, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 77, "unrouted": 97, "reconstructed": true}
+{"frame": 105, "t": 4236.0, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_RESET (+8 items)", "placed": 78, "vias": 77, "unrouted": 95, "reconstructed": true}
+{"frame": 106, "t": 4241.7, "phase": "route", "step": "Freerouting pass 3 reveal: GPIO5 (+14 items)", "placed": 78, "vias": 79, "unrouted": 94, "reconstructed": true}
+{"frame": 107, "t": 4247.4, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_DECA (+11 items)", "placed": 78, "vias": 80, "unrouted": 92, "reconstructed": true}
+{"frame": 108, "t": 4253.1, "phase": "route", "step": "Freerouting pass 3 reveal: FLASH_MOSI (+11 items)", "placed": 78, "vias": 82, "unrouted": 91, "reconstructed": true}
+{"frame": 109, "t": 4258.8, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 83, "unrouted": 88, "reconstructed": true}
+{"frame": 110, "t": 4264.5, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_TX (+15 items)", "placed": 78, "vias": 87, "unrouted": 87, "reconstructed": true}
+{"frame": 111, "t": 4270.2, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_DET_N (+9 items)", "placed": 78, "vias": 88, "unrouted": 83, "reconstructed": true}
+{"frame": 112, "t": 4275.9, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_UART_RX (+12 items)", "placed": 78, "vias": 89, "unrouted": 82, "reconstructed": true}
+{"frame": 113, "t": 4281.6, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 89, "unrouted": 78, "reconstructed": true}
+{"frame": 114, "t": 4287.3, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_MODEM_RX (+10 items)", "placed": 78, "vias": 91, "unrouted": 77, "reconstructed": true}
+{"frame": 115, "t": 4293.0, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_RST (+8 items)", "placed": 78, "vias": 92, "unrouted": 75, "reconstructed": true}
+{"frame": 116, "t": 4298.7, "phase": "route", "step": "Freerouting pass 3 reveal: GNSS_HOST_TX (+11 items)", "placed": 78, "vias": 95, "unrouted": 75, "reconstructed": true}
+{"frame": 117, "t": 4304.4, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_IO (+16 items)", "placed": 78, "vias": 95, "unrouted": 73, "reconstructed": true}
+{"frame": 118, "t": 4310.0, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 95, "unrouted": 68, "reconstructed": true}
+{"frame": 119, "t": 4315.7, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_CLK (+14 items)", "placed": 78, "vias": 95, "unrouted": 66, "reconstructed": true}
+{"frame": 120, "t": 4321.4, "phase": "route", "step": "Freerouting pass 3 reveal: SIM1_VOUT (+15 items)", "placed": 78, "vias": 97, "unrouted": 64, "reconstructed": true}
+{"frame": 121, "t": 4327.1, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 97, "unrouted": 59, "reconstructed": true}
+{"frame": 122, "t": 4332.8, "phase": "route", "step": "Freerouting pass 3 reveal: GNSS_G7 (+12 items)", "placed": 78, "vias": 99, "unrouted": 58, "reconstructed": true}
+{"frame": 123, "t": 4338.5, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+16 items)", "placed": 78, "vias": 99, "unrouted": 53, "reconstructed": true}
+{"frame": 124, "t": 4344.2, "phase": "route", "step": "Freerouting pass 3 reveal: GNSS_F9 (+8 items)", "placed": 78, "vias": 101, "unrouted": 52, "reconstructed": true}
+{"frame": 125, "t": 4349.9, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_I2C_SCL (+6 items)", "placed": 78, "vias": 102, "unrouted": 51, "reconstructed": true}
+{"frame": 126, "t": 4355.6, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_I2C_SDA (+15 items)", "placed": 78, "vias": 102, "unrouted": 49, "reconstructed": true}
+{"frame": 127, "t": 4361.3, "phase": "route", "step": "Freerouting pass 3 reveal: GNSS_HOST_TX (+11 items)", "placed": 78, "vias": 105, "unrouted": 48, "reconstructed": true}
+{"frame": 128, "t": 4367.0, "phase": "route", "step": "Freerouting pass 3 reveal: GNSS_RESERVED_LINK (+1 items)", "placed": 78, "vias": 105, "unrouted": 47, "reconstructed": true}
+{"frame": 129, "t": 4372.7, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+16 items)", "placed": 78, "vias": 106, "unrouted": 37, "reconstructed": true}
+{"frame": 130, "t": 4378.4, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_XL1 (+3 items)", "placed": 78, "vias": 106, "unrouted": 36, "reconstructed": true}
+{"frame": 131, "t": 4384.1, "phase": "route", "step": "Freerouting pass 3 reveal: GPIO0_AIN0 (+12 items)", "placed": 78, "vias": 108, "unrouted": 35, "reconstructed": true}
+{"frame": 132, "t": 4389.8, "phase": "route", "step": "Freerouting pass 3 reveal: HOST_XL2 (+6 items)", "placed": 78, "vias": 108, "unrouted": 34, "reconstructed": true}
+{"frame": 133, "t": 4395.5, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+16 items)", "placed": 78, "vias": 109, "unrouted": 30, "reconstructed": true}
+{"frame": 134, "t": 4401.1, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_SPI_MISO (+6 items)", "placed": 78, "vias": 110, "unrouted": 29, "reconstructed": true}
+{"frame": 135, "t": 4406.8, "phase": "route", "step": "Freerouting pass 3 reveal: U1_SW (+4 items)", "placed": 78, "vias": 110, "unrouted": 28, "reconstructed": true}
+{"frame": 136, "t": 4412.5, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+8 items)", "placed": 78, "vias": 110, "unrouted": 22, "reconstructed": true}
+{"frame": 137, "t": 4418.2, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_SPI_SCK (+9 items)", "placed": 78, "vias": 111, "unrouted": 21, "reconstructed": true}
+{"frame": 138, "t": 4423.9, "phase": "route", "step": "Freerouting pass 3 reveal: GPIO1_AIN1 (+9 items)", "placed": 78, "vias": 112, "unrouted": 20, "reconstructed": true}
+{"frame": 139, "t": 4429.6, "phase": "route", "step": "Freerouting pass 3 reveal: CARRIER_SPI_MOSI (+7 items)", "placed": 78, "vias": 113, "unrouted": 19, "reconstructed": true}
+{"frame": 140, "t": 4435.3, "phase": "route", "step": "Freerouting pass 3 reveal: GND (+9 items)", "placed": 78, "vias": 114, "unrouted": 14, "reconstructed": true}
+{"frame": 141, "t": 4441.0, "phase": "route", "step": "Freerouting full pass 3 (600 s) after decongestion", "placed": 78, "vias": 114, "unrouted": 14, "reconstructed": false}
+{"frame": 142, "t": 4481.3, "phase": "pour", "step": "F.Cu + B.Cu GND pours", "placed": 78, "vias": 114, "unrouted": 10}
+{"frame": 143, "t": 4542.5, "phase": "pour", "step": "F.Cu + B.Cu GND pours, solid pad connection", "placed": 78, "vias": 114, "unrouted": 9}
+{"frame": 144, "t": 4629.7, "phase": "pour", "step": "work copy moved to out/ with original project rules; zones refilled", "placed": 78, "vias": 114, "unrouted": 8}
+{"frame": 145, "t": 5389.2, "phase": "route", "step": "manual: escape vias for last 5 nets, GPIO5 In2 re-route", "placed": 78, "vias": 123, "unrouted": 7}
+{"frame": 146, "t": 5429.4, "phase": "route", "step": "manual In2: FLASH_SCK U5.17 -> U8.6", "placed": 78, "vias": 123, "unrouted": 6}
+{"frame": 147, "t": 5467.7, "phase": "route", "step": "manual In2: FLASH_CS U5.21 -> R30/U8.1", "placed": 78, "vias": 123, "unrouted": 5}
+{"frame": 148, "t": 5488.0, "phase": "route", "step": "manual In2: I2C SCL U5.39 -> R90/J20.31", "placed": 78, "vias": 123, "unrouted": 4}
+{"frame": 149, "t": 5581.0, "phase": "route", "step": "manual: RTS on B.Cu, GNSS_HOST_RX on In2, zones refilled", "placed": 78, "vias": 123, "unrouted": 2}
+{"frame": 150, "t": 5832.4, "phase": "route", "step": "DRC fixes: re-routed 7 segments (hole/edge/RF clearance), SDA via B.Cu", "placed": 78, "vias": 124, "unrouted": 2}
+{"frame": 151, "t": 5934.9, "phase": "pour", "step": "GND: 7 exposed-pad vias under U5, J2 tab vias, zones refilled", "placed": 78, "vias": 133, "unrouted": 1}
+{"frame": 152, "t": 5996.6, "phase": "pour", "step": "GND vias beside J2 tabs (outside U.FL keepout), zones refilled", "placed": 78, "vias": 133, "unrouted": 1}
+{"frame": 153, "t": 6095.0, "phase": "pour", "step": "GND island fixes (buck GND, Q1 source) - fully connected", "placed": 78, "vias": 135, "unrouted": 0}
+{"frame": 154, "t": 6172.8, "phase": "pour", "step": "silkscreen cleanup: crowded refdes hidden - DRC 0/0/0", "placed": 78, "vias": 135, "unrouted": 0}

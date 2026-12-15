@@ -1,0 +1,12 @@
+import {Client} from './KiCAD-MCP-Server-main/node_modules/@modelcontextprotocol/sdk/dist/esm/client/index.js';
+import {StdioClientTransport} from './KiCAD-MCP-Server-main/node_modules/@modelcontextprotocol/sdk/dist/esm/client/stdio.js';
+import {createServer} from 'node:http';
+import {appendFileSync,createWriteStream,writeFileSync} from 'node:fs';
+const root=process.cwd();
+const transport=new StdioClientTransport({command:'/home/benchmark/.local/bin/node',args:[root+'/tooling/KiCAD-MCP-Server-main/dist/index.js'],cwd:root,env:{...process.env,KICAD_BACKEND:'swig',KICAD_PYTHON:'/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3',PYTHONPATH:root+'/tooling/pydeps:/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/lib/python3.9/site-packages',KICAD_MCP_TOOLBOXES:'all',TMPDIR:root+'/tooling',LOG_LEVEL:'warn'},stderr:'pipe'});
+transport.stderr?.pipe(createWriteStream(root+'/logs/server-stderr.log'));
+const client=new Client({name:'contest-workdir-client',version:'1.0'});
+await client.connect(transport);
+const inventory=await client.listTools();
+writeFileSync(root+'/tooling/tool-inventory.json',JSON.stringify(inventory,null,2));
+createServer(async(req,res)=>{let body='';for await(const chunk of req) body+=chunk;try{const call=JSON.parse(body);appendFileSync(root+'/logs/mcp-calls.jsonl',JSON.stringify({t:new Date().toISOString(),...call})+'\n');const result=await client.callTool(call,undefined,{timeout:7200000});appendFileSync(root+'/logs/mcp-results.jsonl',JSON.stringify({t:new Date().toISOString(),name:call.name,result})+'\n');res.end(JSON.stringify(result));}catch(e){res.statusCode=500;res.end(JSON.stringify({error:String(e)}));}}).listen(3210,'127.0.0.1',()=>console.log('MCP bridge ready; '+inventory.tools.length+' tools'));

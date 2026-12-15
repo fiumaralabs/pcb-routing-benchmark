@@ -1,0 +1,156 @@
+{
+  "placement": {
+    "g0": 3.1,
+    "gap": 0.018,
+    "s5": 2,
+    "host": 1,
+    "s": 1,
+    "extra5": 0.1,
+    "ms5": 0,
+    "edge": 0.5,
+    "macro": "U8 L4 J2 J1 U1 U10 J10",
+    "power": "U1 L1 C8 C9",
+    "order": "R24 R25 R26 C40 C41 C42 L3 FB2 C35 C36 C39 C37 C34 C31 C32 C33 C30 C8 C9 C4 C5 C6 C7 C1 C2 C3 C22 C26 C43 C80 C81 R33 C44 Q1 R21 R22 R23 R68 R69 R70 R71 R72 R73 R74 R75 R80 R81 R30 R31 R32 R34 R66 R67 R90 R91 R27 C45 C23 C24 C25 C27 C28 C29",
+    "local": false,
+    "sm": 1,
+    "gs": 0,
+    "gmac": 0.018,
+    "gap5": 0.018,
+    "gnss": "U10 J10"
+  },
+  "routing": {
+    "reserve": true,
+    "reserveSize": 0.06,
+    "cross": 0.02,
+    "reuse": true,
+    "hostOnly": false,
+    "vc": 15000,
+    "hh": 1.38,
+    "fast": 28000,
+    "hw": 0.1,
+    "strong": true,
+    "below": true,
+    "tune": true,
+    "early": [
+      7,
+      8,
+      15,
+      21,
+      11,
+      42,
+      29,
+      39,
+      9,
+      3,
+      5,
+      18,
+      19
+    ]
+  },
+  "recover": [
+    {
+      "deferGroundVias": true
+    },
+    {
+      "pairs": 1,
+      "tries": 2,
+      "layers": 1
+    }
+  ],
+  "retry": [
+    {
+      "router": {
+        "fourth": 1070
+      },
+      "jobs": [
+        "C43.1",
+        "U5.4 J20.23",
+        "Q1.5 U5.16",
+        {
+          "pins": "Q1.2 U5.15",
+          "grid": {
+            "width": 0.1,
+            "top": true,
+            "step": 0.025
+          }
+        },
+        "Q1.3 U3.15"
+      ]
+    },
+    {
+      "jobs": [
+        "Q1.3 U3.15",
+        {
+          "pins": "U5.39 J20.31",
+          "last": {
+            "pairs": 1,
+            "layers": 4,
+            "tries": 8
+          }
+        }
+      ]
+    },
+    {
+      "jobs": [
+        {
+          "pins": "Q1.4",
+          "grid": {
+            "allowViaInPad": true,
+            "tight": true
+          }
+        },
+        "Q1.5 U5.16",
+        "Q1.3 U3.15"
+      ]
+    }
+  ],
+  "regulator": {},
+  "tune": {
+    "quick": true,
+    "excess": 4.3,
+    "branch": true
+  },
+  "planes": {
+    "exclusive": true,
+    "extra": 2,
+    "tries": 8,
+    "addVIP": 1
+  },
+  "stitches": {
+    "rf": {
+      "pitch": [
+        0.75
+      ],
+      "sep": 1.1
+    },
+    "ep": {
+      "pitch": [
+        1.45
+      ],
+      "sep": 1.25
+    },
+    "thermal": {
+      "pitch": [
+        2.67
+      ],
+      "sep": 2.1
+    }
+  },
+  "returns": [
+    [
+      0.98,
+      "U5.32 U10.A9 U10.C9 C41.2 C42.2 C40.2 U1.3 C9.2 C8.2 U3.34"
+    ],
+    [
+      1.4,
+      "C4.2 C1.2 U3.41 U3.44 C34.2 C37.2 C39.2 C31.2 C32.2 C33.2 C43.2 C30.2 C80.2 C81.2 Y1.2 Y1.4 U5.44 U8.4"
+    ],
+    [
+      2.05,
+      "C2.2 C3.2 C22.2 U3.90 U3.92 U10.E4"
+    ]
+  ],
+  "legend": {
+    "number": true
+  }
+}

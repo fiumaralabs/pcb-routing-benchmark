@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import { AutoroutingPipelineSolver, AutoroutingPipelineSolver7_MultiGraph, AutoroutingPipelineSolver8, AutoroutingPipelineSolver4 } from '@tscircuit/capacity-autorouter';
+const label=process.argv[2]||'ring7',name=process.argv[3]||'route1',version=process.argv[4]||'9',effort=Number(process.argv[5]||1),dir=`attempts/${label}/${name}`;
+fs.mkdirSync(dir,{recursive:true});
+const input=JSON.parse(fs.readFileSync(`attempts/${label}/${process.argv[6]||'route-input.json'}`,'utf8'));
+const Cls={'9':AutoroutingPipelineSolver,'8':AutoroutingPipelineSolver8,'7':AutoroutingPipelineSolver7_MultiGraph,'4':AutoroutingPipelineSolver4}[version];
+const solver=new Cls(input,{effort,cacheProvider:null});let lastPhase='',lastTime=0,steps=0;const start=Date.now();
+function saveSnapshot(phase){try{const output=solver.getOutputSimpleRouteJson();fs.writeFileSync(`${dir}/snapshot-${String(steps++).padStart(3,'0')}-${phase}.json`,JSON.stringify(output));}catch(e){fs.appendFileSync(`${dir}/snapshots.log`,`${phase}: ${e.message}\n`)}}
+try{while(!solver.solved&&!solver.failed){solver.step();const phase=solver.getCurrentPhase?.()||'solve';if(phase!==lastPhase){console.log(JSON.stringify({phase,t:(Date.now()-start)/1000,iterations:solver.iterations}));saveSnapshot(phase);lastPhase=phase;}if(Date.now()-lastTime>15000){lastTime=Date.now();console.log(JSON.stringify({phase,t:(Date.now()-start)/1000,iterations:solver.iterations,progress:solver.progress,sub:solver.activeSubSolver?.getSolverName?.(),subProgress:solver.activeSubSolver?.progress}));}if(Date.now()-start>35*60*1000){console.log('Route time limit reached');break;}}}catch(e){console.error(e.stack);fs.writeFileSync(`${dir}/exception.txt`,e.stack)}
+let output;try{output=solver.getOutputSimpleRouteJson();fs.writeFileSync(`${dir}/route-output.json`,JSON.stringify(output,null,2))}catch(e){console.error('Output:',e.stack)}
+const status={solved:solver.solved,failed:solver.failed,error:solver.error,subError:solver.activeSubSolver?.error,phase:solver.getCurrentPhase?.(),iterations:solver.iterations,seconds:(Date.now()-start)/1000,traceCount:output?.traces?.length};fs.writeFileSync(`${dir}/status.json`,JSON.stringify(status,null,2));console.log(JSON.stringify(status));

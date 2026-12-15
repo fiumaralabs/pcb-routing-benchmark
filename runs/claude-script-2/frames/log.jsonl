@@ -1,0 +1,178 @@
+{"frame": 1, "t": 5507.8, "phase": "place", "step": "J20 + outline", "placed": 1, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 2, "t": 5508.2, "phase": "place", "step": "modem: U3", "placed": 2, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 3, "t": 5508.5, "phase": "place", "step": "host: U5", "placed": 3, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 4, "t": 5508.9, "phase": "place", "step": "rf connectors: J1", "placed": 4, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 5, "t": 5509.2, "phase": "place", "step": "rf connectors: J2", "placed": 5, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 6, "t": 5509.6, "phase": "place", "step": "rf connectors: J10", "placed": 6, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 7, "t": 5509.9, "phase": "place", "step": "VIN bank: C3", "placed": 7, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 8, "t": 5510.3, "phase": "place", "step": "VIN bank: C2", "placed": 8, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 9, "t": 5510.6, "phase": "place", "step": "VIN bank: C6", "placed": 9, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 10, "t": 5511.0, "phase": "place", "step": "VIN bank: C7", "placed": 10, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 11, "t": 5511.4, "phase": "place", "step": "VIN bank: C5", "placed": 11, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 12, "t": 5511.7, "phase": "place", "step": "VIN bank: C4", "placed": 12, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 13, "t": 5512.0, "phase": "place", "step": "VIN bank: C8", "placed": 13, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 14, "t": 5512.4, "phase": "place", "step": "1V8 buck: L1", "placed": 14, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 15, "t": 5512.7, "phase": "place", "step": "1V8 buck: U1", "placed": 15, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 16, "t": 5513.1, "phase": "place", "step": "1V8 buck: C9", "placed": 16, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 17, "t": 5513.5, "phase": "place", "step": "1V8 buck: C1", "placed": 17, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 18, "t": 5513.8, "phase": "place", "step": "host decoupling: C31", "placed": 18, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 19, "t": 5514.2, "phase": "place", "step": "host decoupling: C35", "placed": 19, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 20, "t": 5514.5, "phase": "place", "step": "host decoupling: C36", "placed": 20, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 21, "t": 5514.9, "phase": "place", "step": "host decoupling: C37", "placed": 21, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 22, "t": 5515.2, "phase": "place", "step": "host decoupling: C39", "placed": 22, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 23, "t": 5515.6, "phase": "place", "step": "host decoupling: L3", "placed": 23, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 24, "t": 5515.9, "phase": "place", "step": "host decoupling: FB2", "placed": 24, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 25, "t": 5516.3, "phase": "place", "step": "host decoupling: C34", "placed": 25, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 26, "t": 5516.7, "phase": "place", "step": "host decoupling: C33", "placed": 26, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 27, "t": 5517.1, "phase": "place", "step": "host decoupling: C30", "placed": 27, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 28, "t": 5517.5, "phase": "place", "step": "host decoupling: C32", "placed": 28, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 29, "t": 5517.8, "phase": "place", "step": "host decoupling: C43", "placed": 29, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 30, "t": 5518.2, "phase": "place", "step": "host decoupling: C80", "placed": 30, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 31, "t": 5518.6, "phase": "place", "step": "host decoupling: C81", "placed": 31, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 32, "t": 5518.9, "phase": "place", "step": "crystals: Y1", "placed": 32, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 33, "t": 5519.3, "phase": "place", "step": "crystals: Y2", "placed": 33, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 34, "t": 5519.7, "phase": "place", "step": "BLE match: L4", "placed": 34, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 35, "t": 5520.1, "phase": "place", "step": "BLE match: L5", "placed": 35, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 36, "t": 5520.5, "phase": "place", "step": "BLE match: L6", "placed": 36, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 37, "t": 5520.8, "phase": "place", "step": "BLE match: C40", "placed": 37, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 38, "t": 5521.2, "phase": "place", "step": "BLE match: C41", "placed": 38, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 39, "t": 5521.6, "phase": "place", "step": "BLE match: C42", "placed": 39, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 40, "t": 5522.0, "phase": "place", "step": "reset: R33", "placed": 40, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 41, "t": 5522.4, "phase": "place", "step": "reset: C44", "placed": 41, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 42, "t": 5522.8, "phase": "place", "step": "reset: R34", "placed": 42, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 43, "t": 5523.1, "phase": "place", "step": "reset: C45", "placed": 43, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 44, "t": 5523.5, "phase": "place", "step": "reset: R67", "placed": 44, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 45, "t": 5523.9, "phase": "place", "step": "flash: U8", "placed": 45, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 46, "t": 5524.3, "phase": "place", "step": "flash: R30", "placed": 46, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 47, "t": 5524.6, "phase": "place", "step": "flash: R31", "placed": 47, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 48, "t": 5525.0, "phase": "place", "step": "flash: R32", "placed": 48, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 49, "t": 5525.4, "phase": "place", "step": "GNSS: U10", "placed": 49, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 50, "t": 5525.8, "phase": "place", "step": "GNSS: R80", "placed": 50, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 51, "t": 5526.2, "phase": "place", "step": "GNSS: R81", "placed": 51, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 52, "t": 5526.6, "phase": "place", "step": "GNSS: C22", "placed": 52, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 53, "t": 5527.0, "phase": "place", "step": "SIM2: R26", "placed": 53, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 54, "t": 5527.3, "phase": "place", "step": "SIM2: R25", "placed": 54, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 55, "t": 5527.7, "phase": "place", "step": "SIM2: R24", "placed": 55, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 56, "t": 5528.1, "phase": "place", "step": "SIM2: C29", "placed": 56, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 57, "t": 5528.5, "phase": "place", "step": "SIM2: C28", "placed": 57, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 58, "t": 5528.9, "phase": "place", "step": "SIM2: C27", "placed": 58, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 59, "t": 5529.2, "phase": "place", "step": "SIM1: R27", "placed": 59, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 60, "t": 5529.6, "phase": "place", "step": "SIM1: C25", "placed": 60, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 61, "t": 5530.0, "phase": "place", "step": "SIM1: C24", "placed": 61, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 62, "t": 5530.3, "phase": "place", "step": "SIM1: C23", "placed": 62, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 63, "t": 5530.6, "phase": "place", "step": "SIM1: C26", "placed": 63, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 64, "t": 5531.0, "phase": "place", "step": "SIM1: R23", "placed": 64, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 65, "t": 5531.4, "phase": "place", "step": "SIM1: R22", "placed": 65, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 66, "t": 5531.8, "phase": "place", "step": "SIM1: R21", "placed": 66, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 67, "t": 5532.2, "phase": "place", "step": "modem interface: R68", "placed": 67, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 68, "t": 5532.6, "phase": "place", "step": "modem interface: R69", "placed": 68, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 69, "t": 5532.9, "phase": "place", "step": "modem interface: R70", "placed": 69, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 70, "t": 5533.4, "phase": "place", "step": "modem interface: R71", "placed": 70, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 71, "t": 5533.7, "phase": "place", "step": "modem interface: R72", "placed": 71, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 72, "t": 5534.1, "phase": "place", "step": "modem interface: R73", "placed": 72, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 73, "t": 5534.5, "phase": "place", "step": "modem interface: Q1", "placed": 73, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 74, "t": 5534.9, "phase": "place", "step": "modem interface: R66", "placed": 74, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 75, "t": 5535.3, "phase": "place", "step": "modem interface: R74", "placed": 75, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 76, "t": 5535.7, "phase": "place", "step": "modem interface: R75", "placed": 76, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 77, "t": 5536.0, "phase": "place", "step": "carrier I2C: R90", "placed": 77, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 78, "t": 5536.4, "phase": "place", "step": "carrier I2C: R91", "placed": 78, "vias": 0, "unrouted": null, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 79, "t": 5552.5, "phase": "route", "step": "RF50 antenna lines (hand-routed)", "placed": 78, "vias": 0, "unrouted": 306, "reconstructed": true, "note": "deterministic re-run of scripts/place.py after routing converged (same coordinates as the routed board)"}
+{"frame": 80, "t": 5692.6, "phase": "route", "step": "RF50 antenna lines (hand-routed)", "placed": 78, "vias": 0, "unrouted": 306, "reconstructed": true}
+{"frame": 81, "t": 5693.0, "phase": "route", "step": "net CARRIER_MODEM_DEBUG_RX", "placed": 78, "vias": 0, "unrouted": 305, "reconstructed": true}
+{"frame": 82, "t": 5693.3, "phase": "route", "step": "net CARRIER_MODEM_DEBUG_TX", "placed": 78, "vias": 0, "unrouted": 304, "reconstructed": true}
+{"frame": 83, "t": 5693.7, "phase": "route", "step": "net CARRIER_I2C_SCL", "placed": 78, "vias": 2, "unrouted": 302, "reconstructed": true}
+{"frame": 84, "t": 5694.0, "phase": "route", "step": "net CARRIER_I2C_SDA", "placed": 78, "vias": 3, "unrouted": 300, "reconstructed": true}
+{"frame": 85, "t": 5694.3, "phase": "route", "step": "net CARRIER_SPI_CS", "placed": 78, "vias": 4, "unrouted": 299, "reconstructed": true}
+{"frame": 86, "t": 5694.6, "phase": "route", "step": "net CARRIER_SPI_MISO", "placed": 78, "vias": 6, "unrouted": 298, "reconstructed": true}
+{"frame": 87, "t": 5695.0, "phase": "route", "step": "net CARRIER_SPI_MOSI", "placed": 78, "vias": 7, "unrouted": 297, "reconstructed": true}
+{"frame": 88, "t": 5695.3, "phase": "route", "step": "net CARRIER_SPI_SCK", "placed": 78, "vias": 8, "unrouted": 296, "reconstructed": true}
+{"frame": 89, "t": 5695.7, "phase": "route", "step": "net CARRIER_UART_RX", "placed": 78, "vias": 9, "unrouted": 295, "reconstructed": true}
+{"frame": 90, "t": 5696.0, "phase": "route", "step": "net CARRIER_UART_TX", "placed": 78, "vias": 10, "unrouted": 294, "reconstructed": true}
+{"frame": 91, "t": 5696.4, "phase": "route", "step": "net GPIO0_AIN0", "placed": 78, "vias": 11, "unrouted": 293, "reconstructed": true}
+{"frame": 92, "t": 5696.7, "phase": "route", "step": "net GPIO1_AIN1", "placed": 78, "vias": 12, "unrouted": 292, "reconstructed": true}
+{"frame": 93, "t": 5697.1, "phase": "route", "step": "net GPIO2", "placed": 78, "vias": 13, "unrouted": 291, "reconstructed": true}
+{"frame": 94, "t": 5697.4, "phase": "route", "step": "net GPIO3", "placed": 78, "vias": 14, "unrouted": 290, "reconstructed": true}
+{"frame": 95, "t": 5697.8, "phase": "route", "step": "net GPIO4", "placed": 78, "vias": 14, "unrouted": 289, "reconstructed": true}
+{"frame": 96, "t": 5698.1, "phase": "route", "step": "net HOST_SWDCLK", "placed": 78, "vias": 14, "unrouted": 288, "reconstructed": true}
+{"frame": 97, "t": 5698.4, "phase": "route", "step": "net HOST_SWDIO", "placed": 78, "vias": 14, "unrouted": 287, "reconstructed": true}
+{"frame": 98, "t": 5698.9, "phase": "route", "step": "net HOST_nRESET", "placed": 78, "vias": 14, "unrouted": 284, "reconstructed": true}
+{"frame": 99, "t": 5699.2, "phase": "route", "step": "net GNSS_F9", "placed": 78, "vias": 16, "unrouted": 283, "reconstructed": true}
+{"frame": 100, "t": 5699.6, "phase": "route", "step": "net GNSS_G7", "placed": 78, "vias": 18, "unrouted": 282, "reconstructed": true}
+{"frame": 101, "t": 5700.0, "phase": "route", "step": "net GNSS_HOST_RX", "placed": 78, "vias": 21, "unrouted": 281, "reconstructed": true}
+{"frame": 102, "t": 5700.3, "phase": "route", "step": "net GNSS_HOST_TX", "placed": 78, "vias": 24, "unrouted": 280, "reconstructed": true}
+{"frame": 103, "t": 5700.6, "phase": "route", "step": "net GNSS_RESERVED_LINK", "placed": 78, "vias": 24, "unrouted": 279, "reconstructed": true}
+{"frame": 104, "t": 5701.0, "phase": "route", "step": "net GPIO5", "placed": 78, "vias": 25, "unrouted": 278, "reconstructed": true}
+{"frame": 105, "t": 5701.3, "phase": "route", "step": "net FLASH_CS", "placed": 78, "vias": 28, "unrouted": 276, "reconstructed": true}
+{"frame": 106, "t": 5701.6, "phase": "route", "step": "net FLASH_MISO", "placed": 78, "vias": 31, "unrouted": 275, "reconstructed": true}
+{"frame": 107, "t": 5702.0, "phase": "route", "step": "net FLASH_MOSI", "placed": 78, "vias": 33, "unrouted": 274, "reconstructed": true}
+{"frame": 108, "t": 5702.3, "phase": "route", "step": "net FLASH_RESET", "placed": 78, "vias": 35, "unrouted": 273, "reconstructed": true}
+{"frame": 109, "t": 5702.6, "phase": "route", "step": "net FLASH_SCK", "placed": 78, "vias": 37, "unrouted": 272, "reconstructed": true}
+{"frame": 110, "t": 5703.0, "phase": "route", "step": "net FLASH_WP", "placed": 78, "vias": 39, "unrouted": 271, "reconstructed": true}
+{"frame": 111, "t": 5703.3, "phase": "route", "step": "net HOST_DCC", "placed": 78, "vias": 41, "unrouted": 270, "reconstructed": true}
+{"frame": 112, "t": 5703.7, "phase": "route", "step": "net HOST_DECA", "placed": 78, "vias": 43, "unrouted": 265, "reconstructed": true}
+{"frame": 113, "t": 5704.0, "phase": "route", "step": "net HOST_DECD", "placed": 78, "vias": 45, "unrouted": 262, "reconstructed": true}
+{"frame": 114, "t": 5704.4, "phase": "route", "step": "net HOST_MODEM_CTS", "placed": 78, "vias": 47, "unrouted": 261, "reconstructed": true}
+{"frame": 115, "t": 5704.7, "phase": "route", "step": "net HOST_MODEM_NETWORK", "placed": 78, "vias": 50, "unrouted": 260, "reconstructed": true}
+{"frame": 116, "t": 5705.0, "phase": "route", "step": "net HOST_MODEM_RTS", "placed": 78, "vias": 52, "unrouted": 259, "reconstructed": true}
+{"frame": 117, "t": 5705.4, "phase": "route", "step": "net HOST_MODEM_RX", "placed": 78, "vias": 54, "unrouted": 258, "reconstructed": true}
+{"frame": 118, "t": 5705.7, "phase": "route", "step": "net HOST_MODEM_STATUS", "placed": 78, "vias": 57, "unrouted": 257, "reconstructed": true}
+{"frame": 119, "t": 5706.1, "phase": "route", "step": "net HOST_MODEM_TX", "placed": 78, "vias": 59, "unrouted": 256, "reconstructed": true}
+{"frame": 120, "t": 5706.5, "phase": "route", "step": "net HOST_RESET_IC", "placed": 78, "vias": 59, "unrouted": 254, "reconstructed": true}
+{"frame": 121, "t": 5706.8, "phase": "route", "step": "net HOST_XC1", "placed": 78, "vias": 61, "unrouted": 253, "reconstructed": true}
+{"frame": 122, "t": 5707.2, "phase": "route", "step": "net HOST_XC2", "placed": 78, "vias": 61, "unrouted": 252, "reconstructed": true}
+{"frame": 123, "t": 5707.6, "phase": "route", "step": "net HOST_XL1", "placed": 78, "vias": 61, "unrouted": 251, "reconstructed": true}
+{"frame": 124, "t": 5708.0, "phase": "route", "step": "net HOST_XL2", "placed": 78, "vias": 61, "unrouted": 250, "reconstructed": true}
+{"frame": 125, "t": 5708.4, "phase": "route", "step": "net MODEM_USB_DN", "placed": 78, "vias": 62, "unrouted": 249, "reconstructed": true}
+{"frame": 126, "t": 5708.9, "phase": "route", "step": "net MODEM_USB_DP", "placed": 78, "vias": 63, "unrouted": 248, "reconstructed": true}
+{"frame": 127, "t": 5709.3, "phase": "route", "step": "net MODEM_USB_VBUS", "placed": 78, "vias": 64, "unrouted": 247, "reconstructed": true}
+{"frame": 128, "t": 5709.7, "phase": "route", "step": "net MODEM_CTS", "placed": 78, "vias": 67, "unrouted": 246, "reconstructed": true}
+{"frame": 129, "t": 5710.1, "phase": "route", "step": "net MODEM_DEBUG_RX", "placed": 78, "vias": 69, "unrouted": 245, "reconstructed": true}
+{"frame": 130, "t": 5710.6, "phase": "route", "step": "net MODEM_DEBUG_TX", "placed": 78, "vias": 71, "unrouted": 244, "reconstructed": true}
+{"frame": 131, "t": 5711.1, "phase": "route", "step": "net MODEM_NETWORK", "placed": 78, "vias": 74, "unrouted": 243, "reconstructed": true}
+{"frame": 132, "t": 5711.5, "phase": "route", "step": "net MODEM_POWERKEY", "placed": 78, "vias": 76, "unrouted": 242, "reconstructed": true}
+{"frame": 133, "t": 5712.1, "phase": "route", "step": "net MODEM_RTS", "placed": 78, "vias": 79, "unrouted": 241, "reconstructed": true}
+{"frame": 134, "t": 5712.6, "phase": "route", "step": "net MODEM_RX", "placed": 78, "vias": 79, "unrouted": 240, "reconstructed": true}
+{"frame": 135, "t": 5713.1, "phase": "route", "step": "net MODEM_STATUS", "placed": 78, "vias": 81, "unrouted": 239, "reconstructed": true}
+{"frame": 136, "t": 5713.5, "phase": "route", "step": "net MODEM_TX", "placed": 78, "vias": 83, "unrouted": 238, "reconstructed": true}
+{"frame": 137, "t": 5714.2, "phase": "route", "step": "net MODEM_nRESET", "placed": 78, "vias": 86, "unrouted": 237, "reconstructed": true}
+{"frame": 138, "t": 5714.8, "phase": "route", "step": "net SIM1_CLK_RAW", "placed": 78, "vias": 86, "unrouted": 236, "reconstructed": true}
+{"frame": 139, "t": 5715.5, "phase": "route", "step": "net SIM1_IO_RAW", "placed": 78, "vias": 88, "unrouted": 235, "reconstructed": true}
+{"frame": 140, "t": 5716.1, "phase": "route", "step": "net SIM1_RST_RAW", "placed": 78, "vias": 88, "unrouted": 234, "reconstructed": true}
+{"frame": 141, "t": 5716.7, "phase": "route", "step": "net SIM2_CLK_RAW", "placed": 78, "vias": 90, "unrouted": 233, "reconstructed": true}
+{"frame": 142, "t": 5717.3, "phase": "route", "step": "net SIM2_IO_RAW", "placed": 78, "vias": 92, "unrouted": 232, "reconstructed": true}
+{"frame": 143, "t": 5718.0, "phase": "route", "step": "net SIM2_RST_RAW", "placed": 78, "vias": 94, "unrouted": 231, "reconstructed": true}
+{"frame": 144, "t": 5718.6, "phase": "route", "step": "net HOST_MODEM_POWERKEY", "placed": 78, "vias": 96, "unrouted": 229, "reconstructed": true}
+{"frame": 145, "t": 5719.3, "phase": "route", "step": "net HOST_MODEM_RESET", "placed": 78, "vias": 99, "unrouted": 227, "reconstructed": true}
+{"frame": 146, "t": 5720.2, "phase": "route", "step": "net U1_SW", "placed": 78, "vias": 99, "unrouted": 226, "reconstructed": true}
+{"frame": 147, "t": 5720.8, "phase": "route", "step": "net SIM1_CLK", "placed": 78, "vias": 101, "unrouted": 224, "reconstructed": true}
+{"frame": 148, "t": 5721.3, "phase": "route", "step": "net SIM1_DET_N", "placed": 78, "vias": 103, "unrouted": 222, "reconstructed": true}
+{"frame": 149, "t": 5721.9, "phase": "route", "step": "net SIM1_IO", "placed": 78, "vias": 103, "unrouted": 220, "reconstructed": true}
+{"frame": 150, "t": 5722.4, "phase": "route", "step": "net SIM1_RST", "placed": 78, "vias": 103, "unrouted": 218, "reconstructed": true}
+{"frame": 151, "t": 5722.9, "phase": "route", "step": "net SIM1_VOUT", "placed": 78, "vias": 105, "unrouted": 216, "reconstructed": true}
+{"frame": 152, "t": 5723.3, "phase": "route", "step": "net SIM2_CLK", "placed": 78, "vias": 105, "unrouted": 214, "reconstructed": true}
+{"frame": 153, "t": 5723.7, "phase": "route", "step": "net SIM2_DET", "placed": 78, "vias": 106, "unrouted": 213, "reconstructed": true}
+{"frame": 154, "t": 5724.1, "phase": "route", "step": "net SIM2_IO", "placed": 78, "vias": 106, "unrouted": 211, "reconstructed": true}
+{"frame": 155, "t": 5724.5, "phase": "route", "step": "net SIM2_RST", "placed": 78, "vias": 107, "unrouted": 209, "reconstructed": true}
+{"frame": 156, "t": 5724.9, "phase": "route", "step": "net SIM2_VOUT", "placed": 78, "vias": 108, "unrouted": 208, "reconstructed": true}
+{"frame": 157, "t": 5725.3, "phase": "route", "step": "net MODEM_IO_1V8", "placed": 78, "vias": 110, "unrouted": 207, "reconstructed": true}
+{"frame": 158, "t": 5725.7, "phase": "route", "step": "net VDD_HOST_1V8", "placed": 78, "vias": 117, "unrouted": 181, "reconstructed": true}
+{"frame": 159, "t": 5726.1, "phase": "route", "step": "net VIN", "placed": 78, "vias": 118, "unrouted": 168, "reconstructed": true}
+{"frame": 160, "t": 5726.5, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 118, "unrouted": 171, "reconstructed": true}
+{"frame": 161, "t": 5727.0, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 118, "unrouted": 167, "reconstructed": true}
+{"frame": 162, "t": 5727.4, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 118, "unrouted": 159, "reconstructed": true}
+{"frame": 163, "t": 5727.9, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 118, "unrouted": 142, "reconstructed": true}
+{"frame": 164, "t": 5728.5, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 157, "unrouted": 136, "reconstructed": true}
+{"frame": 165, "t": 5729.0, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 222, "unrouted": 134, "reconstructed": true}
+{"frame": 166, "t": 5729.5, "phase": "route", "step": "GND fan-out", "placed": 78, "vias": 225, "unrouted": 134, "reconstructed": true}
+{"frame": 167, "t": 5730.5, "phase": "pour", "step": "GND pour GND_F", "placed": 78, "vias": 225, "unrouted": 21, "reconstructed": true}
+{"frame": 168, "t": 5731.4, "phase": "pour", "step": "GND pour GND_B.Cu", "placed": 78, "vias": 225, "unrouted": 1, "reconstructed": true}
+{"frame": 169, "t": 5732.3, "phase": "pour", "step": "GND pour GND_In1.Cu", "placed": 78, "vias": 225, "unrouted": 1, "reconstructed": true}
+{"frame": 170, "t": 5733.4, "phase": "pour", "step": "GND pour GND_In2.Cu", "placed": 78, "vias": 225, "unrouted": 1, "reconstructed": true}
+{"frame": 171, "t": 5734.8, "phase": "pour", "step": "GND pour VIN_In3", "placed": 78, "vias": 225, "unrouted": 1, "reconstructed": true}
+{"frame": 172, "t": 5735.9, "phase": "pour", "step": "GND pour GND_In3.Cu", "placed": 78, "vias": 225, "unrouted": 1, "reconstructed": true}
+{"frame": 173, "t": 5737.1, "phase": "pour", "step": "GND pour GND_In4.Cu", "placed": 78, "vias": 225, "unrouted": 1, "reconstructed": true}
+{"frame": 174, "t": 5738.1, "phase": "pour", "step": "GND stitching / RF fence / exposed-pad vias", "placed": 78, "vias": 258, "unrouted": 1, "reconstructed": true}
+{"frame": 175, "t": 5739.6, "phase": "pour", "step": "GND stitching / RF fence / exposed-pad vias", "placed": 78, "vias": 291, "unrouted": 1, "reconstructed": true}
+{"frame": 176, "t": 5740.8, "phase": "pour", "step": "GND stitching / RF fence / exposed-pad vias", "placed": 78, "vias": 324, "unrouted": 0, "reconstructed": true}
+{"frame": 177, "t": 5741.9, "phase": "pour", "step": "GND stitching / RF fence / exposed-pad vias", "placed": 78, "vias": 357, "unrouted": 0, "reconstructed": true}
+{"frame": 178, "t": 5743.0, "phase": "pour", "step": "GND stitching / RF fence / exposed-pad vias", "placed": 78, "vias": 390, "unrouted": 0, "reconstructed": true}

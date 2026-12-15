@@ -1,0 +1,277 @@
+{"frame": "0000.svg", "t": 1796985685.6292598, "phase": "place", "step": "initial outline; metrics recovered from unchanged initial board", "placed": 0, "vias": 0, "unrouted": 315}
+{"frame": "0001.svg", "t": 1796985711.883083, "phase": "place", "step": "outline-saved", "placed": 0, "vias": 0, "unrouted": 315}
+{"frame": "0002.svg", "t": 1796985719.015827, "phase": "place", "step": "place J20", "placed": 1, "vias": 0, "unrouted": 315}
+{"frame": "0003.svg", "t": 1796985719.5541198, "phase": "place", "step": "place U3", "placed": 2, "vias": 0, "unrouted": 315}
+{"frame": "0004.svg", "t": 1796985720.096464, "phase": "place", "step": "place J1", "placed": 3, "vias": 0, "unrouted": 315}
+{"frame": "0005.svg", "t": 1796985720.6414652, "phase": "place", "step": "place U5", "placed": 4, "vias": 0, "unrouted": 315}
+{"frame": "0006.svg", "t": 1796985721.183737, "phase": "place", "step": "place U8", "placed": 5, "vias": 0, "unrouted": 315}
+{"frame": "0007.svg", "t": 1796985721.733002, "phase": "place", "step": "place U10", "placed": 6, "vias": 0, "unrouted": 315}
+{"frame": "0008.svg", "t": 1796985722.271979, "phase": "place", "step": "place J10", "placed": 7, "vias": 0, "unrouted": 315}
+{"frame": "0009.svg", "t": 1796985722.818638, "phase": "place", "step": "place J2", "placed": 8, "vias": 0, "unrouted": 315}
+{"frame": "0010.svg", "t": 1796985723.4088619, "phase": "place", "step": "place L4", "placed": 9, "vias": 0, "unrouted": 315}
+{"frame": "0011.svg", "t": 1796985723.978347, "phase": "place", "step": "place L5", "placed": 10, "vias": 0, "unrouted": 315}
+{"frame": "0012.svg", "t": 1796985724.515998, "phase": "place", "step": "place L6", "placed": 11, "vias": 0, "unrouted": 315}
+{"frame": "0013.svg", "t": 1796985725.063064, "phase": "place", "step": "place Y1", "placed": 12, "vias": 0, "unrouted": 315}
+{"frame": "0014.svg", "t": 1796985725.598774, "phase": "place", "step": "place L1", "placed": 13, "vias": 0, "unrouted": 315}
+{"frame": "0015.svg", "t": 1796985726.148313, "phase": "place", "step": "place U1", "placed": 14, "vias": 0, "unrouted": 315}
+{"frame": "0016.svg", "t": 1796985726.716683, "phase": "place", "step": "place C2", "placed": 15, "vias": 0, "unrouted": 315}
+{"frame": "0017.svg", "t": 1796985727.2460501, "phase": "place", "step": "place C3", "placed": 16, "vias": 0, "unrouted": 315}
+{"frame": "0018.svg", "t": 1796985727.785183, "phase": "place", "step": "place C9", "placed": 17, "vias": 0, "unrouted": 315}
+{"frame": "0019.svg", "t": 1796985728.320569, "phase": "place", "step": "place C40", "placed": 18, "vias": 0, "unrouted": 315}
+{"frame": "0020.svg", "t": 1796985728.8646772, "phase": "place", "step": "place C41", "placed": 19, "vias": 0, "unrouted": 315}
+{"frame": "0021.svg", "t": 1796985729.46048, "phase": "place", "step": "place C42", "placed": 20, "vias": 0, "unrouted": 315}
+{"frame": "0022.svg", "t": 1796985729.982038, "phase": "place", "step": "place L3", "placed": 21, "vias": 0, "unrouted": 315}
+{"frame": "0023.svg", "t": 1796985730.5534039, "phase": "place", "step": "place C35", "placed": 22, "vias": 0, "unrouted": 315}
+{"frame": "0024.svg", "t": 1796985731.1031191, "phase": "place", "step": "place FB2", "placed": 23, "vias": 0, "unrouted": 315}
+{"frame": "0025.svg", "t": 1796985731.6319082, "phase": "place", "step": "place C37", "placed": 24, "vias": 0, "unrouted": 315}
+{"frame": "0026.svg", "t": 1796985732.1815848, "phase": "place", "step": "place C36", "placed": 25, "vias": 0, "unrouted": 315}
+{"frame": "0027.svg", "t": 1796985732.741025, "phase": "place", "step": "place C39", "placed": 26, "vias": 0, "unrouted": 315}
+{"frame": "0028.svg", "t": 1796985733.291869, "phase": "place", "step": "place Y2", "placed": 27, "vias": 0, "unrouted": 315}
+{"frame": "0029.svg", "t": 1796985733.814903, "phase": "place", "step": "place C33", "placed": 28, "vias": 0, "unrouted": 315}
+{"frame": "0030.svg", "t": 1796985734.34864, "phase": "place", "step": "place C34", "placed": 29, "vias": 0, "unrouted": 315}
+{"frame": "0031.svg", "t": 1796985734.870212, "phase": "place", "step": "place C31", "placed": 30, "vias": 0, "unrouted": 315}
+{"frame": "0032.svg", "t": 1796985735.3985431, "phase": "place", "step": "place C32", "placed": 31, "vias": 0, "unrouted": 315}
+{"frame": "0033.svg", "t": 1796985735.947443, "phase": "place", "step": "place C22", "placed": 32, "vias": 0, "unrouted": 315}
+{"frame": "0034.svg", "t": 1796985736.4964328, "phase": "place", "step": "place C4", "placed": 33, "vias": 0, "unrouted": 315}
+{"frame": "0035.svg", "t": 1796985737.024527, "phase": "place", "step": "place C5", "placed": 34, "vias": 0, "unrouted": 315}
+{"frame": "0036.svg", "t": 1796985737.5591838, "phase": "place", "step": "place C6", "placed": 35, "vias": 0, "unrouted": 315}
+{"frame": "0037.svg", "t": 1796985738.116877, "phase": "place", "step": "place C7", "placed": 36, "vias": 0, "unrouted": 315}
+{"frame": "0038.svg", "t": 1796985738.681261, "phase": "place", "step": "place C1", "placed": 37, "vias": 0, "unrouted": 315}
+{"frame": "0039.svg", "t": 1796985739.232976, "phase": "place", "step": "place C80", "placed": 38, "vias": 0, "unrouted": 315}
+{"frame": "0040.svg", "t": 1796985739.780807, "phase": "place", "step": "place C81", "placed": 39, "vias": 0, "unrouted": 315}
+{"frame": "0041.svg", "t": 1796985740.327085, "phase": "place", "step": "place C43", "placed": 40, "vias": 0, "unrouted": 315}
+{"frame": "0042.svg", "t": 1796985740.892256, "phase": "place", "step": "place C8", "placed": 41, "vias": 0, "unrouted": 315}
+{"frame": "0043.svg", "t": 1796985741.449836, "phase": "place", "step": "place C30", "placed": 42, "vias": 0, "unrouted": 315}
+{"frame": "0044.svg", "t": 1796985741.988052, "phase": "place", "step": "place Q1", "placed": 43, "vias": 0, "unrouted": 315}
+{"frame": "0045.svg", "t": 1796985742.514694, "phase": "place", "step": "place R21", "placed": 44, "vias": 0, "unrouted": 315}
+{"frame": "0046.svg", "t": 1796985743.0375721, "phase": "place", "step": "place R80", "placed": 45, "vias": 0, "unrouted": 315}
+{"frame": "0047.svg", "t": 1796985743.563903, "phase": "place", "step": "place R91", "placed": 46, "vias": 0, "unrouted": 315}
+{"frame": "0048.svg", "t": 1796985744.1019142, "phase": "place", "step": "place R81", "placed": 47, "vias": 0, "unrouted": 315}
+{"frame": "0049.svg", "t": 1796985744.645653, "phase": "place", "step": "place R31", "placed": 48, "vias": 0, "unrouted": 315}
+{"frame": "0050.svg", "t": 1796985745.191658, "phase": "place", "step": "place R66", "placed": 49, "vias": 0, "unrouted": 315}
+{"frame": "0051.svg", "t": 1796985745.720226, "phase": "place", "step": "place R25", "placed": 50, "vias": 0, "unrouted": 315}
+{"frame": "0052.svg", "t": 1796985746.2418299, "phase": "place", "step": "place R34", "placed": 51, "vias": 0, "unrouted": 315}
+{"frame": "0053.svg", "t": 1796985746.759993, "phase": "place", "step": "place R90", "placed": 52, "vias": 0, "unrouted": 315}
+{"frame": "0054.svg", "t": 1796985747.31139, "phase": "place", "step": "place R23", "placed": 53, "vias": 0, "unrouted": 315}
+{"frame": "0055.svg", "t": 1796985747.8490539, "phase": "place", "step": "place R32", "placed": 54, "vias": 0, "unrouted": 315}
+{"frame": "0056.svg", "t": 1796985748.371048, "phase": "place", "step": "place R67", "placed": 55, "vias": 0, "unrouted": 315}
+{"frame": "0057.svg", "t": 1796985748.884128, "phase": "place", "step": "place R22", "placed": 56, "vias": 0, "unrouted": 315}
+{"frame": "0058.svg", "t": 1796985749.4156742, "phase": "place", "step": "place R27", "placed": 57, "vias": 0, "unrouted": 315}
+{"frame": "0059.svg", "t": 1796985749.96192, "phase": "place", "step": "place R26", "placed": 58, "vias": 0, "unrouted": 315}
+{"frame": "0060.svg", "t": 1796985750.499627, "phase": "place", "step": "place R24", "placed": 59, "vias": 0, "unrouted": 315}
+{"frame": "0061.svg", "t": 1796985751.020471, "phase": "place", "step": "place R70", "placed": 60, "vias": 0, "unrouted": 315}
+{"frame": "0062.svg", "t": 1796985751.5460532, "phase": "place", "step": "place R33", "placed": 61, "vias": 0, "unrouted": 315}
+{"frame": "0063.svg", "t": 1796985752.078754, "phase": "place", "step": "place C27", "placed": 62, "vias": 0, "unrouted": 315}
+{"frame": "0064.svg", "t": 1796985752.603313, "phase": "place", "step": "place C28", "placed": 63, "vias": 0, "unrouted": 315}
+{"frame": "0065.svg", "t": 1796985753.127902, "phase": "place", "step": "place R71", "placed": 64, "vias": 0, "unrouted": 315}
+{"frame": "0066.svg", "t": 1796985753.654604, "phase": "place", "step": "place R75", "placed": 65, "vias": 0, "unrouted": 315}
+{"frame": "0067.svg", "t": 1796985754.18513, "phase": "place", "step": "place C25", "placed": 66, "vias": 0, "unrouted": 315}
+{"frame": "0068.svg", "t": 1796985754.721003, "phase": "place", "step": "place R74", "placed": 67, "vias": 0, "unrouted": 315}
+{"frame": "0069.svg", "t": 1796985755.2507389, "phase": "place", "step": "place C23", "placed": 68, "vias": 0, "unrouted": 315}
+{"frame": "0070.svg", "t": 1796985755.7792761, "phase": "place", "step": "place C45", "placed": 69, "vias": 0, "unrouted": 315}
+{"frame": "0071.svg", "t": 1796985756.322828, "phase": "place", "step": "place R68", "placed": 70, "vias": 0, "unrouted": 315}
+{"frame": "0072.svg", "t": 1796985756.871138, "phase": "place", "step": "place C29", "placed": 71, "vias": 0, "unrouted": 315}
+{"frame": "0073.svg", "t": 1796985757.408695, "phase": "place", "step": "place C26", "placed": 72, "vias": 0, "unrouted": 315}
+{"frame": "0074.svg", "t": 1796985757.963935, "phase": "place", "step": "place C44", "placed": 73, "vias": 0, "unrouted": 315}
+{"frame": "0075.svg", "t": 1796985758.5161018, "phase": "place", "step": "place R69", "placed": 74, "vias": 0, "unrouted": 315}
+{"frame": "0076.svg", "t": 1796985759.053476, "phase": "place", "step": "place R30", "placed": 75, "vias": 0, "unrouted": 315}
+{"frame": "0077.svg", "t": 1796985759.593021, "phase": "place", "step": "place R72", "placed": 76, "vias": 0, "unrouted": 315}
+{"frame": "0078.svg", "t": 1796985760.138758, "phase": "place", "step": "place C24", "placed": 77, "vias": 0, "unrouted": 315}
+{"frame": "0079.svg", "t": 1796985760.689528, "phase": "place", "step": "place R73", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": "0080.svg", "t": 1796985777.825871, "phase": "place", "step": "all groups placed; fabrication labels centered", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": "0081.svg", "t": 1796985811.28861, "phase": "route", "step": "/Modem and SIM/LTE_ANT", "placed": 78, "vias": 0, "unrouted": 314}
+{"frame": "0082.svg", "t": 1796985811.834006, "phase": "route", "step": "/GNSS/GNSS_ANT", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0083.svg", "t": 1796985812.397342, "phase": "route", "step": "/Host and flash/HOST_RF", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0084.svg", "t": 1796985812.932118, "phase": "route", "step": "/Host and flash/RF_MATCH1", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": "0085.svg", "t": 1796985813.521989, "phase": "route", "step": "/Host and flash/RF_MATCH2", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": "0086.svg", "t": 1796985814.0510561, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 0, "unrouted": 309}
+{"frame": "0087.svg", "t": 1796985814.590563, "phase": "route", "step": "/Host and flash/RF_MATCH1", "placed": 78, "vias": 0, "unrouted": 308}
+{"frame": "0088.svg", "t": 1796985815.149485, "phase": "route", "step": "/Host and flash/RF_MATCH2", "placed": 78, "vias": 0, "unrouted": 307}
+{"frame": "0089.svg", "t": 1796985815.7284749, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": "0090.svg", "t": 1796985943.292066, "phase": "place", "step": "shorten host power loop: U5", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0091.svg", "t": 1796985943.864425, "phase": "place", "step": "shorten host power loop: J2", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0092.svg", "t": 1796985944.405598, "phase": "place", "step": "shorten host power loop: L4", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0093.svg", "t": 1796985944.94322, "phase": "place", "step": "shorten host power loop: L5", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0094.svg", "t": 1796985945.503092, "phase": "place", "step": "shorten host power loop: L6", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0095.svg", "t": 1796985946.05093, "phase": "place", "step": "shorten host power loop: Y1", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0096.svg", "t": 1796985946.626009, "phase": "place", "step": "shorten host power loop: Y2", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0097.svg", "t": 1796985947.186914, "phase": "place", "step": "shorten host power loop: L3", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0098.svg", "t": 1796985947.757741, "phase": "place", "step": "shorten host power loop: C40", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0099.svg", "t": 1796985948.336985, "phase": "place", "step": "shorten host power loop: C41", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0100.svg", "t": 1796985948.912213, "phase": "place", "step": "shorten host power loop: C42", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0101.svg", "t": 1796985949.476016, "phase": "place", "step": "shorten host power loop: C35", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0102.svg", "t": 1796985950.0480509, "phase": "place", "step": "shorten host power loop: FB2", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0103.svg", "t": 1796985950.627397, "phase": "place", "step": "shorten host power loop: C37", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": "0104.svg", "t": 1796985951.1930282, "phase": "place", "step": "shorten host power loop: C36", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": "0105.svg", "t": 1796985951.791212, "phase": "place", "step": "shorten host power loop: C39", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": "0106.svg", "t": 1796985952.366858, "phase": "place", "step": "shorten host power loop: C33", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": "0107.svg", "t": 1796985952.9529972, "phase": "place", "step": "shorten host power loop: C34", "placed": 78, "vias": 0, "unrouted": 309}
+{"frame": "0108.svg", "t": 1796985953.508234, "phase": "place", "step": "shorten host power loop: C31", "placed": 78, "vias": 0, "unrouted": 309}
+{"frame": "0109.svg", "t": 1796985954.0804532, "phase": "place", "step": "shorten host power loop: C32", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": "0110.svg", "t": 1796985954.666414, "phase": "place", "step": "shorten host power loop: C81", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": "0111.svg", "t": 1796985955.3592079, "phase": "place", "step": "shorten host power loop: C43", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": "0112.svg", "t": 1796985955.9257221, "phase": "place", "step": "shorten host power loop: C30", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": "0113.svg", "t": 1796985956.447188, "phase": "place", "step": "shorten host power loop: Q1", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0114.svg", "t": 1796985957.006329, "phase": "place", "step": "shorten host power loop: R27", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0115.svg", "t": 1796985957.5590222, "phase": "place", "step": "shorten host power loop: R90", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0116.svg", "t": 1796985958.1256142, "phase": "place", "step": "shorten host power loop: R22", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0117.svg", "t": 1796985958.695499, "phase": "place", "step": "shorten host power loop: R21", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0118.svg", "t": 1796985959.265781, "phase": "place", "step": "shorten host power loop: R91", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0119.svg", "t": 1796985959.8282418, "phase": "place", "step": "shorten host power loop: R34", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0120.svg", "t": 1796985960.396488, "phase": "place", "step": "shorten host power loop: R66", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0121.svg", "t": 1796985960.940191, "phase": "place", "step": "shorten host power loop: R80", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0122.svg", "t": 1796985961.5040588, "phase": "place", "step": "shorten host power loop: R81", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0123.svg", "t": 1796985962.097546, "phase": "place", "step": "shorten host power loop: R67", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0124.svg", "t": 1796985962.662223, "phase": "place", "step": "shorten host power loop: R23", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0125.svg", "t": 1796985963.217542, "phase": "place", "step": "shorten host power loop: R32", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0126.svg", "t": 1796985963.738672, "phase": "place", "step": "shorten host power loop: R31", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0127.svg", "t": 1796985964.270536, "phase": "place", "step": "shorten host power loop: R33", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0128.svg", "t": 1796985964.819593, "phase": "place", "step": "shorten host power loop: R70", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0129.svg", "t": 1796985965.395827, "phase": "place", "step": "shorten host power loop: C23", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0130.svg", "t": 1796985965.942965, "phase": "place", "step": "shorten host power loop: R68", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0131.svg", "t": 1796985966.489074, "phase": "place", "step": "shorten host power loop: C44", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0132.svg", "t": 1796985967.029621, "phase": "place", "step": "shorten host power loop: R72", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0133.svg", "t": 1796985967.570899, "phase": "place", "step": "shorten host power loop: R74", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0134.svg", "t": 1796985968.1226408, "phase": "place", "step": "shorten host power loop: C45", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0135.svg", "t": 1796985968.674664, "phase": "place", "step": "shorten host power loop: R30", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0136.svg", "t": 1796985969.315732, "phase": "place", "step": "shorten host power loop: R73", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0137.svg", "t": 1796985969.905452, "phase": "place", "step": "shorten host power loop: C25", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0138.svg", "t": 1796985970.494411, "phase": "place", "step": "shorten host power loop: R69", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0139.svg", "t": 1796985971.107048, "phase": "place", "step": "shorten host power loop: R75", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0140.svg", "t": 1796985971.670635, "phase": "place", "step": "shorten host power loop: C24", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0141.svg", "t": 1796985972.228939, "phase": "place", "step": "shorten host power loop: R71", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": "0142.svg", "t": 1796986039.336315, "phase": "route", "step": "/Host and flash/HOST_RF", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": "0143.svg", "t": 1796986039.913414, "phase": "route", "step": "/Host and flash/RF_MATCH1", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": "0144.svg", "t": 1796986040.477302, "phase": "route", "step": "/Host and flash/RF_MATCH2", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": "0145.svg", "t": 1796986041.0712168, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 0, "unrouted": 308}
+{"frame": "0146.svg", "t": 1796986041.911971, "phase": "route", "step": "/Host and flash/RF_MATCH1", "placed": 78, "vias": 0, "unrouted": 307}
+{"frame": "0147.svg", "t": 1796986042.506573, "phase": "route", "step": "/Host and flash/RF_MATCH2", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": "0148.svg", "t": 1796986043.0886872, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": "0149.svg", "t": 1796986077.456087, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 0, "unrouted": 307}
+{"frame": "0150.svg", "t": 1796986078.028009, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 0, "unrouted": 307}
+{"frame": "0151.svg", "t": 1796986078.6098151, "phase": "route", "step": "/Host and flash/HOST_RF", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": "0152.svg", "t": 1796986138.429174, "phase": "route", "step": "local U5.47 to U5.48", "placed": 78, "vias": 0, "unrouted": 305}
+{"frame": "0153.svg", "t": 1796986139.010241, "phase": "route", "step": "local U5.36 to U5.48", "placed": 78, "vias": 0, "unrouted": 304}
+{"frame": "0154.svg", "t": 1796986139.6272728, "phase": "route", "step": "local C81.1 to U10.J4", "placed": 78, "vias": 0, "unrouted": 303}
+{"frame": "0155.svg", "t": 1796986140.225232, "phase": "route", "step": "local C80.1 to U10.B1", "placed": 78, "vias": 0, "unrouted": 302}
+{"frame": "0156.svg", "t": 1796986140.807589, "phase": "route", "step": "local R32.1 to R31.1", "placed": 78, "vias": 0, "unrouted": 301}
+{"frame": "0157.svg", "t": 1796986141.406153, "phase": "route", "step": "local R91.1 to R90.1", "placed": 78, "vias": 0, "unrouted": 300}
+{"frame": "0158.svg", "t": 1796986141.998305, "phase": "route", "step": "local U5.22 to C32.1", "placed": 78, "vias": 0, "unrouted": 299}
+{"frame": "0159.svg", "t": 1796986142.586426, "phase": "route", "step": "local L1.2 to C9.1", "placed": 78, "vias": 0, "unrouted": 298}
+{"frame": "0160.svg", "t": 1796986143.172809, "phase": "route", "step": "local C33.1 to U5.36", "placed": 78, "vias": 0, "unrouted": 297}
+{"frame": "0161.svg", "t": 1796986143.82387, "phase": "route", "step": "local C31.1 to U5.10", "placed": 78, "vias": 0, "unrouted": 296}
+{"frame": "0162.svg", "t": 1796986144.452079, "phase": "route", "step": "local C43.1 to U8.8", "placed": 78, "vias": 0, "unrouted": 295}
+{"frame": "0163.svg", "t": 1796986145.051834, "phase": "route", "step": "local L1.2 to U1.6", "placed": 78, "vias": 0, "unrouted": 294}
+{"frame": "0164.svg", "t": 1796986145.649842, "phase": "route", "step": "local R21.1 to U3.13", "placed": 78, "vias": 0, "unrouted": 293}
+{"frame": "0165.svg", "t": 1796986146.2315772, "phase": "route", "step": "local R21.2 to C23.1", "placed": 78, "vias": 0, "unrouted": 292}
+{"frame": "0166.svg", "t": 1796986146.814699, "phase": "route", "step": "local C27.1 to R24.2", "placed": 78, "vias": 0, "unrouted": 291}
+{"frame": "0167.svg", "t": 1796986147.409395, "phase": "route", "step": "local R24.2 to J20.51", "placed": 78, "vias": 0, "unrouted": 290}
+{"frame": "0168.svg", "t": 1796986147.983407, "phase": "route", "step": "local C29.1 to R26.2", "placed": 78, "vias": 0, "unrouted": 289}
+{"frame": "0169.svg", "t": 1796986148.625341, "phase": "route", "step": "local L3.2 to C35.1", "placed": 78, "vias": 0, "unrouted": 288}
+{"frame": "0170.svg", "t": 1796986149.217794, "phase": "route", "step": "local R25.1 to U3.63", "placed": 78, "vias": 0, "unrouted": 287}
+{"frame": "0171.svg", "t": 1796986149.825412, "phase": "route", "step": "local R25.2 to C28.1", "placed": 78, "vias": 0, "unrouted": 286}
+{"frame": "0172.svg", "t": 1796986150.445929, "phase": "route", "step": "local R74.1 to J20.3", "placed": 78, "vias": 0, "unrouted": 285}
+{"frame": "0173.svg", "t": 1796986151.095405, "phase": "route", "step": "local R74.2 to U3.38", "placed": 78, "vias": 0, "unrouted": 284}
+{"frame": "0174.svg", "t": 1796986151.7654378, "phase": "route", "step": "local U3.42 to U3.43", "placed": 78, "vias": 0, "unrouted": 283}
+{"frame": "0175.svg", "t": 1796986152.4135811, "phase": "route", "step": "local J20.6 to J20.7", "placed": 78, "vias": 0, "unrouted": 282}
+{"frame": "0176.svg", "t": 1796986153.146252, "phase": "route", "step": "local C5.1 to U3.43", "placed": 78, "vias": 0, "unrouted": 281}
+{"frame": "0177.svg", "t": 1796986153.824807, "phase": "route", "step": "local C4.1 to U3.42", "placed": 78, "vias": 0, "unrouted": 280}
+{"frame": "0178.svg", "t": 1796986154.5587552, "phase": "route", "step": "local C3.1 to C2.1", "placed": 78, "vias": 0, "unrouted": 279}
+{"frame": "0179.svg", "t": 1796986155.21547, "phase": "route", "step": "local C3.1 to U1.4", "placed": 78, "vias": 0, "unrouted": 277}
+{"frame": "0180.svg", "t": 1796986156.029753, "phase": "route", "step": "local R22.1 to U3.12", "placed": 78, "vias": 0, "unrouted": 276}
+{"frame": "0181.svg", "t": 1796986156.806518, "phase": "route", "step": "local R22.2 to C24.1", "placed": 78, "vias": 0, "unrouted": 275}
+{"frame": "0182.svg", "t": 1796986157.673833, "phase": "route", "step": "local C39.1 to C36.1", "placed": 78, "vias": 0, "unrouted": 274}
+{"frame": "0183.svg", "t": 1796986158.965645, "phase": "route", "step": "local C37.1 to U5.33", "placed": 78, "vias": 0, "unrouted": 273}
+{"frame": "0184.svg", "t": 1796986159.952922, "phase": "route", "step": "local FB2.2 to U5.43", "placed": 78, "vias": 0, "unrouted": 272}
+{"frame": "0185.svg", "t": 1796986160.7798772, "phase": "route", "step": "local L1.1 to U1.5", "placed": 78, "vias": 0, "unrouted": 271}
+{"frame": "0186.svg", "t": 1796986161.5604842, "phase": "route", "step": "local C22.1 to U3.24", "placed": 78, "vias": 0, "unrouted": 270}
+{"frame": "0187.svg", "t": 1796986162.351914, "phase": "route", "step": "local C45.1 to J20.42", "placed": 78, "vias": 0, "unrouted": 269}
+{"frame": "0188.svg", "t": 1796986163.275778, "phase": "route", "step": "local R34.2 to J20.42", "placed": 78, "vias": 0, "unrouted": 268}
+{"frame": "0189.svg", "t": 1796986163.9929411, "phase": "route", "step": "local U10.D2 to U10.E2", "placed": 78, "vias": 0, "unrouted": 267}
+{"frame": "0190.svg", "t": 1796986164.808338, "phase": "route", "step": "local C26.1 to J20.20", "placed": 78, "vias": 0, "unrouted": 266}
+{"frame": "0191.svg", "t": 1796986165.490814, "phase": "route", "step": "local R71.2 to U3.22", "placed": 78, "vias": 0, "unrouted": 265}
+{"frame": "0192.svg", "t": 1796986166.203746, "phase": "route", "step": "local C44.1 to R33.2", "placed": 78, "vias": 0, "unrouted": 264}
+{"frame": "0193.svg", "t": 1796986166.989661, "phase": "route", "step": "local R24.1 to U3.62", "placed": 78, "vias": 0, "unrouted": 263}
+{"frame": "0194.svg", "t": 1796986167.806036, "phase": "route", "step": "local U5.1 to Y2.1", "placed": 78, "vias": 0, "unrouted": 262}
+{"frame": "0195.svg", "t": 1796986169.1195068, "phase": "route", "step": "local Q1.2 to R66.1", "placed": 78, "vias": 0, "unrouted": 261}
+{"frame": "0196.svg", "t": 1796986169.936873, "phase": "route", "step": "local C25.1 to J20.17", "placed": 78, "vias": 0, "unrouted": 260}
+{"frame": "0197.svg", "t": 1796986170.6369212, "phase": "route", "step": "local R23.1 to U3.11", "placed": 78, "vias": 0, "unrouted": 259}
+{"frame": "0198.svg", "t": 1796986204.3077672, "phase": "route", "step": "ground stitching 6", "placed": 78, "vias": 6, "unrouted": 259}
+{"frame": "0199.svg", "t": 1796986205.345954, "phase": "route", "step": "ground stitching 12", "placed": 78, "vias": 12, "unrouted": 265}
+{"frame": "0200.svg", "t": 1796986206.148715, "phase": "route", "step": "ground stitching 18", "placed": 78, "vias": 18, "unrouted": 271}
+{"frame": "0201.svg", "t": 1796986206.835736, "phase": "route", "step": "ground stitching 24", "placed": 78, "vias": 24, "unrouted": 277}
+{"frame": "0202.svg", "t": 1796986207.522239, "phase": "route", "step": "ground stitching 30", "placed": 78, "vias": 30, "unrouted": 283}
+{"frame": "0203.svg", "t": 1796986208.229963, "phase": "route", "step": "ground stitching 36", "placed": 78, "vias": 36, "unrouted": 289}
+{"frame": "0204.svg", "t": 1796986209.073527, "phase": "route", "step": "ground stitching 42", "placed": 78, "vias": 42, "unrouted": 295}
+{"frame": "0205.svg", "t": 1796986209.94918, "phase": "route", "step": "ground stitching 48", "placed": 78, "vias": 48, "unrouted": 301}
+{"frame": "0206.svg", "t": 1796986210.8094459, "phase": "route", "step": "ground stitching 54", "placed": 78, "vias": 54, "unrouted": 307}
+{"frame": "0207.svg", "t": 1796986211.7290518, "phase": "route", "step": "ground stitching 60", "placed": 78, "vias": 60, "unrouted": 313}
+{"frame": "0208.svg", "t": 1796986212.7165399, "phase": "route", "step": "ground stitching 66", "placed": 78, "vias": 66, "unrouted": 319}
+{"frame": "0209.svg", "t": 1796986213.46771, "phase": "route", "step": "ground stitching 72", "placed": 78, "vias": 72, "unrouted": 325}
+{"frame": "0210.svg", "t": 1796986214.1546628, "phase": "route", "step": "ground stitching 78", "placed": 78, "vias": 78, "unrouted": 331}
+{"frame": "0211.svg", "t": 1796986214.915981, "phase": "route", "step": "ground stitching 84", "placed": 78, "vias": 84, "unrouted": 337}
+{"frame": "0212.svg", "t": 1796986215.71553, "phase": "route", "step": "ground stitching 90", "placed": 78, "vias": 90, "unrouted": 343}
+{"frame": "0213.svg", "t": 1796986216.416519, "phase": "route", "step": "ground stitching 96", "placed": 78, "vias": 96, "unrouted": 349}
+{"frame": "0214.svg", "t": 1796986217.189905, "phase": "route", "step": "ground stitching 102", "placed": 78, "vias": 102, "unrouted": 355}
+{"frame": "0215.svg", "t": 1796986217.9464781, "phase": "route", "step": "ground stitching 108", "placed": 78, "vias": 108, "unrouted": 361}
+{"frame": "0216.svg", "t": 1796986218.621398, "phase": "route", "step": "ground stitching 114", "placed": 78, "vias": 114, "unrouted": 367}
+{"frame": "0217.svg", "t": 1796986219.281146, "phase": "route", "step": "ground stitching 120", "placed": 78, "vias": 120, "unrouted": 373}
+{"frame": "0218.svg", "t": 1796986220.1166341, "phase": "route", "step": "ground stitching 126", "placed": 78, "vias": 126, "unrouted": 377}
+{"frame": "0219.svg", "t": 1796986221.0610812, "phase": "route", "step": "ground stitching 132", "placed": 78, "vias": 132, "unrouted": 378}
+{"frame": "0220.svg", "t": 1796986221.909546, "phase": "route", "step": "ground stitching 138", "placed": 78, "vias": 138, "unrouted": 381}
+{"frame": "0221.svg", "t": 1796986222.5831912, "phase": "route", "step": "ground stitching complete", "placed": 78, "vias": 141, "unrouted": 384}
+{"frame": "0222.svg", "t": 1796986253.019265, "phase": "pour", "step": "In1.Cu GND", "placed": 78, "vias": 141, "unrouted": 387}
+{"frame": "0223.svg", "t": 1796986253.7115278, "phase": "pour", "step": "In4.Cu GND", "placed": 78, "vias": 141, "unrouted": 387}
+{"frame": "0224.svg", "t": 1796986254.655584, "phase": "pour", "step": "F.Cu GND", "placed": 78, "vias": 141, "unrouted": 387}
+{"frame": "0225.svg", "t": 1796986255.583798, "phase": "pour", "step": "B.Cu GND", "placed": 78, "vias": 141, "unrouted": 387}
+{"frame": "0226.svg", "t": 1796986256.680927, "phase": "pour", "step": "In3.Cu VIN", "placed": 78, "vias": 141, "unrouted": 387}
+{"frame": "0227.svg", "t": 1796986257.4698281, "phase": "pour", "step": "In3.Cu VDD_HOST_1V8", "placed": 78, "vias": 141, "unrouted": 387}
+{"frame": "0228.svg", "t": 1796986258.812265, "phase": "pour", "step": "filled ground and split power planes", "placed": 78, "vias": 141, "unrouted": 93}
+{"frame": "0229.svg", "t": 1796986673.787102, "phase": "route", "step": "Freerouting pass 1; preserved RF and ground reference layers", "placed": 78, "vias": 218, "unrouted": 19}
+{"frame": "0230.svg", "t": 1796986767.0038989, "phase": "place", "step": "keep-in and crystal correction J1", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0231.svg", "t": 1796986768.818363, "phase": "place", "step": "keep-in and crystal correction C3", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0232.svg", "t": 1796986770.403946, "phase": "place", "step": "keep-in and crystal correction C25", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0233.svg", "t": 1796986772.093606, "phase": "place", "step": "keep-in and crystal correction C26", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0234.svg", "t": 1796986774.126229, "phase": "place", "step": "keep-in and crystal correction Y1", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0235.svg", "t": 1796986775.815567, "phase": "place", "step": "keep-in and crystal correction FB2", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0236.svg", "t": 1796986777.345411, "phase": "place", "step": "keep-in and crystal correction C33", "placed": 78, "vias": 214, "unrouted": 33}
+{"frame": "0237.svg", "t": 1796986876.0982, "phase": "place", "step": "final host crystal and bypass clearances", "placed": 78, "vias": 208, "unrouted": 42}
+{"frame": "0238.svg", "t": 1796986876.942921, "phase": "route", "step": "/Modem and SIM/LTE_ANT", "placed": 78, "vias": 208, "unrouted": 41}
+{"frame": "0239.svg", "t": 1796986877.790161, "phase": "route", "step": "/Host and flash/RF_MATCH1", "placed": 78, "vias": 208, "unrouted": 40}
+{"frame": "0240.svg", "t": 1796986878.670951, "phase": "route", "step": "/Host and flash/RF_MATCH2", "placed": 78, "vias": 208, "unrouted": 39}
+{"frame": "0241.svg", "t": 1796986879.7305338, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 208, "unrouted": 37}
+{"frame": "0242.svg", "t": 1796986880.7376268, "phase": "route", "step": "/Host and flash/RF_MATCH1", "placed": 78, "vias": 208, "unrouted": 36}
+{"frame": "0243.svg", "t": 1796986881.779763, "phase": "route", "step": "/Host and flash/RF_MATCH2", "placed": 78, "vias": 208, "unrouted": 35}
+{"frame": "0244.svg", "t": 1796986882.796962, "phase": "route", "step": "/Host and flash/BLE_UFL", "placed": 78, "vias": 208, "unrouted": 35}
+{"frame": "0245.svg", "t": 1796987234.2215621, "phase": "route", "step": "Freerouting pass 2; preserved RF and ground reference layers", "placed": 78, "vias": 222, "unrouted": 13}
+{"frame": "0246.svg", "t": 1796987264.511643, "phase": "route", "step": "host escape U5.7", "placed": 78, "vias": 223, "unrouted": 13}
+{"frame": "0247.svg", "t": 1796987265.430052, "phase": "route", "step": "host escape U5.11", "placed": 78, "vias": 224, "unrouted": 13}
+{"frame": "0248.svg", "t": 1796987266.4802089, "phase": "route", "step": "host escape U5.25", "placed": 78, "vias": 225, "unrouted": 13}
+{"frame": "0249.svg", "t": 1796987268.011533, "phase": "route", "step": "host escape U5.46", "placed": 78, "vias": 226, "unrouted": 13}
+{"frame": "0250.svg", "t": 1796987318.266835, "phase": "route", "step": "host escape U5.8", "placed": 78, "vias": 227, "unrouted": 13}
+{"frame": "0251.svg", "t": 1796987319.266795, "phase": "route", "step": "host escape U5.26", "placed": 78, "vias": 228, "unrouted": 13}
+{"frame": "0252.svg", "t": 1796987320.017053, "phase": "route", "step": "host escape U5.27", "placed": 78, "vias": 229, "unrouted": 13}
+{"frame": "0253.svg", "t": 1796987320.870614, "phase": "route", "step": "host escape U5.35", "placed": 78, "vias": 230, "unrouted": 13}
+{"frame": "0254.svg", "t": 1796987321.763059, "phase": "route", "step": "host escape U5.45", "placed": 78, "vias": 231, "unrouted": 13}
+{"frame": "0255.svg", "t": 1796987322.984689, "phase": "pour", "step": "restore-LTE-ground-reference", "placed": 78, "vias": 231, "unrouted": 13}
+{"frame": "0256.svg", "t": 1796987511.013278, "phase": "route", "step": "clear blocked escape U5.13", "placed": 78, "vias": 230, "unrouted": 13}
+{"frame": "0257.svg", "t": 1796987511.6960242, "phase": "route", "step": "clear blocked escape U5.14", "placed": 78, "vias": 231, "unrouted": 14}
+{"frame": "0258.svg", "t": 1796987512.36005, "phase": "route", "step": "clear blocked escape U5.25", "placed": 78, "vias": 232, "unrouted": 15}
+{"frame": "0259.svg", "t": 1796987512.9987981, "phase": "route", "step": "clear blocked escape U5.27", "placed": 78, "vias": 233, "unrouted": 15}
+{"frame": "0260.svg", "t": 1796987513.64881, "phase": "route", "step": "clear blocked escape U5.29", "placed": 78, "vias": 234, "unrouted": 15}
+{"frame": "0261.svg", "t": 1796987514.326359, "phase": "route", "step": "clear blocked escape U5.41", "placed": 78, "vias": 235, "unrouted": 15}
+{"frame": "0262.svg", "t": 1796987969.1257222, "phase": "route", "step": "Freerouting pass 3; preserved RF and ground reference layers", "placed": 78, "vias": 243, "unrouted": 3}
+{"frame": "0263.svg", "t": 1796988245.498024, "phase": "route", "step": "complete /Carrier pads/GPIO3", "placed": 78, "vias": 240, "unrouted": 2}
+{"frame": "0264.svg", "t": 1796988247.013331, "phase": "route", "step": "complete /Carrier pads/GPIO4", "placed": 78, "vias": 240, "unrouted": 1}
+{"frame": "0265.svg", "t": 1796988273.271533, "phase": "route", "step": "complete /Carrier pads/HOST_SWDIO", "placed": 78, "vias": 240, "unrouted": 2}
+{"frame": "0266.svg", "t": 1796988274.830732, "phase": "route", "step": "complete /Carrier pads/GPIO3", "placed": 78, "vias": 240, "unrouted": 1}
+{"frame": "0267.svg", "t": 1796988327.654665, "phase": "route", "step": "complete /Carrier pads/GPIO4", "placed": 78, "vias": 239, "unrouted": 2}
+{"frame": "0268.svg", "t": 1796988329.1593988, "phase": "route", "step": "complete /Carrier pads/HOST_SWDIO", "placed": 78, "vias": 239, "unrouted": 1}
+{"frame": "0269.svg", "t": 1796988397.893543, "phase": "route", "step": "complete /Carrier pads/GPIO4", "placed": 78, "vias": 239, "unrouted": 1}
+{"frame": "0270.svg", "t": 1796988451.3421729, "phase": "route", "step": "complete /Carrier pads/GPIO3", "placed": 78, "vias": 239, "unrouted": 0}
+{"frame": "0271.svg", "t": 1796988512.686066, "phase": "route", "step": "simplify /Carrier pads/HOST_SWDIO", "placed": 78, "vias": 239, "unrouted": 1}
+{"frame": "0272.svg", "t": 1796988513.851146, "phase": "route", "step": "simplify /Carrier pads/GPIO4", "placed": 78, "vias": 239, "unrouted": 1}
+{"frame": "0273.svg", "t": 1796988514.869256, "phase": "route", "step": "simplify /Carrier pads/GPIO3", "placed": 78, "vias": 239, "unrouted": 1}
+{"frame": "0274.svg", "t": 1796988529.231429, "phase": "route", "step": "complete VDD_HOST_1V8", "placed": 78, "vias": 239, "unrouted": 0}
+{"frame": "0275.svg", "t": 1796988544.822589, "phase": "route", "step": "simplify VDD_HOST_1V8", "placed": 78, "vias": 239, "unrouted": 0}
+{"frame": "0276.svg", "t": 1796988571.79116, "phase": "pour", "step": "final filled board: zero DRC errors, zero unconnected, parity clean", "placed": 78, "vias": 239, "unrouted": 0}

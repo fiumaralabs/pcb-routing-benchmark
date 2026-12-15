@@ -1,0 +1,182 @@
+{
+  "decoupling_same_sheet_power_pins": {
+    "definition": "Pad-center distance to nearest IC pin typed power_in or power_out on the same net and schematic sheet. Includes DNP and supply bulk capacitors; no claim of unique intended IC ownership.",
+    "median_mm": 4.8026,
+    "capacitors": [
+      {
+        "reference": "C1",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 5.1415
+      },
+      {
+        "reference": "C2",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 18.6037
+      },
+      {
+        "reference": "C22",
+        "net": "MODEM_IO_1V8",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "24",
+        "pin_function": "LDO_OUT_24",
+        "distance_mm": 2.3086
+      },
+      {
+        "reference": "C26",
+        "net": "/SIM1_VOUT",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "14",
+        "pin_function": "SIM1_VOUT_14",
+        "distance_mm": 1.9813
+      },
+      {
+        "reference": "C3",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 19.0164
+      },
+      {
+        "reference": "C30",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/Host and flash/",
+        "ic": "U5",
+        "pin": "48",
+        "pin_function": "VDD_48",
+        "distance_mm": 4.4636
+      },
+      {
+        "reference": "C31",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/Host and flash/",
+        "ic": "U5",
+        "pin": "22",
+        "pin_function": "VDD_22",
+        "distance_mm": 1.6153
+      },
+      {
+        "reference": "C32",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/Host and flash/",
+        "ic": "U5",
+        "pin": "22",
+        "pin_function": "VDD_22",
+        "distance_mm": 2.5504
+      },
+      {
+        "reference": "C33",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/Host and flash/",
+        "ic": "U5",
+        "pin": "22",
+        "pin_function": "VDD_22",
+        "distance_mm": 2.6371
+      },
+      {
+        "reference": "C34",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/Host and flash/",
+        "ic": "U5",
+        "pin": "22",
+        "pin_function": "VDD_22",
+        "distance_mm": 2.5554
+      },
+      {
+        "reference": "C4",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 6.11
+      },
+      {
+        "reference": "C43",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/Host and flash/",
+        "ic": "U5",
+        "pin": "22",
+        "pin_function": "VDD_22",
+        "distance_mm": 2.803
+      },
+      {
+        "reference": "C5",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 7.8592
+      },
+      {
+        "reference": "C6",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 20.1797
+      },
+      {
+        "reference": "C7",
+        "net": "VIN",
+        "sheet": "/Modem and SIM/",
+        "ic": "U3",
+        "pin": "42",
+        "pin_function": "VDD_42",
+        "distance_mm": 21.2779
+      },
+      {
+        "reference": "C8",
+        "net": "VIN",
+        "sheet": "/Power/",
+        "ic": "U1",
+        "pin": "2",
+        "pin_function": "VIN_2",
+        "distance_mm": 4.0407
+      },
+      {
+        "reference": "C80",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/GNSS/",
+        "ic": "U10",
+        "pin": "B1",
+        "pin_function": "VCC_B1",
+        "distance_mm": 18.5088
+      },
+      {
+        "reference": "C81",
+        "net": "VDD_HOST_1V8",
+        "sheet": "/GNSS/",
+        "ic": "U10",
+        "pin": "B1",
+        "pin_function": "VCC_B1",
+        "distance_mm": 18.2975
+      }
+    ]
+  },
+  "power_track_length_by_width_mm": {
+    "VIN": {
+      "0.1": 38.9925,
+      "0.3": 4.5522,
+      "0.5": 15.0161
+    },
+    "VDD_HOST_1V8": {
+      "0.1": 70.3133,
+      "0.3": 5.6192,
+      "0.5": 27.2098
+    }
+  }
+}

@@ -1,0 +1,11 @@
+import {Client} from '../mcp-server/node_modules/@modelcontextprotocol/sdk/dist/esm/client/index.js';
+import {StdioClientTransport} from '../mcp-server/node_modules/@modelcontextprotocol/sdk/dist/esm/client/stdio.js';
+import fs from 'node:fs';
+import http from 'node:http';
+const env={...process.env,PYTHONPATH:process.cwd()+'/mcp-deps',KICAD_BACKEND:'swig',KICAD_PYTHON:'/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3',PYTHONDONTWRITEBYTECODE:'1',JAVA_HOME:'/benchmark/tools/jdk25/Contents/Home',TMPDIR:process.cwd()+'/logs'};
+const transport=new StdioClientTransport({command:process.execPath,args:['scripts/start-mcp.mjs'],cwd:process.cwd(),env,stderr:'pipe'});
+const client=new Client({name:'contest-local-client',version:'1.0'});
+await client.connect(transport);
+transport.stderr.pipe(fs.createWriteStream('logs/mcp-stderr.log'));
+http.createServer(async(req,res)=>{let buf='';for await(const c of req)buf+=c;try{const q=JSON.parse(buf);fs.appendFileSync('logs/tool-calls.jsonl',JSON.stringify({t:new Date().toISOString(),...q})+'\n');const r=await client.callTool(q,undefined,{timeout:7200000});res.end(JSON.stringify(r));}catch(e){res.statusCode=500;res.end(String(e));}}).listen(32122,'127.0.0.1');
+console.log('MCP bridge ready on 32122');

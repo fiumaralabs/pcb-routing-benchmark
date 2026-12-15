@@ -1,0 +1,551 @@
+{
+  "id": "astra-tsc-2",
+  "board": "SOM-C1",
+  "status": "complete",
+  "tools": {
+    "tscircuit": "0.0.3350",
+    "@tscircuit/core": "0.0.2531",
+    "calculate-packing": "0.0.90",
+    "placement": "tscircuit pcbGrid and PackSolver2, with fixed J20 and hierarchical packing",
+    "autorouter": "@tscircuit/krt-wasm 0.1.10 (KiCadRoutingToolsAutorouter, WASM GridRouter 0.24.1) through SimpleRouteJson",
+    "pours": "@tscircuit/copper-pour-solver 0.0.74 and @tscircuit/core SOLVERS.ViaStitchSolver",
+    "export": "Original KiCad records, tscircuit transforms and solver paths, refillable zones. KiCad DRC performed the final zone refill.",
+    "kicad_cli": "10.0.5",
+    "capabilities": "Automatic packing and route retries resolved all nets. The adapter sequenced groups, compared solver trials, and transferred the result to the original project. Only J20 was pinned by the designer.",
+    "limitations": "The single-pass solve left open connections. The router required separate escape, bus, plane and net retries. Its bus mode does not enforce differential impedance. KiCad and tscircuit fill tessellations differ. Measurements are from the saved KiCad board."
+  },
+  "dimensions_mm": [
+    33,
+    31
+  ],
+  "area_mm2": 1023,
+  "layers": 6,
+  "stackup": "JLC06161H-3313, 1.6 mm",
+  "footprints": 78,
+  "initial_unconnected": 315,
+  "unconnected": 0,
+  "errors": 0,
+  "warnings": 0,
+  "violations": 0,
+  "schematic_parity": 0,
+  "drc_command": "kicad-cli pcb drc --severity-all --schematic-parity --format json -o drc.json out/c1.kicad_pcb",
+  "vias": 175,
+  "track_length_mm": 892.953589,
+  "rf_vias": 0,
+  "decoupling_median_mm": 2.897733,
+  "placement": {
+    "footprints": 78,
+    "top": 78,
+    "bottom": 0,
+    "dnp": 13,
+    "pad_records_matched": 540,
+    "castellations": 56,
+    "bottom_ground_lands": 6,
+    "pitch_mm": 1.27,
+    "min_courtyard_to_castellation_mm": 0.54,
+    "minimum_courtyard_gap_mm": 0.03,
+    "visible_reference_fields_on_silkscreen": 13,
+    "keepouts_checked": [
+      "J1",
+      "J10",
+      "J2"
+    ]
+  },
+  "routing": {
+    "vias": 175,
+    "via_diameter_mm": 0.3,
+    "drill_mm": 0.15,
+    "ground_vias": 68,
+    "stitching_vias": 30,
+    "track_length_mm": 892.953589,
+    "segments": 775,
+    "width_min_mm": 0.1,
+    "width_max_mm": 0.5,
+    "layer_details": {
+      "F.Cu": {
+        "zone": "GND",
+        "clearance_mm": 0.15,
+        "filled_polygons": 8,
+        "segments": 476,
+        "length_mm": 329.8514
+      },
+      "In1.Cu": {
+        "zone": "GND",
+        "clearance_mm": 0.13,
+        "filled_polygons": 1,
+        "segments": 0,
+        "length_mm": 0
+      },
+      "In2.Cu": {
+        "zone": "VIN",
+        "clearance_mm": 0.13,
+        "filled_polygons": 1,
+        "segments": 98,
+        "length_mm": 163.671992
+      },
+      "In3.Cu": {
+        "zone": "VDD_HOST_1V8",
+        "clearance_mm": 0.13,
+        "filled_polygons": 2,
+        "segments": 46,
+        "length_mm": 93.550023
+      },
+      "In4.Cu": {
+        "zone": "GND",
+        "clearance_mm": 0.13,
+        "filled_polygons": 2,
+        "segments": 39,
+        "length_mm": 94.965721
+      },
+      "B.Cu": {
+        "zone": "GND",
+        "clearance_mm": 0.13,
+        "filled_polygons": 5,
+        "segments": 116,
+        "length_mm": 210.914453
+      }
+    },
+    "export_match": true,
+    "crystals": {
+      "/Host and flash/HOST_XL1": {
+        "len": 2.275,
+        "nv": 0,
+        "seg": 1,
+        "turn": 0
+      },
+      "/Host and flash/HOST_XL2": {
+        "len": 3.672056,
+        "nv": 0,
+        "seg": 4,
+        "turn": 3
+      },
+      "/Host and flash/HOST_XC2": {
+        "len": 2.380635,
+        "nv": 0,
+        "seg": 2,
+        "turn": 1
+      },
+      "/Host and flash/HOST_XC1": {
+        "len": 3.841726,
+        "nv": 0,
+        "seg": 9,
+        "turn": 8
+      }
+    },
+    "switch_node_mm": 1.175,
+    "drills_overlapping_smd_pads": 0,
+    "closest_drill_to_pad_mm": 0.065,
+    "adjacent_annuli": [
+      {
+        "net": "/Carrier pads/CARRIER_SPI_SCK",
+        "x": 10.26,
+        "y": -4.1,
+        "pad": "U5.4:19",
+        "edge_distance_mm": 0.1435,
+        "drill_margin_mm": 0.0685,
+        "annulus_margin_mm": -0.0065
+      },
+      {
+        "net": "/Carrier pads/GPIO1_AIN1",
+        "x": 11.06,
+        "y": -4.1,
+        "pad": "U5.6:21",
+        "edge_distance_mm": 0.1435,
+        "drill_margin_mm": 0.0685,
+        "annulus_margin_mm": -0.0065
+      },
+      {
+        "net": "/GNSS/GNSS_HOST_RX",
+        "x": 11.86,
+        "y": -4.1,
+        "pad": "U5.8:23",
+        "edge_distance_mm": 0.1435,
+        "drill_margin_mm": 0.0685,
+        "annulus_margin_mm": -0.0065
+      },
+      {
+        "net": "VDD_HOST_1V8",
+        "x": 12.66,
+        "y": -4.1,
+        "pad": "U5.10:25",
+        "edge_distance_mm": 0.1435,
+        "drill_margin_mm": 0.0685,
+        "annulus_margin_mm": -0.0065
+      },
+      {
+        "net": "/Host and flash/FLASH_WP",
+        "x": 13.85,
+        "y": -10.35,
+        "pad": "U8.3:6",
+        "edge_distance_mm": 0.1485,
+        "drill_margin_mm": 0.0735,
+        "annulus_margin_mm": -0.0015
+      },
+      {
+        "net": "/Host and flash/HOST_MODEM_STATUS",
+        "x": 7.6,
+        "y": 8.06,
+        "pad": "R72.1:2",
+        "edge_distance_mm": 0.14,
+        "drill_margin_mm": 0.065,
+        "annulus_margin_mm": -0.01
+      }
+    ],
+    "bends_by_router_trace": {
+      "len": 892.95359,
+      "nv": 175,
+      "seg": 775,
+      "corner": 494,
+      "acute": 0,
+      "right": 0,
+      "tiny": 68,
+      "large": 161
+    }
+  },
+  "rf": {
+    "nets": {
+      "/Modem and SIM/LTE_ANT": {
+        "length_mm": 2.45,
+        "layer": "F.Cu",
+        "width_mm": 0.199,
+        "vias": 0,
+        "reference": {
+          "plane": "In1.Cu",
+          "net": "GND",
+          "samples": 372,
+          "outside": 0
+        }
+      },
+      "/GNSS/GNSS_ANT": {
+        "length_mm": 2.26066,
+        "layer": "F.Cu",
+        "width_mm": 0.199,
+        "vias": 0,
+        "reference": {
+          "plane": "In1.Cu",
+          "net": "GND",
+          "samples": 360,
+          "outside": 0
+        }
+      },
+      "/Host and flash/HOST_RF": {
+        "length_mm": 1.65,
+        "layer": "F.Cu",
+        "width_mm": 0.199,
+        "vias": 0,
+        "reference": {
+          "plane": "In1.Cu",
+          "net": "GND",
+          "samples": 252,
+          "outside": 0
+        }
+      },
+      "/Host and flash/RF_MATCH1": {
+        "length_mm": 1.775,
+        "layer": "F.Cu",
+        "width_mm": 0.199,
+        "vias": 0,
+        "reference": {
+          "plane": "In1.Cu",
+          "net": "GND",
+          "samples": 273,
+          "outside": 0
+        }
+      },
+      "/Host and flash/RF_MATCH2": {
+        "length_mm": 1.8,
+        "layer": "F.Cu",
+        "width_mm": 0.199,
+        "vias": 0,
+        "reference": {
+          "plane": "In1.Cu",
+          "net": "GND",
+          "samples": 276,
+          "outside": 0
+        }
+      },
+      "/Host and flash/BLE_UFL": {
+        "length_mm": 2.2,
+        "layer": "F.Cu",
+        "width_mm": 0.199,
+        "vias": 0,
+        "reference": {
+          "plane": "In1.Cu",
+          "net": "GND",
+          "samples": 336,
+          "outside": 0
+        }
+      }
+    },
+    "all_rf_length_mm": 12.13566,
+    "vias": 0,
+    "gap_mm": 0.15,
+    "series_2_4ghz_length_mm": 4.725,
+    "sample_count": 1869,
+    "sample_misses": 0,
+    "shield_to_ground_via": [
+      {
+        "pad": "J1.2:4",
+        "mm": 0.8168
+      },
+      {
+        "pad": "J1.2:5",
+        "mm": 0.675
+      },
+      {
+        "pad": "J2.2:4",
+        "mm": 0.59
+      },
+      {
+        "pad": "J2.2:5",
+        "mm": 0.656
+      },
+      {
+        "pad": "J10.2:4",
+        "mm": 0.39118
+      },
+      {
+        "pad": "J10.2:5",
+        "mm": 0.77882
+      }
+    ],
+    "reference_sampling": "Centers and both edges of each RF segment, spacing at most 0.020 mm, checked against the filled In1.Cu GND polygon."
+  },
+  "usb": {
+    "/MODEM_USB_DP": {
+      "length_mm": 11.249443,
+      "vias": 1,
+      "back_reference": {
+        "plane": "In4.Cu",
+        "net": "GND",
+        "samples": 1593,
+        "outside": 120
+      }
+    },
+    "/MODEM_USB_DN": {
+      "length_mm": 11.218377,
+      "vias": 1,
+      "back_reference": {
+        "plane": "In4.Cu",
+        "net": "GND",
+        "samples": 1584,
+        "outside": 119
+      }
+    },
+    "skew_mm": 0.031066,
+    "coverage_note": "In4 ground covers both bottom runs between their launch and castellation clearances. Outside samples are at those endpoints."
+  },
+  "decoupling": {
+    "count": 23,
+    "median_mm": 2.897733,
+    "populated_median_mm": 3.027517,
+    "max_mm": 6.429751,
+    "measurements": [
+      {
+        "ref": "C1",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U3.42",
+        "mm": 1.655
+      },
+      {
+        "ref": "C2",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U3.42",
+        "mm": 2.773793
+      },
+      {
+        "ref": "C3",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U3.43",
+        "mm": 2.746985
+      },
+      {
+        "ref": "C4",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U3.43",
+        "mm": 1.610497
+      },
+      {
+        "ref": "C5",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U3.42",
+        "mm": 6.065905
+      },
+      {
+        "ref": "C6",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U1.2",
+        "mm": 3.162777
+      },
+      {
+        "ref": "C7",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U3.42",
+        "mm": 6.429751
+      },
+      {
+        "ref": "C8",
+        "net": "VIN",
+        "dnp": false,
+        "nearest_pin": "U1.2",
+        "mm": 1.3175
+      },
+      {
+        "ref": "C9",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U1.6",
+        "mm": 5.66959
+      },
+      {
+        "ref": "C22",
+        "net": "MODEM_IO_1V8",
+        "dnp": false,
+        "nearest_pin": "U3.24",
+        "mm": 2.262769
+      },
+      {
+        "ref": "C26",
+        "net": "/SIM1_VOUT",
+        "dnp": false,
+        "nearest_pin": "U3.14",
+        "mm": 2.161315
+      },
+      {
+        "ref": "C30",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U5.36",
+        "mm": 5.885893
+      },
+      {
+        "ref": "C31",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U5.10",
+        "mm": 5.616287
+      },
+      {
+        "ref": "C32",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U5.36",
+        "mm": 5.483968
+      },
+      {
+        "ref": "C33",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U5.36",
+        "mm": 2.897733
+      },
+      {
+        "ref": "C34",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U5.36",
+        "mm": 4.16226
+      },
+      {
+        "ref": "C35",
+        "net": "/Host and flash/HOST_DECD",
+        "dnp": false,
+        "nearest_pin": "U5.45",
+        "mm": 1.946023
+      },
+      {
+        "ref": "C36",
+        "net": "/Host and flash/HOST_DECA",
+        "dnp": false,
+        "nearest_pin": "U5.33",
+        "mm": 3.20111
+      },
+      {
+        "ref": "C37",
+        "net": "/Host and flash/HOST_DECA",
+        "dnp": false,
+        "nearest_pin": "U5.43",
+        "mm": 3.595289
+      },
+      {
+        "ref": "C39",
+        "net": "/Host and flash/HOST_DECA",
+        "dnp": false,
+        "nearest_pin": "U5.33",
+        "mm": 3.027517
+      },
+      {
+        "ref": "C43",
+        "net": "VDD_HOST_1V8",
+        "dnp": false,
+        "nearest_pin": "U8.8",
+        "mm": 1.625
+      },
+      {
+        "ref": "C80",
+        "net": "VDD_HOST_1V8",
+        "dnp": true,
+        "nearest_pin": "U10.B1",
+        "mm": 1.822004
+      },
+      {
+        "ref": "C81",
+        "net": "VDD_HOST_1V8",
+        "dnp": true,
+        "nearest_pin": "U10.J4",
+        "mm": 2.560703
+      }
+    ],
+    "method": "The decoupling metric measures straight-line distance from each capacitor’s pad 1 to the nearest IC pad on the same supply net, center to center. The set includes VIN, VDD_HOST_1V8, MODEM_IO_1V8, SIM1_VOUT, HOST_DECA and HOST_DECD. RF, reset and SIM signal filters are excluded."
+  },
+  "cost_usd": 0.0,
+  "heypcb_spend_usd": 0.0,
+  "cost_scope": "No paid external design or routing service used. Platform usage charges are outside this figure.",
+  "started_utc": "2026-12-14T11:23:35Z",
+  "reported_utc": "2026-12-14T12:42:06Z",
+  "wall_clock_s": 4711,
+  "wall_clock": "1 h 18 min 31 s",
+  "frames": {
+    "count": 352,
+    "by_phase": {
+      "place": 73,
+      "route": 243,
+      "pour": 36
+    },
+    "reconstructed": true,
+    "log": "frames/log.jsonl",
+    "timing": "Elapsed seconds to frame export. The placement sequence counts all 315 pending connections. Route prefixes use KiCad connectivity. Unfilled standalone stitching vias count as isolated until the pours connect them."
+  },
+  "visual_verdict": [
+    "U3 fills the left half, with its input capacitors along the outer edge and the buck stage below it.",
+    "The three U.FL footprints line the upper edge. J10 and J2 show bare lands in the base assembly render.",
+    "The host, crystals and flash fit in a tight right-hand column. Small passives here are easier to identify on the assembly map."
+  ],
+  "limitations": [
+    "KiCad checks board geometry and schematic parity. Trace width and gap are the specified nominal RF geometry. Impedance, insertion loss, antenna matching and signal integrity have not been measured or simulated.",
+    "No via drill crosses a pad in the geometry check. Six same-net via annuli slightly overlap the pad envelope. The closest drill edge is 0.065 mm from a pad. Confirm mask registration, tenting and castellated fabrication with the supplier.",
+    "The minimum courtyard gap is 0.030 mm. Connector access, assembly tolerances, power integrity and thermal performance need physical review. The supplied 3D models include simplified envelopes.",
+    "The ground reference is continuous under the sampled RF tracks. Some signal routing shares the other plane layers. The USB pair has different spacing along its route and is not impedance certified."
+  ],
+  "blocked": false,
+  "board_sha256": "d61f4cb64977c66ecc78b4e72262174fa7583faefe1236a021de0e321220938b",
+  "files": {
+    "project": "out/c1.kicad_pro",
+    "pcb": "out/c1.kicad_pcb",
+    "drc": "drc.json",
+    "combined": "combined.png",
+    "top3d": "top3d.png",
+    "assembly": "assembly.png",
+    "measurements": "verification.json",
+    "routed_solution": "solution.json",
+    "pour_solver_output": "solution.pours.json",
+    "reproduction": "work/README.md"
+  }
+}

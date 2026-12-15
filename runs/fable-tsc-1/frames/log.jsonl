@@ -1,0 +1,279 @@
+{"frame": 0, "t": 0.42, "phase": "place", "step": "pin J20 (castellation ring) at the board centre", "placed": 1, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 1, "t": 0.61, "phase": "place", "step": "pack U3", "placed": 2, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 2, "t": 0.81, "phase": "place", "step": "pack U10", "placed": 3, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 3, "t": 1.01, "phase": "place", "step": "pack U5", "placed": 4, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 4, "t": 1.21, "phase": "place", "step": "pack U8", "placed": 5, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 5, "t": 1.4, "phase": "place", "step": "pack U1", "placed": 6, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 6, "t": 1.6, "phase": "place", "step": "pack Q1", "placed": 7, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 7, "t": 1.8, "phase": "place", "step": "pack Y1", "placed": 8, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 8, "t": 2.0, "phase": "place", "step": "pack J1", "placed": 9, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 9, "t": 2.2, "phase": "place", "step": "pack J10", "placed": 10, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 10, "t": 2.39, "phase": "place", "step": "pack J2", "placed": 11, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 11, "t": 2.59, "phase": "place", "step": "pack Y2", "placed": 12, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 12, "t": 2.79, "phase": "place", "step": "pack C44", "placed": 13, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 13, "t": 2.99, "phase": "place", "step": "pack C45", "placed": 14, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 14, "t": 3.18, "phase": "place", "step": "pack L3", "placed": 15, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 15, "t": 3.38, "phase": "place", "step": "pack FB2", "placed": 16, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 16, "t": 3.58, "phase": "place", "step": "pack L1", "placed": 17, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 17, "t": 3.78, "phase": "place", "step": "pack C8", "placed": 18, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 18, "t": 3.98, "phase": "place", "step": "pack C9", "placed": 19, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 19, "t": 4.17, "phase": "place", "step": "pack C31", "placed": 20, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 20, "t": 4.37, "phase": "place", "step": "pack C32", "placed": 21, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 21, "t": 4.57, "phase": "place", "step": "pack C33", "placed": 22, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 22, "t": 4.77, "phase": "place", "step": "pack C34", "placed": 23, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 23, "t": 4.96, "phase": "place", "step": "pack C36", "placed": 24, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 24, "t": 5.16, "phase": "place", "step": "pack C37", "placed": 25, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 25, "t": 5.36, "phase": "place", "step": "pack C39", "placed": 26, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 26, "t": 5.56, "phase": "place", "step": "pack C35", "placed": 27, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 27, "t": 5.75, "phase": "place", "step": "pack C4", "placed": 28, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 28, "t": 5.95, "phase": "place", "step": "pack C5", "placed": 29, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 29, "t": 6.15, "phase": "place", "step": "pack C6", "placed": 30, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 30, "t": 6.35, "phase": "place", "step": "pack C7", "placed": 31, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 31, "t": 6.55, "phase": "place", "step": "pack C22", "placed": 32, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 32, "t": 6.74, "phase": "place", "step": "pack C1", "placed": 33, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 33, "t": 6.94, "phase": "place", "step": "pack C26", "placed": 34, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 34, "t": 7.14, "phase": "place", "step": "pack C81", "placed": 35, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 35, "t": 7.34, "phase": "place", "step": "pack C80", "placed": 36, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 36, "t": 7.53, "phase": "place", "step": "pack C43", "placed": 37, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 37, "t": 7.73, "phase": "place", "step": "pack C30", "placed": 38, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 38, "t": 7.93, "phase": "place", "step": "pack C2", "placed": 39, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 39, "t": 8.13, "phase": "place", "step": "pack C3", "placed": 40, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 40, "t": 8.33, "phase": "place", "step": "pack L4", "placed": 41, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 41, "t": 8.52, "phase": "place", "step": "pack C40", "placed": 42, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 42, "t": 8.72, "phase": "place", "step": "pack L5", "placed": 43, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 43, "t": 8.92, "phase": "place", "step": "pack C41", "placed": 44, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 44, "t": 9.12, "phase": "place", "step": "pack L6", "placed": 45, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 45, "t": 9.31, "phase": "place", "step": "pack C42", "placed": 46, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 46, "t": 9.51, "phase": "place", "step": "pack R21", "placed": 47, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 47, "t": 9.71, "phase": "place", "step": "pack R22", "placed": 48, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 48, "t": 9.91, "phase": "place", "step": "pack R23", "placed": 49, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 49, "t": 10.11, "phase": "place", "step": "pack C23", "placed": 50, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 50, "t": 10.3, "phase": "place", "step": "pack C24", "placed": 51, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 51, "t": 10.5, "phase": "place", "step": "pack C25", "placed": 52, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 52, "t": 10.7, "phase": "place", "step": "pack R24", "placed": 53, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 53, "t": 10.9, "phase": "place", "step": "pack R25", "placed": 54, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 54, "t": 11.09, "phase": "place", "step": "pack R26", "placed": 55, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 55, "t": 11.29, "phase": "place", "step": "pack C27", "placed": 56, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 56, "t": 11.49, "phase": "place", "step": "pack C28", "placed": 57, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 57, "t": 11.69, "phase": "place", "step": "pack C29", "placed": 58, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 58, "t": 11.88, "phase": "place", "step": "pack R27", "placed": 59, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 59, "t": 12.08, "phase": "place", "step": "pack R66", "placed": 60, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 60, "t": 12.28, "phase": "place", "step": "pack R67", "placed": 61, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 61, "t": 12.48, "phase": "place", "step": "pack R68", "placed": 62, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 62, "t": 12.68, "phase": "place", "step": "pack R69", "placed": 63, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 63, "t": 12.87, "phase": "place", "step": "pack R70", "placed": 64, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 64, "t": 13.07, "phase": "place", "step": "pack R71", "placed": 65, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 65, "t": 13.27, "phase": "place", "step": "pack R72", "placed": 66, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 66, "t": 13.47, "phase": "place", "step": "pack R73", "placed": 67, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 67, "t": 13.66, "phase": "place", "step": "pack R74", "placed": 68, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 68, "t": 13.86, "phase": "place", "step": "pack R75", "placed": 69, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 69, "t": 14.06, "phase": "place", "step": "pack R30", "placed": 70, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 70, "t": 14.26, "phase": "place", "step": "pack R31", "placed": 71, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 71, "t": 14.46, "phase": "place", "step": "pack R32", "placed": 72, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 72, "t": 14.65, "phase": "place", "step": "pack R33", "placed": 73, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 73, "t": 14.85, "phase": "place", "step": "pack R34", "placed": 74, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 74, "t": 15.05, "phase": "place", "step": "pack R80", "placed": 75, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 75, "t": 15.25, "phase": "place", "step": "pack R81", "placed": 76, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 76, "t": 15.44, "phase": "place", "step": "pack R90", "placed": 77, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 77, "t": 15.64, "phase": "place", "step": "pack R91", "placed": 78, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 78, "t": 17.17, "phase": "route", "step": "autorouter traces 1-2 of 309", "placed": 78, "vias": 5, "unrouted": 313, "reconstructed": true}
+{"frame": 79, "t": 17.77, "phase": "route", "step": "autorouter traces 1-3 of 309", "placed": 78, "vias": 7, "unrouted": 312, "reconstructed": true}
+{"frame": 80, "t": 18.96, "phase": "route", "step": "autorouter traces 1-5 of 309", "placed": 78, "vias": 11, "unrouted": 310, "reconstructed": true}
+{"frame": 81, "t": 19.56, "phase": "route", "step": "autorouter traces 1-6 of 309", "placed": 78, "vias": 13, "unrouted": 309, "reconstructed": true}
+{"frame": 82, "t": 20.75, "phase": "route", "step": "autorouter traces 1-8 of 309", "placed": 78, "vias": 17, "unrouted": 307, "reconstructed": true}
+{"frame": 83, "t": 21.35, "phase": "route", "step": "autorouter traces 1-9 of 309", "placed": 78, "vias": 20, "unrouted": 306, "reconstructed": true}
+{"frame": 84, "t": 22.55, "phase": "route", "step": "autorouter traces 1-11 of 309", "placed": 78, "vias": 23, "unrouted": 304, "reconstructed": true}
+{"frame": 85, "t": 23.15, "phase": "route", "step": "autorouter traces 1-12 of 309", "placed": 78, "vias": 25, "unrouted": 303, "reconstructed": true}
+{"frame": 86, "t": 24.34, "phase": "route", "step": "autorouter traces 1-14 of 309", "placed": 78, "vias": 29, "unrouted": 301, "reconstructed": true}
+{"frame": 87, "t": 24.94, "phase": "route", "step": "autorouter traces 1-15 of 309", "placed": 78, "vias": 31, "unrouted": 300, "reconstructed": true}
+{"frame": 88, "t": 26.13, "phase": "route", "step": "autorouter traces 1-17 of 309", "placed": 78, "vias": 35, "unrouted": 298, "reconstructed": true}
+{"frame": 89, "t": 27.33, "phase": "route", "step": "autorouter traces 1-19 of 309", "placed": 78, "vias": 40, "unrouted": 296, "reconstructed": true}
+{"frame": 90, "t": 27.93, "phase": "route", "step": "autorouter traces 1-20 of 309", "placed": 78, "vias": 43, "unrouted": 295, "reconstructed": true}
+{"frame": 91, "t": 29.12, "phase": "route", "step": "autorouter traces 1-22 of 309", "placed": 78, "vias": 47, "unrouted": 293, "reconstructed": true}
+{"frame": 92, "t": 29.72, "phase": "route", "step": "autorouter traces 1-23 of 309", "placed": 78, "vias": 49, "unrouted": 292, "reconstructed": true}
+{"frame": 93, "t": 30.92, "phase": "route", "step": "autorouter traces 1-25 of 309", "placed": 78, "vias": 53, "unrouted": 290, "reconstructed": true}
+{"frame": 94, "t": 31.51, "phase": "route", "step": "autorouter traces 1-26 of 309", "placed": 78, "vias": 55, "unrouted": 289, "reconstructed": true}
+{"frame": 95, "t": 32.71, "phase": "route", "step": "autorouter traces 1-28 of 309", "placed": 78, "vias": 60, "unrouted": 287, "reconstructed": true}
+{"frame": 96, "t": 33.31, "phase": "route", "step": "autorouter traces 1-29 of 309", "placed": 78, "vias": 62, "unrouted": 286, "reconstructed": true}
+{"frame": 97, "t": 34.5, "phase": "route", "step": "autorouter traces 1-31 of 309", "placed": 78, "vias": 65, "unrouted": 284, "reconstructed": true}
+{"frame": 98, "t": 35.1, "phase": "route", "step": "autorouter traces 1-32 of 309", "placed": 78, "vias": 67, "unrouted": 283, "reconstructed": true}
+{"frame": 99, "t": 36.3, "phase": "route", "step": "autorouter traces 1-34 of 309", "placed": 78, "vias": 69, "unrouted": 281, "reconstructed": true}
+{"frame": 100, "t": 37.49, "phase": "route", "step": "autorouter traces 1-36 of 309", "placed": 78, "vias": 73, "unrouted": 279, "reconstructed": true}
+{"frame": 101, "t": 38.09, "phase": "route", "step": "autorouter traces 1-37 of 309", "placed": 78, "vias": 75, "unrouted": 278, "reconstructed": true}
+{"frame": 102, "t": 39.29, "phase": "route", "step": "autorouter traces 1-39 of 309", "placed": 78, "vias": 78, "unrouted": 276, "reconstructed": true}
+{"frame": 103, "t": 39.88, "phase": "route", "step": "autorouter traces 1-40 of 309", "placed": 78, "vias": 81, "unrouted": 275, "reconstructed": true}
+{"frame": 104, "t": 41.08, "phase": "route", "step": "autorouter traces 1-42 of 309", "placed": 78, "vias": 84, "unrouted": 273, "reconstructed": true}
+{"frame": 105, "t": 41.68, "phase": "route", "step": "autorouter traces 1-43 of 309", "placed": 78, "vias": 86, "unrouted": 272, "reconstructed": true}
+{"frame": 106, "t": 42.87, "phase": "route", "step": "autorouter traces 1-45 of 309", "placed": 78, "vias": 90, "unrouted": 270, "reconstructed": true}
+{"frame": 107, "t": 43.47, "phase": "route", "step": "autorouter traces 1-46 of 309", "placed": 78, "vias": 91, "unrouted": 269, "reconstructed": true}
+{"frame": 108, "t": 44.67, "phase": "route", "step": "autorouter traces 1-48 of 309", "placed": 78, "vias": 93, "unrouted": 267, "reconstructed": true}
+{"frame": 109, "t": 45.26, "phase": "route", "step": "autorouter traces 1-49 of 309", "placed": 78, "vias": 94, "unrouted": 266, "reconstructed": true}
+{"frame": 110, "t": 46.46, "phase": "route", "step": "autorouter traces 1-51 of 309", "placed": 78, "vias": 96, "unrouted": 264, "reconstructed": true}
+{"frame": 111, "t": 47.66, "phase": "route", "step": "autorouter traces 1-53 of 309", "placed": 78, "vias": 100, "unrouted": 262, "reconstructed": true}
+{"frame": 112, "t": 48.25, "phase": "route", "step": "autorouter traces 1-54 of 309", "placed": 78, "vias": 101, "unrouted": 261, "reconstructed": true}
+{"frame": 113, "t": 49.45, "phase": "route", "step": "autorouter traces 1-56 of 309", "placed": 78, "vias": 103, "unrouted": 259, "reconstructed": true}
+{"frame": 114, "t": 50.05, "phase": "route", "step": "autorouter traces 1-57 of 309", "placed": 78, "vias": 104, "unrouted": 258, "reconstructed": true}
+{"frame": 115, "t": 51.24, "phase": "route", "step": "autorouter traces 1-59 of 309", "placed": 78, "vias": 106, "unrouted": 256, "reconstructed": true}
+{"frame": 116, "t": 51.84, "phase": "route", "step": "autorouter traces 1-60 of 309", "placed": 78, "vias": 107, "unrouted": 255, "reconstructed": true}
+{"frame": 117, "t": 53.04, "phase": "route", "step": "autorouter traces 1-62 of 309", "placed": 78, "vias": 110, "unrouted": 253, "reconstructed": true}
+{"frame": 118, "t": 53.63, "phase": "route", "step": "autorouter traces 1-63 of 309", "placed": 78, "vias": 111, "unrouted": 252, "reconstructed": true}
+{"frame": 119, "t": 54.83, "phase": "route", "step": "autorouter traces 1-65 of 309", "placed": 78, "vias": 114, "unrouted": 250, "reconstructed": true}
+{"frame": 120, "t": 55.43, "phase": "route", "step": "autorouter traces 1-66 of 309", "placed": 78, "vias": 115, "unrouted": 249, "reconstructed": true}
+{"frame": 121, "t": 56.62, "phase": "route", "step": "autorouter traces 1-68 of 309", "placed": 78, "vias": 120, "unrouted": 247, "reconstructed": true}
+{"frame": 122, "t": 57.82, "phase": "route", "step": "autorouter traces 1-70 of 309", "placed": 78, "vias": 122, "unrouted": 245, "reconstructed": true}
+{"frame": 123, "t": 58.42, "phase": "route", "step": "autorouter traces 1-71 of 309", "placed": 78, "vias": 123, "unrouted": 244, "reconstructed": true}
+{"frame": 124, "t": 59.61, "phase": "route", "step": "autorouter traces 1-73 of 309", "placed": 78, "vias": 126, "unrouted": 242, "reconstructed": true}
+{"frame": 125, "t": 60.21, "phase": "route", "step": "autorouter traces 1-74 of 309", "placed": 78, "vias": 126, "unrouted": 241, "reconstructed": true}
+{"frame": 126, "t": 61.4, "phase": "route", "step": "autorouter traces 1-76 of 309", "placed": 78, "vias": 126, "unrouted": 239, "reconstructed": true}
+{"frame": 127, "t": 62.0, "phase": "route", "step": "autorouter traces 1-77 of 309", "placed": 78, "vias": 131, "unrouted": 238, "reconstructed": true}
+{"frame": 128, "t": 63.2, "phase": "route", "step": "autorouter traces 1-79 of 309", "placed": 78, "vias": 134, "unrouted": 236, "reconstructed": true}
+{"frame": 129, "t": 63.8, "phase": "route", "step": "autorouter traces 1-80 of 309", "placed": 78, "vias": 134, "unrouted": 235, "reconstructed": true}
+{"frame": 130, "t": 64.99, "phase": "route", "step": "autorouter traces 1-82 of 309", "placed": 78, "vias": 136, "unrouted": 233, "reconstructed": true}
+{"frame": 131, "t": 65.59, "phase": "route", "step": "autorouter traces 1-83 of 309", "placed": 78, "vias": 136, "unrouted": 232, "reconstructed": true}
+{"frame": 132, "t": 66.78, "phase": "route", "step": "autorouter traces 1-85 of 309", "placed": 78, "vias": 137, "unrouted": 230, "reconstructed": true}
+{"frame": 133, "t": 67.98, "phase": "route", "step": "autorouter traces 1-87 of 309", "placed": 78, "vias": 138, "unrouted": 228, "reconstructed": true}
+{"frame": 134, "t": 68.58, "phase": "route", "step": "autorouter traces 1-88 of 309", "placed": 78, "vias": 139, "unrouted": 227, "reconstructed": true}
+{"frame": 135, "t": 69.77, "phase": "route", "step": "autorouter traces 1-90 of 309", "placed": 78, "vias": 139, "unrouted": 225, "reconstructed": true}
+{"frame": 136, "t": 70.37, "phase": "route", "step": "autorouter traces 1-91 of 309", "placed": 78, "vias": 141, "unrouted": 224, "reconstructed": true}
+{"frame": 137, "t": 71.57, "phase": "route", "step": "autorouter traces 1-93 of 309", "placed": 78, "vias": 143, "unrouted": 222, "reconstructed": true}
+{"frame": 138, "t": 72.16, "phase": "route", "step": "autorouter traces 1-94 of 309", "placed": 78, "vias": 144, "unrouted": 221, "reconstructed": true}
+{"frame": 139, "t": 73.36, "phase": "route", "step": "autorouter traces 1-96 of 309", "placed": 78, "vias": 145, "unrouted": 219, "reconstructed": true}
+{"frame": 140, "t": 73.96, "phase": "route", "step": "autorouter traces 1-97 of 309", "placed": 78, "vias": 145, "unrouted": 218, "reconstructed": true}
+{"frame": 141, "t": 75.15, "phase": "route", "step": "autorouter traces 1-99 of 309", "placed": 78, "vias": 147, "unrouted": 216, "reconstructed": true}
+{"frame": 142, "t": 75.75, "phase": "route", "step": "autorouter traces 1-100 of 309", "placed": 78, "vias": 147, "unrouted": 215, "reconstructed": true}
+{"frame": 143, "t": 76.95, "phase": "route", "step": "autorouter traces 1-102 of 309", "placed": 78, "vias": 148, "unrouted": 213, "reconstructed": true}
+{"frame": 144, "t": 78.14, "phase": "route", "step": "autorouter traces 1-104 of 309", "placed": 78, "vias": 148, "unrouted": 211, "reconstructed": true}
+{"frame": 145, "t": 78.74, "phase": "route", "step": "autorouter traces 1-105 of 309", "placed": 78, "vias": 148, "unrouted": 210, "reconstructed": true}
+{"frame": 146, "t": 79.94, "phase": "route", "step": "autorouter traces 1-107 of 309", "placed": 78, "vias": 148, "unrouted": 208, "reconstructed": true}
+{"frame": 147, "t": 80.53, "phase": "route", "step": "autorouter traces 1-108 of 309", "placed": 78, "vias": 148, "unrouted": 207, "reconstructed": true}
+{"frame": 148, "t": 81.73, "phase": "route", "step": "autorouter traces 1-110 of 309", "placed": 78, "vias": 148, "unrouted": 205, "reconstructed": true}
+{"frame": 149, "t": 82.33, "phase": "route", "step": "autorouter traces 1-111 of 309", "placed": 78, "vias": 148, "unrouted": 204, "reconstructed": true}
+{"frame": 150, "t": 83.52, "phase": "route", "step": "autorouter traces 1-113 of 309", "placed": 78, "vias": 148, "unrouted": 202, "reconstructed": true}
+{"frame": 151, "t": 84.12, "phase": "route", "step": "autorouter traces 1-114 of 309", "placed": 78, "vias": 148, "unrouted": 201, "reconstructed": true}
+{"frame": 152, "t": 85.32, "phase": "route", "step": "autorouter traces 1-116 of 309", "placed": 78, "vias": 148, "unrouted": 199, "reconstructed": true}
+{"frame": 153, "t": 85.91, "phase": "route", "step": "autorouter traces 1-117 of 309", "placed": 78, "vias": 148, "unrouted": 198, "reconstructed": true}
+{"frame": 154, "t": 87.11, "phase": "route", "step": "autorouter traces 1-119 of 309", "placed": 78, "vias": 148, "unrouted": 196, "reconstructed": true}
+{"frame": 155, "t": 88.3, "phase": "route", "step": "autorouter traces 1-121 of 309", "placed": 78, "vias": 148, "unrouted": 194, "reconstructed": true}
+{"frame": 156, "t": 88.9, "phase": "route", "step": "autorouter traces 1-122 of 309", "placed": 78, "vias": 148, "unrouted": 193, "reconstructed": true}
+{"frame": 157, "t": 90.1, "phase": "route", "step": "autorouter traces 1-124 of 309", "placed": 78, "vias": 148, "unrouted": 191, "reconstructed": true}
+{"frame": 158, "t": 90.7, "phase": "route", "step": "autorouter traces 1-125 of 309", "placed": 78, "vias": 148, "unrouted": 190, "reconstructed": true}
+{"frame": 159, "t": 91.89, "phase": "route", "step": "autorouter traces 1-127 of 309", "placed": 78, "vias": 148, "unrouted": 188, "reconstructed": true}
+{"frame": 160, "t": 92.49, "phase": "route", "step": "autorouter traces 1-128 of 309", "placed": 78, "vias": 148, "unrouted": 187, "reconstructed": true}
+{"frame": 161, "t": 93.69, "phase": "route", "step": "autorouter traces 1-130 of 309", "placed": 78, "vias": 148, "unrouted": 185, "reconstructed": true}
+{"frame": 162, "t": 94.28, "phase": "route", "step": "autorouter traces 1-131 of 309", "placed": 78, "vias": 148, "unrouted": 184, "reconstructed": true}
+{"frame": 163, "t": 95.48, "phase": "route", "step": "autorouter traces 1-133 of 309", "placed": 78, "vias": 148, "unrouted": 182, "reconstructed": true}
+{"frame": 164, "t": 96.08, "phase": "route", "step": "autorouter traces 1-134 of 309", "placed": 78, "vias": 148, "unrouted": 181, "reconstructed": true}
+{"frame": 165, "t": 97.27, "phase": "route", "step": "autorouter traces 1-136 of 309", "placed": 78, "vias": 148, "unrouted": 179, "reconstructed": true}
+{"frame": 166, "t": 98.47, "phase": "route", "step": "autorouter traces 1-138 of 309", "placed": 78, "vias": 148, "unrouted": 177, "reconstructed": true}
+{"frame": 167, "t": 99.07, "phase": "route", "step": "autorouter traces 1-139 of 309", "placed": 78, "vias": 148, "unrouted": 176, "reconstructed": true}
+{"frame": 168, "t": 100.26, "phase": "route", "step": "autorouter traces 1-141 of 309", "placed": 78, "vias": 148, "unrouted": 174, "reconstructed": true}
+{"frame": 169, "t": 100.86, "phase": "route", "step": "autorouter traces 1-142 of 309", "placed": 78, "vias": 149, "unrouted": 173, "reconstructed": true}
+{"frame": 170, "t": 102.05, "phase": "route", "step": "autorouter traces 1-144 of 309", "placed": 78, "vias": 149, "unrouted": 171, "reconstructed": true}
+{"frame": 171, "t": 102.65, "phase": "route", "step": "autorouter traces 1-145 of 309", "placed": 78, "vias": 149, "unrouted": 170, "reconstructed": true}
+{"frame": 172, "t": 103.85, "phase": "route", "step": "autorouter traces 1-147 of 309", "placed": 78, "vias": 149, "unrouted": 168, "reconstructed": true}
+{"frame": 173, "t": 104.45, "phase": "route", "step": "autorouter traces 1-148 of 309", "placed": 78, "vias": 149, "unrouted": 167, "reconstructed": true}
+{"frame": 174, "t": 105.64, "phase": "route", "step": "autorouter traces 1-150 of 309", "placed": 78, "vias": 149, "unrouted": 165, "reconstructed": true}
+{"frame": 175, "t": 106.24, "phase": "route", "step": "autorouter traces 1-151 of 309", "placed": 78, "vias": 149, "unrouted": 164, "reconstructed": true}
+{"frame": 176, "t": 107.43, "phase": "route", "step": "autorouter traces 1-153 of 309", "placed": 78, "vias": 149, "unrouted": 162, "reconstructed": true}
+{"frame": 177, "t": 108.03, "phase": "route", "step": "autorouter traces 1-154 of 309", "placed": 78, "vias": 149, "unrouted": 161, "reconstructed": true}
+{"frame": 178, "t": 109.23, "phase": "route", "step": "autorouter traces 1-156 of 309", "placed": 78, "vias": 149, "unrouted": 159, "reconstructed": true}
+{"frame": 179, "t": 110.42, "phase": "route", "step": "autorouter traces 1-158 of 309", "placed": 78, "vias": 149, "unrouted": 157, "reconstructed": true}
+{"frame": 180, "t": 111.02, "phase": "route", "step": "autorouter traces 1-159 of 309", "placed": 78, "vias": 149, "unrouted": 156, "reconstructed": true}
+{"frame": 181, "t": 112.22, "phase": "route", "step": "autorouter traces 1-161 of 309", "placed": 78, "vias": 150, "unrouted": 154, "reconstructed": true}
+{"frame": 182, "t": 112.81, "phase": "route", "step": "autorouter traces 1-162 of 309", "placed": 78, "vias": 150, "unrouted": 153, "reconstructed": true}
+{"frame": 183, "t": 114.01, "phase": "route", "step": "autorouter traces 1-164 of 309", "placed": 78, "vias": 150, "unrouted": 151, "reconstructed": true}
+{"frame": 184, "t": 114.61, "phase": "route", "step": "autorouter traces 1-165 of 309", "placed": 78, "vias": 150, "unrouted": 150, "reconstructed": true}
+{"frame": 185, "t": 115.8, "phase": "route", "step": "autorouter traces 1-167 of 309", "placed": 78, "vias": 151, "unrouted": 148, "reconstructed": true}
+{"frame": 186, "t": 116.4, "phase": "route", "step": "autorouter traces 1-168 of 309", "placed": 78, "vias": 151, "unrouted": 147, "reconstructed": true}
+{"frame": 187, "t": 117.6, "phase": "route", "step": "autorouter traces 1-170 of 309", "placed": 78, "vias": 151, "unrouted": 145, "reconstructed": true}
+{"frame": 188, "t": 118.19, "phase": "route", "step": "autorouter traces 1-171 of 309", "placed": 78, "vias": 151, "unrouted": 144, "reconstructed": true}
+{"frame": 189, "t": 119.39, "phase": "route", "step": "autorouter traces 1-173 of 309", "placed": 78, "vias": 151, "unrouted": 142, "reconstructed": true}
+{"frame": 190, "t": 120.59, "phase": "route", "step": "autorouter traces 1-175 of 309", "placed": 78, "vias": 151, "unrouted": 140, "reconstructed": true}
+{"frame": 191, "t": 121.18, "phase": "route", "step": "autorouter traces 1-176 of 309", "placed": 78, "vias": 151, "unrouted": 139, "reconstructed": true}
+{"frame": 192, "t": 122.38, "phase": "route", "step": "autorouter traces 1-178 of 309", "placed": 78, "vias": 151, "unrouted": 137, "reconstructed": true}
+{"frame": 193, "t": 122.98, "phase": "route", "step": "autorouter traces 1-179 of 309", "placed": 78, "vias": 151, "unrouted": 136, "reconstructed": true}
+{"frame": 194, "t": 124.17, "phase": "route", "step": "autorouter traces 1-181 of 309", "placed": 78, "vias": 151, "unrouted": 134, "reconstructed": true}
+{"frame": 195, "t": 124.77, "phase": "route", "step": "autorouter traces 1-182 of 309", "placed": 78, "vias": 151, "unrouted": 133, "reconstructed": true}
+{"frame": 196, "t": 125.97, "phase": "route", "step": "autorouter traces 1-184 of 309", "placed": 78, "vias": 151, "unrouted": 131, "reconstructed": true}
+{"frame": 197, "t": 126.56, "phase": "route", "step": "autorouter traces 1-185 of 309", "placed": 78, "vias": 151, "unrouted": 130, "reconstructed": true}
+{"frame": 198, "t": 127.76, "phase": "route", "step": "autorouter traces 1-187 of 309", "placed": 78, "vias": 151, "unrouted": 128, "reconstructed": true}
+{"frame": 199, "t": 128.36, "phase": "route", "step": "autorouter traces 1-188 of 309", "placed": 78, "vias": 151, "unrouted": 127, "reconstructed": true}
+{"frame": 200, "t": 129.55, "phase": "route", "step": "autorouter traces 1-190 of 309", "placed": 78, "vias": 151, "unrouted": 125, "reconstructed": true}
+{"frame": 201, "t": 130.75, "phase": "route", "step": "autorouter traces 1-192 of 309", "placed": 78, "vias": 151, "unrouted": 123, "reconstructed": true}
+{"frame": 202, "t": 131.35, "phase": "route", "step": "autorouter traces 1-193 of 309", "placed": 78, "vias": 153, "unrouted": 122, "reconstructed": true}
+{"frame": 203, "t": 132.54, "phase": "route", "step": "autorouter traces 1-195 of 309", "placed": 78, "vias": 153, "unrouted": 120, "reconstructed": true}
+{"frame": 204, "t": 133.14, "phase": "route", "step": "autorouter traces 1-196 of 309", "placed": 78, "vias": 153, "unrouted": 119, "reconstructed": true}
+{"frame": 205, "t": 134.33, "phase": "route", "step": "autorouter traces 1-198 of 309", "placed": 78, "vias": 153, "unrouted": 117, "reconstructed": true}
+{"frame": 206, "t": 134.93, "phase": "route", "step": "autorouter traces 1-199 of 309", "placed": 78, "vias": 153, "unrouted": 116, "reconstructed": true}
+{"frame": 207, "t": 136.13, "phase": "route", "step": "autorouter traces 1-201 of 309", "placed": 78, "vias": 153, "unrouted": 114, "reconstructed": true}
+{"frame": 208, "t": 136.73, "phase": "route", "step": "autorouter traces 1-202 of 309", "placed": 78, "vias": 153, "unrouted": 113, "reconstructed": true}
+{"frame": 209, "t": 137.92, "phase": "route", "step": "autorouter traces 1-204 of 309", "placed": 78, "vias": 153, "unrouted": 111, "reconstructed": true}
+{"frame": 210, "t": 138.52, "phase": "route", "step": "autorouter traces 1-205 of 309", "placed": 78, "vias": 153, "unrouted": 109, "reconstructed": true}
+{"frame": 211, "t": 139.72, "phase": "route", "step": "autorouter traces 1-207 of 309", "placed": 78, "vias": 153, "unrouted": 107, "reconstructed": true}
+{"frame": 212, "t": 140.91, "phase": "route", "step": "autorouter traces 1-209 of 309", "placed": 78, "vias": 155, "unrouted": 106, "reconstructed": true}
+{"frame": 213, "t": 141.51, "phase": "route", "step": "autorouter traces 1-210 of 309", "placed": 78, "vias": 156, "unrouted": 105, "reconstructed": true}
+{"frame": 214, "t": 142.7, "phase": "route", "step": "autorouter traces 1-212 of 309", "placed": 78, "vias": 156, "unrouted": 103, "reconstructed": true}
+{"frame": 215, "t": 143.3, "phase": "route", "step": "autorouter traces 1-213 of 309", "placed": 78, "vias": 156, "unrouted": 102, "reconstructed": true}
+{"frame": 216, "t": 144.5, "phase": "route", "step": "autorouter traces 1-215 of 309", "placed": 78, "vias": 156, "unrouted": 100, "reconstructed": true}
+{"frame": 217, "t": 145.1, "phase": "route", "step": "autorouter traces 1-216 of 309", "placed": 78, "vias": 156, "unrouted": 99, "reconstructed": true}
+{"frame": 218, "t": 146.29, "phase": "route", "step": "autorouter traces 1-218 of 309", "placed": 78, "vias": 156, "unrouted": 97, "reconstructed": true}
+{"frame": 219, "t": 146.89, "phase": "route", "step": "autorouter traces 1-219 of 309", "placed": 78, "vias": 156, "unrouted": 96, "reconstructed": true}
+{"frame": 220, "t": 148.08, "phase": "route", "step": "autorouter traces 1-221 of 309", "placed": 78, "vias": 156, "unrouted": 94, "reconstructed": true}
+{"frame": 221, "t": 148.68, "phase": "route", "step": "autorouter traces 1-222 of 309", "placed": 78, "vias": 156, "unrouted": 93, "reconstructed": true}
+{"frame": 222, "t": 149.88, "phase": "route", "step": "autorouter traces 1-224 of 309", "placed": 78, "vias": 156, "unrouted": 91, "reconstructed": true}
+{"frame": 223, "t": 151.07, "phase": "route", "step": "autorouter traces 1-226 of 309", "placed": 78, "vias": 158, "unrouted": 88, "reconstructed": true}
+{"frame": 224, "t": 151.67, "phase": "route", "step": "autorouter traces 1-227 of 309", "placed": 78, "vias": 158, "unrouted": 87, "reconstructed": true}
+{"frame": 225, "t": 152.87, "phase": "route", "step": "autorouter traces 1-229 of 309", "placed": 78, "vias": 159, "unrouted": 85, "reconstructed": true}
+{"frame": 226, "t": 153.46, "phase": "route", "step": "autorouter traces 1-230 of 309", "placed": 78, "vias": 159, "unrouted": 84, "reconstructed": true}
+{"frame": 227, "t": 154.66, "phase": "route", "step": "autorouter traces 1-232 of 309", "placed": 78, "vias": 159, "unrouted": 82, "reconstructed": true}
+{"frame": 228, "t": 155.26, "phase": "route", "step": "autorouter traces 1-233 of 309", "placed": 78, "vias": 159, "unrouted": 81, "reconstructed": true}
+{"frame": 229, "t": 156.45, "phase": "route", "step": "autorouter traces 1-235 of 309", "placed": 78, "vias": 159, "unrouted": 79, "reconstructed": true}
+{"frame": 230, "t": 157.05, "phase": "route", "step": "autorouter traces 1-236 of 309", "placed": 78, "vias": 159, "unrouted": 78, "reconstructed": true}
+{"frame": 231, "t": 158.25, "phase": "route", "step": "autorouter traces 1-238 of 309", "placed": 78, "vias": 159, "unrouted": 76, "reconstructed": true}
+{"frame": 232, "t": 158.84, "phase": "route", "step": "autorouter traces 1-239 of 309", "placed": 78, "vias": 159, "unrouted": 75, "reconstructed": true}
+{"frame": 233, "t": 160.04, "phase": "route", "step": "autorouter traces 1-241 of 309", "placed": 78, "vias": 159, "unrouted": 73, "reconstructed": true}
+{"frame": 234, "t": 161.24, "phase": "route", "step": "autorouter traces 1-243 of 309", "placed": 78, "vias": 159, "unrouted": 71, "reconstructed": true}
+{"frame": 235, "t": 161.83, "phase": "route", "step": "autorouter traces 1-244 of 309", "placed": 78, "vias": 159, "unrouted": 70, "reconstructed": true}
+{"frame": 236, "t": 163.03, "phase": "route", "step": "autorouter traces 1-246 of 309", "placed": 78, "vias": 159, "unrouted": 68, "reconstructed": true}
+{"frame": 237, "t": 163.63, "phase": "route", "step": "autorouter traces 1-247 of 309", "placed": 78, "vias": 159, "unrouted": 67, "reconstructed": true}
+{"frame": 238, "t": 164.82, "phase": "route", "step": "autorouter traces 1-249 of 309", "placed": 78, "vias": 159, "unrouted": 64, "reconstructed": true}
+{"frame": 239, "t": 165.42, "phase": "route", "step": "autorouter traces 1-250 of 309", "placed": 78, "vias": 159, "unrouted": 64, "reconstructed": true}
+{"frame": 240, "t": 166.62, "phase": "route", "step": "autorouter traces 1-252 of 309", "placed": 78, "vias": 159, "unrouted": 62, "reconstructed": true}
+{"frame": 241, "t": 167.21, "phase": "route", "step": "autorouter traces 1-253 of 309", "placed": 78, "vias": 159, "unrouted": 61, "reconstructed": true}
+{"frame": 242, "t": 168.41, "phase": "route", "step": "autorouter traces 1-255 of 309", "placed": 78, "vias": 159, "unrouted": 59, "reconstructed": true}
+{"frame": 243, "t": 169.01, "phase": "route", "step": "autorouter traces 1-256 of 309", "placed": 78, "vias": 159, "unrouted": 59, "reconstructed": true}
+{"frame": 244, "t": 170.2, "phase": "route", "step": "autorouter traces 1-258 of 309", "placed": 78, "vias": 160, "unrouted": 57, "reconstructed": true}
+{"frame": 245, "t": 171.4, "phase": "route", "step": "autorouter traces 1-260 of 309", "placed": 78, "vias": 161, "unrouted": 55, "reconstructed": true}
+{"frame": 246, "t": 172.0, "phase": "route", "step": "autorouter traces 1-261 of 309", "placed": 78, "vias": 162, "unrouted": 54, "reconstructed": true}
+{"frame": 247, "t": 173.19, "phase": "route", "step": "autorouter traces 1-263 of 309", "placed": 78, "vias": 162, "unrouted": 52, "reconstructed": true}
+{"frame": 248, "t": 173.79, "phase": "route", "step": "autorouter traces 1-264 of 309", "placed": 78, "vias": 162, "unrouted": 51, "reconstructed": true}
+{"frame": 249, "t": 174.98, "phase": "route", "step": "autorouter traces 1-266 of 309", "placed": 78, "vias": 162, "unrouted": 49, "reconstructed": true}
+{"frame": 250, "t": 175.58, "phase": "route", "step": "autorouter traces 1-267 of 309", "placed": 78, "vias": 164, "unrouted": 48, "reconstructed": true}
+{"frame": 251, "t": 176.78, "phase": "route", "step": "autorouter traces 1-269 of 309", "placed": 78, "vias": 166, "unrouted": 46, "reconstructed": true}
+{"frame": 252, "t": 177.38, "phase": "route", "step": "autorouter traces 1-270 of 309", "placed": 78, "vias": 166, "unrouted": 45, "reconstructed": true}
+{"frame": 253, "t": 178.57, "phase": "route", "step": "autorouter traces 1-272 of 309", "placed": 78, "vias": 166, "unrouted": 43, "reconstructed": true}
+{"frame": 254, "t": 179.17, "phase": "route", "step": "autorouter traces 1-273 of 309", "placed": 78, "vias": 168, "unrouted": 42, "reconstructed": true}
+{"frame": 255, "t": 180.37, "phase": "route", "step": "autorouter traces 1-275 of 309", "placed": 78, "vias": 172, "unrouted": 40, "reconstructed": true}
+{"frame": 256, "t": 181.56, "phase": "route", "step": "autorouter traces 1-277 of 309", "placed": 78, "vias": 174, "unrouted": 38, "reconstructed": true}
+{"frame": 257, "t": 182.16, "phase": "route", "step": "autorouter traces 1-278 of 309", "placed": 78, "vias": 177, "unrouted": 37, "reconstructed": true}
+{"frame": 258, "t": 183.35, "phase": "route", "step": "autorouter traces 1-280 of 309", "placed": 78, "vias": 177, "unrouted": 35, "reconstructed": true}
+{"frame": 259, "t": 183.95, "phase": "route", "step": "autorouter traces 1-281 of 309", "placed": 78, "vias": 180, "unrouted": 34, "reconstructed": true}
+{"frame": 260, "t": 185.15, "phase": "route", "step": "autorouter traces 1-283 of 309", "placed": 78, "vias": 183, "unrouted": 32, "reconstructed": true}
+{"frame": 261, "t": 185.75, "phase": "route", "step": "autorouter traces 1-284 of 309", "placed": 78, "vias": 183, "unrouted": 31, "reconstructed": true}
+{"frame": 262, "t": 186.94, "phase": "route", "step": "autorouter traces 1-286 of 309", "placed": 78, "vias": 183, "unrouted": 29, "reconstructed": true}
+{"frame": 263, "t": 187.54, "phase": "route", "step": "autorouter traces 1-287 of 309", "placed": 78, "vias": 183, "unrouted": 28, "reconstructed": true}
+{"frame": 264, "t": 188.73, "phase": "route", "step": "autorouter traces 1-289 of 309", "placed": 78, "vias": 187, "unrouted": 26, "reconstructed": true}
+{"frame": 265, "t": 189.33, "phase": "route", "step": "autorouter traces 1-290 of 309", "placed": 78, "vias": 188, "unrouted": 25, "reconstructed": true}
+{"frame": 266, "t": 190.53, "phase": "route", "step": "autorouter traces 1-292 of 309", "placed": 78, "vias": 188, "unrouted": 23, "reconstructed": true}
+{"frame": 267, "t": 191.72, "phase": "route", "step": "autorouter traces 1-294 of 309", "placed": 78, "vias": 190, "unrouted": 21, "reconstructed": true}
+{"frame": 268, "t": 192.32, "phase": "route", "step": "autorouter traces 1-295 of 309", "placed": 78, "vias": 192, "unrouted": 20, "reconstructed": true}
+{"frame": 269, "t": 193.52, "phase": "route", "step": "autorouter traces 1-297 of 309", "placed": 78, "vias": 193, "unrouted": 18, "reconstructed": true}
+{"frame": 270, "t": 194.11, "phase": "route", "step": "autorouter traces 1-298 of 309", "placed": 78, "vias": 195, "unrouted": 17, "reconstructed": true}
+{"frame": 271, "t": 195.31, "phase": "route", "step": "autorouter traces 1-300 of 309", "placed": 78, "vias": 197, "unrouted": 15, "reconstructed": true}
+{"frame": 272, "t": 195.91, "phase": "route", "step": "autorouter traces 1-301 of 309", "placed": 78, "vias": 199, "unrouted": 14, "reconstructed": true}
+{"frame": 273, "t": 197.1, "phase": "route", "step": "autorouter traces 1-303 of 309", "placed": 78, "vias": 199, "unrouted": 12, "reconstructed": true}
+{"frame": 274, "t": 197.7, "phase": "route", "step": "autorouter traces 1-304 of 309", "placed": 78, "vias": 200, "unrouted": 11, "reconstructed": true}
+{"frame": 275, "t": 198.9, "phase": "route", "step": "autorouter traces 1-306 of 309", "placed": 78, "vias": 203, "unrouted": 9, "reconstructed": true}
+{"frame": 276, "t": 199.49, "phase": "route", "step": "autorouter traces 1-307 of 309", "placed": 78, "vias": 205, "unrouted": 8, "reconstructed": true}
+{"frame": 277, "t": 200.69, "phase": "route", "step": "autorouter traces 1-309 of 309", "placed": 78, "vias": 207, "unrouted": 6, "reconstructed": true}
+{"frame": 278, "t": 201.69, "phase": "pour", "step": "GND pours filled (F.Cu, In1.Cu, B.Cu)", "placed": 78, "vias": 207, "unrouted": 0, "reconstructed": true}

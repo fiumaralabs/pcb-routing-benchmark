@@ -1,0 +1,938 @@
+{
+  "judge": "Codex",
+  "evidence": {
+    "L": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "G": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "D": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "H": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "N": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "B": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "J": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "R": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "I": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "U": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "C": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "X": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "AA": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "S": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "M": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "Q": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "Y": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "W": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "A": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "AB": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "Z": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "V": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "F": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "T": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "P": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "E": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "K": [
+      "contact.png",
+      "metrics.json"
+    ],
+    "O": [
+      "contact.png",
+      "metrics.json"
+    ]
+  },
+  "boards": {
+    "A": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "J1 is well anchored at the corner, but J10 sits well inboard and the host corner is crowded."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Useful diagonal trunks cross the center, with 264 vias and complex turns around U5."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "All six segments of the RF network have full width reference and appropriate top copper."
+        },
+        "power": {
+          "score": 7,
+          "reason": "128 ground vias support the planes, though C26 is 17.1 mm away."
+        },
+        "dfm": {
+          "score": 6,
+          "reason": "82 silk warnings including 56 over copper need cleanup despite clear courtyards."
+        },
+        "overall": {
+          "score": 7,
+          "reason": "Strong antenna geometry and complete connectivity lose ground on assembly markings and long bypass distances."
+        }
+      }
+    },
+    "B": {
+      "scores": {
+        "placement": {
+          "score": 9,
+          "reason": "All three RF launches form an accessible top row with the matching chain next to U5."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "893 mm with modest via count, though a few bottom routes cross most of the module."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Particularly short J1 and J10 feeds and full reference on the top matching network."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Broad left supply path and good median, with C9 a 12.6 mm exception."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "Clean checks and clear edges, with sparse assembly markings."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Compact, complete routing and three excellent launches make this a strong layout."
+        }
+      }
+    },
+    "C": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Corner launches and lower GNSS cluster make sense, though the right side is dense."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Long In2 sweep and multiple right-edge detours cost 1202 mm overall."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Consistent top geometry and complete reference, with a longer 4.87 mm last leg to J2."
+        },
+        "power": {
+          "score": 9,
+          "reason": "2.14 mm median and 8.5 mm maximum complement the broad lower supply feed."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "No warnings or measured edge issues, with little silk guidance."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Especially good bypass placement offsets longer routing on this complete board."
+        }
+      }
+    },
+    "D": {
+      "scores": {
+        "placement": {
+          "score": 9,
+          "reason": "Clear RF corners and lower GNSS row leave organized power space at left."
+        },
+        "routing": {
+          "score": 9,
+          "reason": "Tidy parallel diagonal escapes and just 521 segments over 779 mm, with few signal vias."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Short direct feeds including 1.79 mm to J10, correct width and full reference."
+        },
+        "power": {
+          "score": 9,
+          "reason": "Strong plane allocation, 107 ground vias and 2.36 mm median, though C9 is remote."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "Readable antenna labels accompany zero warnings and clear assembly envelopes."
+        },
+        "overall": {
+          "score": 9,
+          "reason": "Well coordinated placement, economical routing and labeled RF access stand out."
+        }
+      }
+    },
+    "E": {
+      "scores": {
+        "placement": {
+          "score": 4,
+          "reason": "Edge access is reasonable but J2 and J10 are displaced from their sources and the right side is packed."
+        },
+        "routing": {
+          "score": 3,
+          "reason": "Dense irregular jogs around U5 and 2.09 m across all layers accompany clearance failures."
+        },
+        "rf": {
+          "score": 3,
+          "reason": "J1 is sound, but four RF vias and poor matching-chain reference compromise the other feeds."
+        },
+        "power": {
+          "score": 4,
+          "reason": "Only 21 ground vias, a perforated In1 and a 5 mm bypass median."
+        },
+        "dfm": {
+          "score": 2,
+          "reason": "50 clearance and five copper-edge errors persist alongside other violations."
+        },
+        "overall": {
+          "score": 3,
+          "reason": "All connections are present but the clearance and RF failures require substantial work."
+        }
+      }
+    },
+    "F": {
+      "scores": {
+        "placement": {
+          "score": 6,
+          "reason": "J10 is well paired, but the congested upper strip crowds U5 and the edge escapes."
+        },
+        "routing": {
+          "score": 4,
+          "reason": "3748 segments form many small detours in almost two metres of routing."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Via-free correct widths with uninterrupted reference even through the busy upper cluster."
+        },
+        "power": {
+          "score": 5,
+          "reason": "A solid In1 helps, though C7 is nearly 20 mm away and ground vias are sparse."
+        },
+        "dfm": {
+          "score": 5,
+          "reason": "DRC completes with 130 warnings including 23 isolated copper regions and nine slivers."
+        },
+        "overall": {
+          "score": 6,
+          "reason": "Strong RF and full connectivity offset some circuitous routing and extensive cleanup."
+        }
+      }
+    },
+    "G": {
+      "scores": {
+        "placement": {
+          "score": 9,
+          "reason": "Clear separation of left supply, lower GNSS and upper launches with very tight component groups."
+        },
+        "routing": {
+          "score": 9,
+          "reason": "Direct diagonal bundles and only 66 non-ground vias in 752 mm of routing."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Exceptionally compact feeds including 1.42 mm GNSS, all nominal width and fully backed."
+        },
+        "power": {
+          "score": 9,
+          "reason": "103 ground vias, broad planes and every matched capacitor within 6.9 mm."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "Clean edges, clear connector and pin markings, zero warnings."
+        },
+        "overall": {
+          "score": 9,
+          "reason": "Very strong combination of compact RF, consistent bypass placement and efficient fanout."
+        }
+      }
+    },
+    "H": {
+      "scores": {
+        "placement": {
+          "score": 9,
+          "reason": "GNSS owns the upper corner and the host exits naturally toward bottom and right pads."
+        },
+        "routing": {
+          "score": 9,
+          "reason": "Orderly parallel bottom exits and clean 45-degree fanout with limited layer changes."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Direct GNSS corner launch and entirely referenced top matching chain."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Excellent 1.8 mm median and wide supply copper, though C9 is 21.85 mm away."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "Clear legends identify connectors and pad groups without silk or clearance warnings."
+        },
+        "overall": {
+          "score": 9,
+          "reason": "Clear functional flow, strong planes and tidy routing with one striking capacitor outlier."
+        }
+      }
+    },
+    "I": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Natural top corner pair and compact power group, with tight packing along the bottom."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "Orderly In4 diagonals and just 164 vias, though the lower fanout takes several jogs."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Short via-free launches with full centerline support, but only 75% full-width support at HOST_RF."
+        },
+        "power": {
+          "score": 9,
+          "reason": "Every measured capacitor is within 4.8 mm and the supply parts sit tightly together."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "All clearance checks clean, with useful reference markings near the connectors."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Outstanding bypass distances and efficient launch placement outweigh some congestion."
+        }
+      }
+    },
+    "J": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Excellent GNSS and modem corner pairings, though J2 is more central."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "Disciplined orthogonal inner runs in two directions keep bottom routing clear."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "1.38 mm GNSS and a tightly spaced uniform matching chain have full reference."
+        },
+        "power": {
+          "score": 8,
+          "reason": "A 1.97 mm median and continuous-looking planes offset a long C26 reach."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "No DRC warnings or proximity issues, though connector identification is sparse."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Clean separation by layer and strong RF make the dense lower corner workable."
+        }
+      }
+    },
+    "K": {
+      "scores": {
+        "placement": {
+          "score": 4,
+          "reason": "Broad functional regions exist but the host matching parts and their connector are far apart."
+        },
+        "routing": {
+          "score": 3,
+          "reason": "Over two metres of routing with awkward angles and tight crowding on the right."
+        },
+        "rf": {
+          "score": 2,
+          "reason": "Six RF vias, a 16.58 mm narrow J2 leg and almost no host reference."
+        },
+        "power": {
+          "score": 3,
+          "reason": "5 mm typical capacitor distance, 15 ground vias and many breaks in In1."
+        },
+        "dfm": {
+          "score": 2,
+          "reason": "82 errors including track width and edge failures prevent release."
+        },
+        "overall": {
+          "score": 3,
+          "reason": "Full connectivity cannot compensate for a broken RF strategy and many spacing errors."
+        }
+      }
+    },
+    "L": {
+      "scores": {
+        "placement": {
+          "score": 9,
+          "reason": "Each connector faces an edge beside its source with an orderly left supply row."
+        },
+        "routing": {
+          "score": 9,
+          "reason": "733 mm in 520 segments, direct inner diagonals, and a clear bottom layer."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Short uniform top feeds, 1.45 mm to GNSS and full-width plane support."
+        },
+        "power": {
+          "score": 9,
+          "reason": "Compact 1.88 mm median, broad supply feed and 88 ground vias, with C9 further away."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "Clean checks plus consistent pin, function and connector markings."
+        },
+        "overall": {
+          "score": 9,
+          "reason": "Combines very economical copper with clear assembly guidance and excellent antenna geometry."
+        }
+      }
+    },
+    "M": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Strong corner LTE placement but J2 sits inside a crowded right column."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "A clean bottom and long inner diagonals come at a cost of 170 non-ground vias."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Fully backed matching network and short GNSS, with a longer 4.93 mm LTE run."
+        },
+        "power": {
+          "score": 9,
+          "reason": "2.03 mm typical and 7.8 mm worst matched bypass distances support the split supply plane."
+        },
+        "dfm": {
+          "score": 7,
+          "reason": "Legible labels and clean DRC, but C45 courtyard comes within 0.2 mm of edge copper."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Complete, with favorable power placement and an edge clearance worth verifying."
+        }
+      }
+    },
+    "N": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "The upper pair sits tightly by the ICs, though J1 is inset below the power stage."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "Only 803 mm and 158 vias with direct In2 corridors, though several turns bunch under U5."
+        },
+        "rf": {
+          "score": 10,
+          "reason": "Remarkably short uniform feeds with 0.94 mm GNSS and 1.59 mm LTE, all fully referenced."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Compact left supply bus and 2.08 mm median with relatively few ground vias."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "No clearance flags or warnings and useful connector designators."
+        },
+        "overall": {
+          "score": 9,
+          "reason": "Very short antenna paths and compact, clean routing make this one of the best."
+        }
+      }
+    },
+    "Q": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Upper GNSS and corner J2 work well, though the supply and receiver are close."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Direct inner paths but 363 drilled vias including a dense perimeter fence."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Uniform width and complete support with a moderately long 4.06 mm final J2 leg."
+        },
+        "power": {
+          "score": 9,
+          "reason": "219 ground vias and all measured capacitors within 6.7 mm support local returns."
+        },
+        "dfm": {
+          "score": 6,
+          "reason": "Despite clean DRC, drill marks on many modem lands warrant a via-in-pad process check."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Strong electrical layout with a fabrication question over pad drilling."
+        }
+      }
+    },
+    "R": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Well paired receiver and connector above the modem, with the RF row somewhat inset."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "Compact diagonal bottom escapes and 771 mm total, though even In1 carries tracks."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Very short feeds with uninterrupted plane support and consistent width."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Good left-side bulk grouping and 2.07 mm median, with C9 farther away."
+        },
+        "dfm": {
+          "score": 9,
+          "reason": "Clear functional labels and no checked clearance or silk issues."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Short, complete routing and well supported RF with some signal traffic across plane layers."
+        }
+      }
+    },
+    "S": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Distinct corners for RF but the lower row is packed despite room at upper right."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "Organized diagonal exits on bottom and In2 with a denser tangle above the host."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Full reference and proper widths, but LTE takes a 6.38 mm dogleg."
+        },
+        "power": {
+          "score": 9,
+          "reason": "All matched capacitors within 5.64 mm and substantial ground stitching."
+        },
+        "dfm": {
+          "score": 7,
+          "reason": "Clean DRC and attractive labels, with four edge courtyard flags including U10 and U8."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Strong bypass geometry and working connectivity warrant a closer assembly clearance check."
+        }
+      }
+    },
+    "T": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Coherent side launches and supply column but heavy crowding along the top."
+        },
+        "routing": {
+          "score": 4,
+          "reason": "Over 1700 mm with many perimeter detours and 321 vias despite some good parallel runs."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Short feeds and full centerline support, though HOST_RF loses full-width coverage locally."
+        },
+        "power": {
+          "score": 6,
+          "reason": "Reasonable 7.54 mm maximum and many ground vias, with fragmented surface pours."
+        },
+        "dfm": {
+          "score": 3,
+          "reason": "Three clearance and three hole clearance errors plus copper and drill warnings."
+        },
+        "overall": {
+          "score": 5,
+          "reason": "Promising antenna placement and complete connections still need clearance repairs."
+        }
+      }
+    },
+    "O": {
+      "scores": {
+        "placement": {
+          "score": 4,
+          "reason": "Some GNSS grouping but J2 is buried inside and J1 sits across the modem from its pin."
+        },
+        "routing": {
+          "score": 1,
+          "reason": "Large areas lack escapes and 93 connections remain open with two shorting errors."
+        },
+        "rf": {
+          "score": 2,
+          "reason": "LTE stretches 18.25 mm and GNSS has two vias with only 3.5% center support."
+        },
+        "power": {
+          "score": 2,
+          "reason": "No ground vias and a 7.73 mm median leave poor return and bypass evidence."
+        },
+        "dfm": {
+          "score": 1,
+          "reason": "Shorts and 27 clearance errors make this unsafe to fabricate as delivered."
+        },
+        "overall": {
+          "score": 1,
+          "reason": "Substantial missing routing plus shorts prevent a functional board."
+        }
+      }
+    },
+    "P": {
+      "scores": {
+        "placement": {
+          "score": 5,
+          "reason": "Good J1 location but the left host edge is crowded and J10 sits inboard."
+        },
+        "routing": {
+          "score": 4,
+          "reason": "4931 segments and congested all-layer crossovers make the 1844 mm routes hard to follow."
+        },
+        "rf": {
+          "score": 4,
+          "reason": "Narrow J10, two host vias and very little support below the host output."
+        },
+        "power": {
+          "score": 4,
+          "reason": "2.92 mm median hides a 24 mm reach and In1 carries 255 mm of routes."
+        },
+        "dfm": {
+          "score": 4,
+          "reason": "One copper edge error and 75 silk conflicts remain."
+        },
+        "overall": {
+          "score": 4,
+          "reason": "Close to DRC completion but several antenna and supply compromises persist."
+        }
+      }
+    },
+    "U": {
+      "scores": {
+        "placement": {
+          "score": 9,
+          "reason": "Clear opposite corner launches and well aligned supply and GNSS groups."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "Strong diagonal In2 trunks and quiet bottom, with many mostly ground vias."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "All feeds are well referenced and correctly sized with nearby ground stitches."
+        },
+        "power": {
+          "score": 8,
+          "reason": "178 ground vias and intact In1 help, though C9 is 16.27 mm away."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "Clean checks and spacing but little visible silk guidance."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Good organization, deliberate grounding and orderly fanout outweigh via count."
+        }
+      }
+    },
+    "V": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Good corner launches, with J1 tight to the ring and crowding near lower center."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Economical 135 vias but many front jogs and a long right perimeter path."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Consistent top widths and full reference, including a 0.88 mm host exit."
+        },
+        "power": {
+          "score": 6,
+          "reason": "Only 26 ground vias and C26 is 16.67 mm away despite a reasonable median."
+        },
+        "dfm": {
+          "score": 6,
+          "reason": "J1 courtyard approaches within 0.07 mm of edge copper despite clean DRC."
+        },
+        "overall": {
+          "score": 7,
+          "reason": "Complete with strong RF, but edge tolerance and grounding need review."
+        }
+      }
+    },
+    "W": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Sensible corner partition but the host and upper memory are separated by a busy connector corridor."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Clear bottom-bound diagonals, with long In2 runs and repeated right-hand jogs."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "A very short GNSS link and proper reference accompany a somewhat stretched host exit."
+        },
+        "power": {
+          "score": 7,
+          "reason": "Useful planes and 68 ground vias with a 3.02 mm median bypass distance."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "No measured manufacturing flags and some visible placement references."
+        },
+        "overall": {
+          "score": 7,
+          "reason": "Clean connectivity and RF with less convincing flow between upper and lower right."
+        }
+      }
+    },
+    "X": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Good corner J1 and J10 groupings, with a tighter path down the right to U5."
+        },
+        "routing": {
+          "score": 8,
+          "reason": "812 mm in disciplined diagonal and vertical corridors, with 130 ground vias among 239."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Strong reference but 4.53 and 3.38 mm outer legs stretch the J2 chain."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Well stitched planes and close typical bypass, with a 13.34 mm C26 exception."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "Clean checks and clear edges with little assembly legend."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Strong routing economy and grounding despite the stretched matching layout."
+        }
+      }
+    },
+    "Y": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Orderly bulk column, though J1 and J10 are inset and upper power and GNSS are neighbors."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Bottom is clear, but 1139 segments and a dense 390-via field surround long inner runs."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Consistent plane and width, although the final J2 link stretches 5.14 mm."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Extensive 272-via grounding and a broad supply path with a 2.54 mm median."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "No measured clearance problems, with dense drilling and little legend."
+        },
+        "overall": {
+          "score": 7,
+          "reason": "Sound completion and returns, with greater drilling and routing complexity than necessary."
+        }
+      }
+    },
+    "Z": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Rotated modem leaves J1 by the supply, while J2 and J10 share the right column."
+        },
+        "routing": {
+          "score": 6,
+          "reason": "Neat parallel sections but 631 mm on In2 includes long detours around the upper perimeter."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Correct width and reference throughout, with a long 6.74 mm GNSS bend."
+        },
+        "power": {
+          "score": 7,
+          "reason": "114 ground vias and a good median are tempered by C26 at 24.82 mm."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "Helpful function labels and clean clearance and silk checks."
+        },
+        "overall": {
+          "score": 7,
+          "reason": "Complete and consistent RF geometry with a costly routing detour and remote bypass."
+        }
+      }
+    },
+    "AA": {
+      "scores": {
+        "placement": {
+          "score": 8,
+          "reason": "Distinct supply strip and close GNSS corner with tight lower host routing space."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Good horizontal bundles, but 236 vias and some congested crossings above U8."
+        },
+        "rf": {
+          "score": 9,
+          "reason": "Direct LTE, 1.38 mm GNSS and tightly aligned J2 chain all fully backed."
+        },
+        "power": {
+          "score": 8,
+          "reason": "Wide supply bars and 123 ground vias offset a 17.38 mm C26 span."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "Clear edges and no warnings, though reference legends are scarce."
+        },
+        "overall": {
+          "score": 8,
+          "reason": "Strong RF and supply structure with extra complexity in the lower half."
+        }
+      }
+    },
+    "AB": {
+      "scores": {
+        "placement": {
+          "score": 7,
+          "reason": "Corner LTE and GNSS are accessible, though the lower capacitor rows are distant from some loads."
+        },
+        "routing": {
+          "score": 7,
+          "reason": "Few bottom tracks but a busy In3 and long runs across the modem raise length."
+        },
+        "rf": {
+          "score": 8,
+          "reason": "Fully backed nominal top copper with a longer matching chain around the host."
+        },
+        "power": {
+          "score": 6,
+          "reason": "4.29 mm median and just 46 ground vias limit an otherwise substantial plane system."
+        },
+        "dfm": {
+          "score": 8,
+          "reason": "No spacing or fabrication warnings and several useful part legends."
+        },
+        "overall": {
+          "score": 7,
+          "reason": "Complete and coherent, with room for much tighter bypass and inner routing."
+        }
+      }
+    }
+  },
+  "ranking": [
+    "L",
+    "G",
+    "D",
+    "H",
+    "N",
+    "B",
+    "J",
+    "R",
+    "I",
+    "U",
+    "C",
+    "X",
+    "AA",
+    "S",
+    "M",
+    "Q",
+    "Y",
+    "W",
+    "A",
+    "AB",
+    "Z",
+    "V",
+    "F",
+    "T",
+    "P",
+    "E",
+    "K",
+    "O"
+  ],
+  "method": "I viewed each contact sheet with combined, top 3D and six individual layer views alongside anonymous metrics summaries. Rank is holistic. Completion, direct returns and unobstructed assembly matter. L edges G on route length, clear bottom and labeling. G has the stronger worst bypass distance. D has more controlled bypass extremes than H. N leads on RF alone. J's clear bottom and I's close bypassing distinguish them among similar scores.",
+  "limitations": [
+    "Ground coverage does not establish impedance. Courtyard proximity is conservative. Drill marks are visual flags pending process checks.",
+    "The input models omit some bodies. I used the land patterns and measured counts for placement. I did not count bottom signal tracks as an automatic failure."
+  ]
+}

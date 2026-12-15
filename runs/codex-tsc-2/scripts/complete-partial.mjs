@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {AutoroutingPipelineSolver} from '@tscircuit/capacity-autorouter';
+import {addViaInPadVias} from './vendor/addViaInPadVias.ts';
+const label=process.argv[2];const partial=process.argv[3]??`attempts/${label}/rest-partial.json`;
+const input=JSON.parse(fs.readFileSync(`attempts/${label}/rest-input.json`));const s=new AutoroutingPipelineSolver(input);
+while(!s.viaInPadTerminalSolver?.solved&&!s.failed)s.step();
+const terminals=s.viaInPadTerminalSolver.viaInPadTerminals;
+const out=JSON.parse(fs.readFileSync(partial));out.traces=addViaInPadVias(out.traces,terminals);
+fs.writeFileSync(`attempts/${label}/terminals.json`,JSON.stringify(terminals));
+fs.writeFileSync(`attempts/${label}/checkpoint-complete.json`,JSON.stringify(out));console.log('Replayed autorouter terminal phase and unmodified tscircuit exporter',terminals.length);

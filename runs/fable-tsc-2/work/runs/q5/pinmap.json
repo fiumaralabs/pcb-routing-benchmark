@@ -1,0 +1,1888 @@
+{
+ "pinmap": {
+  "R32.pin1": {
+   "ref": "R32",
+   "num": "1"
+  },
+  "R32.pin2": {
+   "ref": "R32",
+   "num": "2"
+  },
+  "R21.pin1": {
+   "ref": "R21",
+   "num": "1"
+  },
+  "R21.pin2": {
+   "ref": "R21",
+   "num": "2"
+  },
+  "C40.pin1": {
+   "ref": "C40",
+   "num": "1"
+  },
+  "C40.pin2": {
+   "ref": "C40",
+   "num": "2"
+  },
+  "R30.pin1": {
+   "ref": "R30",
+   "num": "1"
+  },
+  "R30.pin2": {
+   "ref": "R30",
+   "num": "2"
+  },
+  "L5.pin1": {
+   "ref": "L5",
+   "num": "1"
+  },
+  "L5.pin2": {
+   "ref": "L5",
+   "num": "2"
+  },
+  "C27.pin1": {
+   "ref": "C27",
+   "num": "1"
+  },
+  "C27.pin2": {
+   "ref": "C27",
+   "num": "2"
+  },
+  "C29.pin1": {
+   "ref": "C29",
+   "num": "1"
+  },
+  "C29.pin2": {
+   "ref": "C29",
+   "num": "2"
+  },
+  "C31.pin1": {
+   "ref": "C31",
+   "num": "1"
+  },
+  "C31.pin2": {
+   "ref": "C31",
+   "num": "2"
+  },
+  "L3.pin1": {
+   "ref": "L3",
+   "num": "1"
+  },
+  "L3.pin2": {
+   "ref": "L3",
+   "num": "2"
+  },
+  "C34.pin1": {
+   "ref": "C34",
+   "num": "1"
+  },
+  "C34.pin2": {
+   "ref": "C34",
+   "num": "2"
+  },
+  "R31.pin1": {
+   "ref": "R31",
+   "num": "1"
+  },
+  "R31.pin2": {
+   "ref": "R31",
+   "num": "2"
+  },
+  "R72.pin1": {
+   "ref": "R72",
+   "num": "1"
+  },
+  "R72.pin2": {
+   "ref": "R72",
+   "num": "2"
+  },
+  "R73.pin1": {
+   "ref": "R73",
+   "num": "1"
+  },
+  "R73.pin2": {
+   "ref": "R73",
+   "num": "2"
+  },
+  "C80.pin1": {
+   "ref": "C80",
+   "num": "1"
+  },
+  "C80.pin2": {
+   "ref": "C80",
+   "num": "2"
+  },
+  "R25.pin1": {
+   "ref": "R25",
+   "num": "1"
+  },
+  "R25.pin2": {
+   "ref": "R25",
+   "num": "2"
+  },
+  "R74.pin1": {
+   "ref": "R74",
+   "num": "1"
+  },
+  "R74.pin2": {
+   "ref": "R74",
+   "num": "2"
+  },
+  "C8.pin1": {
+   "ref": "C8",
+   "num": "1"
+  },
+  "C8.pin2": {
+   "ref": "C8",
+   "num": "2"
+  },
+  "R22.pin1": {
+   "ref": "R22",
+   "num": "1"
+  },
+  "R22.pin2": {
+   "ref": "R22",
+   "num": "2"
+  },
+  "C37.pin1": {
+   "ref": "C37",
+   "num": "1"
+  },
+  "C37.pin2": {
+   "ref": "C37",
+   "num": "2"
+  },
+  "C41.pin1": {
+   "ref": "C41",
+   "num": "1"
+  },
+  "C41.pin2": {
+   "ref": "C41",
+   "num": "2"
+  },
+  "R67.pin1": {
+   "ref": "R67",
+   "num": "1"
+  },
+  "R67.pin2": {
+   "ref": "R67",
+   "num": "2"
+  },
+  "C28.pin1": {
+   "ref": "C28",
+   "num": "1"
+  },
+  "C28.pin2": {
+   "ref": "C28",
+   "num": "2"
+  },
+  "L1.pin1": {
+   "ref": "L1",
+   "num": "1"
+  },
+  "L1.pin2": {
+   "ref": "L1",
+   "num": "2"
+  },
+  "C22.pin1": {
+   "ref": "C22",
+   "num": "1"
+  },
+  "C22.pin2": {
+   "ref": "C22",
+   "num": "2"
+  },
+  "C81.pin1": {
+   "ref": "C81",
+   "num": "1"
+  },
+  "C81.pin2": {
+   "ref": "C81",
+   "num": "2"
+  },
+  "FB2.pin1": {
+   "ref": "FB2",
+   "num": "1"
+  },
+  "FB2.pin2": {
+   "ref": "FB2",
+   "num": "2"
+  },
+  "J10.pin1": {
+   "ref": "J10",
+   "num": "1"
+  },
+  "J10.pin2": {
+   "ref": "J10",
+   "num": "2"
+  },
+  "J10.pin3": {
+   "ref": "J10",
+   "num": "2"
+  },
+  "C6.pin1": {
+   "ref": "C6",
+   "num": "1"
+  },
+  "C6.pin2": {
+   "ref": "C6",
+   "num": "2"
+  },
+  "C5.pin1": {
+   "ref": "C5",
+   "num": "1"
+  },
+  "C5.pin2": {
+   "ref": "C5",
+   "num": "2"
+  },
+  "C43.pin1": {
+   "ref": "C43",
+   "num": "1"
+  },
+  "C43.pin2": {
+   "ref": "C43",
+   "num": "2"
+  },
+  "C45.pin1": {
+   "ref": "C45",
+   "num": "1"
+  },
+  "C45.pin2": {
+   "ref": "C45",
+   "num": "2"
+  },
+  "C39.pin1": {
+   "ref": "C39",
+   "num": "1"
+  },
+  "C39.pin2": {
+   "ref": "C39",
+   "num": "2"
+  },
+  "U10.pin1": {
+   "ref": "U10",
+   "num": "A1"
+  },
+  "U10.pin2": {
+   "ref": "U10",
+   "num": "A2"
+  },
+  "U10.pin3": {
+   "ref": "U10",
+   "num": "A3"
+  },
+  "U10.pin4": {
+   "ref": "U10",
+   "num": "A4"
+  },
+  "U10.pin5": {
+   "ref": "U10",
+   "num": "A5"
+  },
+  "U10.pin6": {
+   "ref": "U10",
+   "num": "A6"
+  },
+  "U10.pin7": {
+   "ref": "U10",
+   "num": "A7"
+  },
+  "U10.pin8": {
+   "ref": "U10",
+   "num": "A8"
+  },
+  "U10.pin9": {
+   "ref": "U10",
+   "num": "A9"
+  },
+  "U10.pin10": {
+   "ref": "U10",
+   "num": "B1"
+  },
+  "U10.pin11": {
+   "ref": "U10",
+   "num": "B2"
+  },
+  "U10.pin12": {
+   "ref": "U10",
+   "num": "B8"
+  },
+  "U10.pin13": {
+   "ref": "U10",
+   "num": "B9"
+  },
+  "U10.pin14": {
+   "ref": "U10",
+   "num": "C1"
+  },
+  "U10.pin15": {
+   "ref": "U10",
+   "num": "C3"
+  },
+  "U10.pin16": {
+   "ref": "U10",
+   "num": "C4"
+  },
+  "U10.pin17": {
+   "ref": "U10",
+   "num": "C5"
+  },
+  "U10.pin18": {
+   "ref": "U10",
+   "num": "C6"
+  },
+  "U10.pin19": {
+   "ref": "U10",
+   "num": "C7"
+  },
+  "U10.pin20": {
+   "ref": "U10",
+   "num": "C9"
+  },
+  "U10.pin21": {
+   "ref": "U10",
+   "num": "D1"
+  },
+  "U10.pin22": {
+   "ref": "U10",
+   "num": "D2"
+  },
+  "U10.pin23": {
+   "ref": "U10",
+   "num": "D9"
+  },
+  "U10.pin24": {
+   "ref": "U10",
+   "num": "E1"
+  },
+  "U10.pin25": {
+   "ref": "U10",
+   "num": "E2"
+  },
+  "U10.pin26": {
+   "ref": "U10",
+   "num": "E3"
+  },
+  "U10.pin27": {
+   "ref": "U10",
+   "num": "E4"
+  },
+  "U10.pin28": {
+   "ref": "U10",
+   "num": "E7"
+  },
+  "U10.pin29": {
+   "ref": "U10",
+   "num": "E9"
+  },
+  "U10.pin30": {
+   "ref": "U10",
+   "num": "F1"
+  },
+  "U10.pin31": {
+   "ref": "U10",
+   "num": "F3"
+  },
+  "U10.pin32": {
+   "ref": "U10",
+   "num": "F4"
+  },
+  "U10.pin33": {
+   "ref": "U10",
+   "num": "F7"
+  },
+  "U10.pin34": {
+   "ref": "U10",
+   "num": "F9"
+  },
+  "U10.pin35": {
+   "ref": "U10",
+   "num": "G1"
+  },
+  "U10.pin36": {
+   "ref": "U10",
+   "num": "G3"
+  },
+  "U10.pin37": {
+   "ref": "U10",
+   "num": "G4"
+  },
+  "U10.pin38": {
+   "ref": "U10",
+   "num": "G5"
+  },
+  "U10.pin39": {
+   "ref": "U10",
+   "num": "G6"
+  },
+  "U10.pin40": {
+   "ref": "U10",
+   "num": "G7"
+  },
+  "U10.pin41": {
+   "ref": "U10",
+   "num": "G9"
+  },
+  "U10.pin42": {
+   "ref": "U10",
+   "num": "H1"
+  },
+  "U10.pin43": {
+   "ref": "U10",
+   "num": "H8"
+  },
+  "U10.pin44": {
+   "ref": "U10",
+   "num": "H9"
+  },
+  "U10.pin45": {
+   "ref": "U10",
+   "num": "J1"
+  },
+  "U10.pin46": {
+   "ref": "U10",
+   "num": "J2"
+  },
+  "U10.pin47": {
+   "ref": "U10",
+   "num": "J3"
+  },
+  "U10.pin48": {
+   "ref": "U10",
+   "num": "J4"
+  },
+  "U10.pin49": {
+   "ref": "U10",
+   "num": "J5"
+  },
+  "U10.pin50": {
+   "ref": "U10",
+   "num": "J6"
+  },
+  "U10.pin51": {
+   "ref": "U10",
+   "num": "J7"
+  },
+  "U10.pin52": {
+   "ref": "U10",
+   "num": "J8"
+  },
+  "U10.pin53": {
+   "ref": "U10",
+   "num": "J9"
+  },
+  "C9.pin1": {
+   "ref": "C9",
+   "num": "1"
+  },
+  "C9.pin2": {
+   "ref": "C9",
+   "num": "2"
+  },
+  "Y1.pin1": {
+   "ref": "Y1",
+   "num": "1"
+  },
+  "Y1.pin2": {
+   "ref": "Y1",
+   "num": "2"
+  },
+  "Y1.pin3": {
+   "ref": "Y1",
+   "num": "3"
+  },
+  "Y1.pin4": {
+   "ref": "Y1",
+   "num": "4"
+  },
+  "C4.pin1": {
+   "ref": "C4",
+   "num": "1"
+  },
+  "C4.pin2": {
+   "ref": "C4",
+   "num": "2"
+  },
+  "C26.pin1": {
+   "ref": "C26",
+   "num": "1"
+  },
+  "C26.pin2": {
+   "ref": "C26",
+   "num": "2"
+  },
+  "C33.pin1": {
+   "ref": "C33",
+   "num": "1"
+  },
+  "C33.pin2": {
+   "ref": "C33",
+   "num": "2"
+  },
+  "R71.pin1": {
+   "ref": "R71",
+   "num": "1"
+  },
+  "R71.pin2": {
+   "ref": "R71",
+   "num": "2"
+  },
+  "J2.pin1": {
+   "ref": "J2",
+   "num": "1"
+  },
+  "J2.pin2": {
+   "ref": "J2",
+   "num": "2"
+  },
+  "J2.pin3": {
+   "ref": "J2",
+   "num": "2"
+  },
+  "C44.pin1": {
+   "ref": "C44",
+   "num": "1"
+  },
+  "C44.pin2": {
+   "ref": "C44",
+   "num": "2"
+  },
+  "R70.pin1": {
+   "ref": "R70",
+   "num": "1"
+  },
+  "R70.pin2": {
+   "ref": "R70",
+   "num": "2"
+  },
+  "C3.pin1": {
+   "ref": "C3",
+   "num": "1"
+  },
+  "C3.pin2": {
+   "ref": "C3",
+   "num": "2"
+  },
+  "C35.pin1": {
+   "ref": "C35",
+   "num": "1"
+  },
+  "C35.pin2": {
+   "ref": "C35",
+   "num": "2"
+  },
+  "R80.pin1": {
+   "ref": "R80",
+   "num": "1"
+  },
+  "R80.pin2": {
+   "ref": "R80",
+   "num": "2"
+  },
+  "U8.pin1": {
+   "ref": "U8",
+   "num": "1"
+  },
+  "U8.pin2": {
+   "ref": "U8",
+   "num": "2"
+  },
+  "U8.pin3": {
+   "ref": "U8",
+   "num": "3"
+  },
+  "U8.pin4": {
+   "ref": "U8",
+   "num": "4"
+  },
+  "U8.pin5": {
+   "ref": "U8",
+   "num": "5"
+  },
+  "U8.pin6": {
+   "ref": "U8",
+   "num": "6"
+  },
+  "U8.pin7": {
+   "ref": "U8",
+   "num": "7"
+  },
+  "U8.pin8": {
+   "ref": "U8",
+   "num": "8"
+  },
+  "U8.pin9": {
+   "ref": "U8",
+   "num": "9"
+  },
+  "R91.pin1": {
+   "ref": "R91",
+   "num": "1"
+  },
+  "R91.pin2": {
+   "ref": "R91",
+   "num": "2"
+  },
+  "R34.pin1": {
+   "ref": "R34",
+   "num": "1"
+  },
+  "R34.pin2": {
+   "ref": "R34",
+   "num": "2"
+  },
+  "R24.pin1": {
+   "ref": "R24",
+   "num": "1"
+  },
+  "R24.pin2": {
+   "ref": "R24",
+   "num": "2"
+  },
+  "C36.pin1": {
+   "ref": "C36",
+   "num": "1"
+  },
+  "C36.pin2": {
+   "ref": "C36",
+   "num": "2"
+  },
+  "R27.pin1": {
+   "ref": "R27",
+   "num": "1"
+  },
+  "R27.pin2": {
+   "ref": "R27",
+   "num": "2"
+  },
+  "C42.pin1": {
+   "ref": "C42",
+   "num": "1"
+  },
+  "C42.pin2": {
+   "ref": "C42",
+   "num": "2"
+  },
+  "R26.pin1": {
+   "ref": "R26",
+   "num": "1"
+  },
+  "R26.pin2": {
+   "ref": "R26",
+   "num": "2"
+  },
+  "J1.pin1": {
+   "ref": "J1",
+   "num": "1"
+  },
+  "J1.pin2": {
+   "ref": "J1",
+   "num": "2"
+  },
+  "J1.pin3": {
+   "ref": "J1",
+   "num": "2"
+  },
+  "R81.pin1": {
+   "ref": "R81",
+   "num": "1"
+  },
+  "R81.pin2": {
+   "ref": "R81",
+   "num": "2"
+  },
+  "U5.pin1": {
+   "ref": "U5",
+   "num": "1"
+  },
+  "U5.pin2": {
+   "ref": "U5",
+   "num": "2"
+  },
+  "U5.pin3": {
+   "ref": "U5",
+   "num": "3"
+  },
+  "U5.pin4": {
+   "ref": "U5",
+   "num": "4"
+  },
+  "U5.pin5": {
+   "ref": "U5",
+   "num": "5"
+  },
+  "U5.pin6": {
+   "ref": "U5",
+   "num": "6"
+  },
+  "U5.pin7": {
+   "ref": "U5",
+   "num": "7"
+  },
+  "U5.pin8": {
+   "ref": "U5",
+   "num": "8"
+  },
+  "U5.pin9": {
+   "ref": "U5",
+   "num": "9"
+  },
+  "U5.pin10": {
+   "ref": "U5",
+   "num": "10"
+  },
+  "U5.pin11": {
+   "ref": "U5",
+   "num": "11"
+  },
+  "U5.pin12": {
+   "ref": "U5",
+   "num": "12"
+  },
+  "U5.pin13": {
+   "ref": "U5",
+   "num": "13"
+  },
+  "U5.pin14": {
+   "ref": "U5",
+   "num": "14"
+  },
+  "U5.pin15": {
+   "ref": "U5",
+   "num": "15"
+  },
+  "U5.pin16": {
+   "ref": "U5",
+   "num": "16"
+  },
+  "U5.pin17": {
+   "ref": "U5",
+   "num": "17"
+  },
+  "U5.pin18": {
+   "ref": "U5",
+   "num": "18"
+  },
+  "U5.pin19": {
+   "ref": "U5",
+   "num": "19"
+  },
+  "U5.pin20": {
+   "ref": "U5",
+   "num": "20"
+  },
+  "U5.pin21": {
+   "ref": "U5",
+   "num": "21"
+  },
+  "U5.pin22": {
+   "ref": "U5",
+   "num": "22"
+  },
+  "U5.pin23": {
+   "ref": "U5",
+   "num": "23"
+  },
+  "U5.pin24": {
+   "ref": "U5",
+   "num": "24"
+  },
+  "U5.pin25": {
+   "ref": "U5",
+   "num": "25"
+  },
+  "U5.pin26": {
+   "ref": "U5",
+   "num": "26"
+  },
+  "U5.pin27": {
+   "ref": "U5",
+   "num": "27"
+  },
+  "U5.pin28": {
+   "ref": "U5",
+   "num": "28"
+  },
+  "U5.pin29": {
+   "ref": "U5",
+   "num": "29"
+  },
+  "U5.pin30": {
+   "ref": "U5",
+   "num": "30"
+  },
+  "U5.pin31": {
+   "ref": "U5",
+   "num": "31"
+  },
+  "U5.pin32": {
+   "ref": "U5",
+   "num": "32"
+  },
+  "U5.pin33": {
+   "ref": "U5",
+   "num": "33"
+  },
+  "U5.pin34": {
+   "ref": "U5",
+   "num": "34"
+  },
+  "U5.pin35": {
+   "ref": "U5",
+   "num": "35"
+  },
+  "U5.pin36": {
+   "ref": "U5",
+   "num": "36"
+  },
+  "U5.pin37": {
+   "ref": "U5",
+   "num": "37"
+  },
+  "U5.pin38": {
+   "ref": "U5",
+   "num": "38"
+  },
+  "U5.pin39": {
+   "ref": "U5",
+   "num": "39"
+  },
+  "U5.pin40": {
+   "ref": "U5",
+   "num": "40"
+  },
+  "U5.pin41": {
+   "ref": "U5",
+   "num": "41"
+  },
+  "U5.pin42": {
+   "ref": "U5",
+   "num": "42"
+  },
+  "U5.pin43": {
+   "ref": "U5",
+   "num": "43"
+  },
+  "U5.pin44": {
+   "ref": "U5",
+   "num": "44"
+  },
+  "U5.pin45": {
+   "ref": "U5",
+   "num": "45"
+  },
+  "U5.pin46": {
+   "ref": "U5",
+   "num": "46"
+  },
+  "U5.pin47": {
+   "ref": "U5",
+   "num": "47"
+  },
+  "U5.pin48": {
+   "ref": "U5",
+   "num": "48"
+  },
+  "U5.pin49": {
+   "ref": "U5",
+   "num": "49"
+  },
+  "R33.pin1": {
+   "ref": "R33",
+   "num": "1"
+  },
+  "R33.pin2": {
+   "ref": "R33",
+   "num": "2"
+  },
+  "C7.pin1": {
+   "ref": "C7",
+   "num": "1"
+  },
+  "C7.pin2": {
+   "ref": "C7",
+   "num": "2"
+  },
+  "L6.pin1": {
+   "ref": "L6",
+   "num": "1"
+  },
+  "L6.pin2": {
+   "ref": "L6",
+   "num": "2"
+  },
+  "C32.pin1": {
+   "ref": "C32",
+   "num": "1"
+  },
+  "C32.pin2": {
+   "ref": "C32",
+   "num": "2"
+  },
+  "R68.pin1": {
+   "ref": "R68",
+   "num": "1"
+  },
+  "R68.pin2": {
+   "ref": "R68",
+   "num": "2"
+  },
+  "R90.pin1": {
+   "ref": "R90",
+   "num": "1"
+  },
+  "R90.pin2": {
+   "ref": "R90",
+   "num": "2"
+  },
+  "C25.pin1": {
+   "ref": "C25",
+   "num": "1"
+  },
+  "C25.pin2": {
+   "ref": "C25",
+   "num": "2"
+  },
+  "C30.pin1": {
+   "ref": "C30",
+   "num": "1"
+  },
+  "C30.pin2": {
+   "ref": "C30",
+   "num": "2"
+  },
+  "R69.pin1": {
+   "ref": "R69",
+   "num": "1"
+  },
+  "R69.pin2": {
+   "ref": "R69",
+   "num": "2"
+  },
+  "C23.pin1": {
+   "ref": "C23",
+   "num": "1"
+  },
+  "C23.pin2": {
+   "ref": "C23",
+   "num": "2"
+  },
+  "Y2.pin1": {
+   "ref": "Y2",
+   "num": "1"
+  },
+  "Y2.pin2": {
+   "ref": "Y2",
+   "num": "2"
+  },
+  "R23.pin1": {
+   "ref": "R23",
+   "num": "1"
+  },
+  "R23.pin2": {
+   "ref": "R23",
+   "num": "2"
+  },
+  "C2.pin1": {
+   "ref": "C2",
+   "num": "1"
+  },
+  "C2.pin2": {
+   "ref": "C2",
+   "num": "2"
+  },
+  "Q1.pin1": {
+   "ref": "Q1",
+   "num": "1"
+  },
+  "Q1.pin2": {
+   "ref": "Q1",
+   "num": "2"
+  },
+  "Q1.pin3": {
+   "ref": "Q1",
+   "num": "3"
+  },
+  "Q1.pin4": {
+   "ref": "Q1",
+   "num": "4"
+  },
+  "Q1.pin5": {
+   "ref": "Q1",
+   "num": "5"
+  },
+  "Q1.pin6": {
+   "ref": "Q1",
+   "num": "6"
+  },
+  "R66.pin1": {
+   "ref": "R66",
+   "num": "1"
+  },
+  "R66.pin2": {
+   "ref": "R66",
+   "num": "2"
+  },
+  "U3.pin1": {
+   "ref": "U3",
+   "num": "1"
+  },
+  "U3.pin2": {
+   "ref": "U3",
+   "num": "2"
+  },
+  "U3.pin3": {
+   "ref": "U3",
+   "num": "3"
+  },
+  "U3.pin4": {
+   "ref": "U3",
+   "num": "4"
+  },
+  "U3.pin5": {
+   "ref": "U3",
+   "num": "5"
+  },
+  "U3.pin6": {
+   "ref": "U3",
+   "num": "6"
+  },
+  "U3.pin7": {
+   "ref": "U3",
+   "num": "7"
+  },
+  "U3.pin8": {
+   "ref": "U3",
+   "num": "8"
+  },
+  "U3.pin9": {
+   "ref": "U3",
+   "num": "9"
+  },
+  "U3.pin10": {
+   "ref": "U3",
+   "num": "10"
+  },
+  "U3.pin11": {
+   "ref": "U3",
+   "num": "11"
+  },
+  "U3.pin12": {
+   "ref": "U3",
+   "num": "12"
+  },
+  "U3.pin13": {
+   "ref": "U3",
+   "num": "13"
+  },
+  "U3.pin14": {
+   "ref": "U3",
+   "num": "14"
+  },
+  "U3.pin15": {
+   "ref": "U3",
+   "num": "15"
+  },
+  "U3.pin16": {
+   "ref": "U3",
+   "num": "16"
+  },
+  "U3.pin17": {
+   "ref": "U3",
+   "num": "17"
+  },
+  "U3.pin18": {
+   "ref": "U3",
+   "num": "18"
+  },
+  "U3.pin19": {
+   "ref": "U3",
+   "num": "19"
+  },
+  "U3.pin20": {
+   "ref": "U3",
+   "num": "20"
+  },
+  "U3.pin21": {
+   "ref": "U3",
+   "num": "21"
+  },
+  "U3.pin22": {
+   "ref": "U3",
+   "num": "22"
+  },
+  "U3.pin23": {
+   "ref": "U3",
+   "num": "23"
+  },
+  "U3.pin24": {
+   "ref": "U3",
+   "num": "24"
+  },
+  "U3.pin25": {
+   "ref": "U3",
+   "num": "25"
+  },
+  "U3.pin26": {
+   "ref": "U3",
+   "num": "26"
+  },
+  "U3.pin27": {
+   "ref": "U3",
+   "num": "27"
+  },
+  "U3.pin28": {
+   "ref": "U3",
+   "num": "28"
+  },
+  "U3.pin29": {
+   "ref": "U3",
+   "num": "29"
+  },
+  "U3.pin30": {
+   "ref": "U3",
+   "num": "30"
+  },
+  "U3.pin31": {
+   "ref": "U3",
+   "num": "31"
+  },
+  "U3.pin32": {
+   "ref": "U3",
+   "num": "32"
+  },
+  "U3.pin33": {
+   "ref": "U3",
+   "num": "33"
+  },
+  "U3.pin34": {
+   "ref": "U3",
+   "num": "34"
+  },
+  "U3.pin35": {
+   "ref": "U3",
+   "num": "35"
+  },
+  "U3.pin36": {
+   "ref": "U3",
+   "num": "36"
+  },
+  "U3.pin37": {
+   "ref": "U3",
+   "num": "37"
+  },
+  "U3.pin38": {
+   "ref": "U3",
+   "num": "38"
+  },
+  "U3.pin39": {
+   "ref": "U3",
+   "num": "39"
+  },
+  "U3.pin40": {
+   "ref": "U3",
+   "num": "40"
+  },
+  "U3.pin41": {
+   "ref": "U3",
+   "num": "41"
+  },
+  "U3.pin42": {
+   "ref": "U3",
+   "num": "42"
+  },
+  "U3.pin43": {
+   "ref": "U3",
+   "num": "43"
+  },
+  "U3.pin44": {
+   "ref": "U3",
+   "num": "44"
+  },
+  "U3.pin45": {
+   "ref": "U3",
+   "num": "45"
+  },
+  "U3.pin46": {
+   "ref": "U3",
+   "num": "46"
+  },
+  "U3.pin47": {
+   "ref": "U3",
+   "num": "47"
+  },
+  "U3.pin48": {
+   "ref": "U3",
+   "num": "48"
+  },
+  "U3.pin49": {
+   "ref": "U3",
+   "num": "49"
+  },
+  "U3.pin50": {
+   "ref": "U3",
+   "num": "50"
+  },
+  "U3.pin51": {
+   "ref": "U3",
+   "num": "51"
+  },
+  "U3.pin52": {
+   "ref": "U3",
+   "num": "52"
+  },
+  "U3.pin53": {
+   "ref": "U3",
+   "num": "53"
+  },
+  "U3.pin54": {
+   "ref": "U3",
+   "num": "54"
+  },
+  "U3.pin55": {
+   "ref": "U3",
+   "num": "55"
+  },
+  "U3.pin56": {
+   "ref": "U3",
+   "num": "56"
+  },
+  "U3.pin57": {
+   "ref": "U3",
+   "num": "57"
+  },
+  "U3.pin58": {
+   "ref": "U3",
+   "num": "58"
+  },
+  "U3.pin59": {
+   "ref": "U3",
+   "num": "59"
+  },
+  "U3.pin60": {
+   "ref": "U3",
+   "num": "60"
+  },
+  "U3.pin61": {
+   "ref": "U3",
+   "num": "61"
+  },
+  "U3.pin62": {
+   "ref": "U3",
+   "num": "62"
+  },
+  "U3.pin63": {
+   "ref": "U3",
+   "num": "63"
+  },
+  "U3.pin64": {
+   "ref": "U3",
+   "num": "64"
+  },
+  "U3.pin65": {
+   "ref": "U3",
+   "num": "65"
+  },
+  "U3.pin66": {
+   "ref": "U3",
+   "num": "66"
+  },
+  "U3.pin67": {
+   "ref": "U3",
+   "num": "67"
+  },
+  "U3.pin68": {
+   "ref": "U3",
+   "num": "68"
+  },
+  "U3.pin69": {
+   "ref": "U3",
+   "num": "69"
+  },
+  "U3.pin70": {
+   "ref": "U3",
+   "num": "70"
+  },
+  "U3.pin71": {
+   "ref": "U3",
+   "num": "71"
+  },
+  "U3.pin72": {
+   "ref": "U3",
+   "num": "72"
+  },
+  "U3.pin73": {
+   "ref": "U3",
+   "num": "73"
+  },
+  "U3.pin74": {
+   "ref": "U3",
+   "num": "74"
+  },
+  "U3.pin75": {
+   "ref": "U3",
+   "num": "75"
+  },
+  "U3.pin76": {
+   "ref": "U3",
+   "num": "76"
+  },
+  "U3.pin77": {
+   "ref": "U3",
+   "num": "77"
+  },
+  "U3.pin78": {
+   "ref": "U3",
+   "num": "78"
+  },
+  "U3.pin79": {
+   "ref": "U3",
+   "num": "79"
+  },
+  "U3.pin80": {
+   "ref": "U3",
+   "num": "80"
+  },
+  "U3.pin81": {
+   "ref": "U3",
+   "num": "81"
+  },
+  "U3.pin82": {
+   "ref": "U3",
+   "num": "82"
+  },
+  "U3.pin83": {
+   "ref": "U3",
+   "num": "83"
+  },
+  "U3.pin84": {
+   "ref": "U3",
+   "num": "84"
+  },
+  "U3.pin85": {
+   "ref": "U3",
+   "num": "85"
+  },
+  "U3.pin86": {
+   "ref": "U3",
+   "num": "86"
+  },
+  "U3.pin87": {
+   "ref": "U3",
+   "num": "87"
+  },
+  "U3.pin88": {
+   "ref": "U3",
+   "num": "88"
+  },
+  "U3.pin89": {
+   "ref": "U3",
+   "num": "89"
+  },
+  "U3.pin90": {
+   "ref": "U3",
+   "num": "90"
+  },
+  "U3.pin91": {
+   "ref": "U3",
+   "num": "91"
+  },
+  "U3.pin92": {
+   "ref": "U3",
+   "num": "92"
+  },
+  "U3.pin93": {
+   "ref": "U3",
+   "num": "93"
+  },
+  "U3.pin94": {
+   "ref": "U3",
+   "num": "94"
+  },
+  "U3.pin95": {
+   "ref": "U3",
+   "num": "95"
+  },
+  "U3.pin96": {
+   "ref": "U3",
+   "num": "96"
+  },
+  "U3.pin97": {
+   "ref": "U3",
+   "num": "97"
+  },
+  "U3.pin98": {
+   "ref": "U3",
+   "num": "98"
+  },
+  "U3.pin99": {
+   "ref": "U3",
+   "num": "99"
+  },
+  "U3.pin100": {
+   "ref": "U3",
+   "num": "100"
+  },
+  "U3.pin101": {
+   "ref": "U3",
+   "num": "101"
+  },
+  "U3.pin102": {
+   "ref": "U3",
+   "num": "102"
+  },
+  "U3.pin103": {
+   "ref": "U3",
+   "num": "103"
+  },
+  "U3.pin104": {
+   "ref": "U3",
+   "num": "104"
+  },
+  "U3.pin105": {
+   "ref": "U3",
+   "num": "105"
+  },
+  "U3.pin106": {
+   "ref": "U3",
+   "num": "106"
+  },
+  "U3.pin107": {
+   "ref": "U3",
+   "num": "107"
+  },
+  "U3.pin108": {
+   "ref": "U3",
+   "num": "108"
+  },
+  "U3.pin109": {
+   "ref": "U3",
+   "num": "109"
+  },
+  "C1.pin1": {
+   "ref": "C1",
+   "num": "1"
+  },
+  "C1.pin2": {
+   "ref": "C1",
+   "num": "2"
+  },
+  "R75.pin1": {
+   "ref": "R75",
+   "num": "1"
+  },
+  "R75.pin2": {
+   "ref": "R75",
+   "num": "2"
+  },
+  "C24.pin1": {
+   "ref": "C24",
+   "num": "1"
+  },
+  "C24.pin2": {
+   "ref": "C24",
+   "num": "2"
+  },
+  "L4.pin1": {
+   "ref": "L4",
+   "num": "1"
+  },
+  "L4.pin2": {
+   "ref": "L4",
+   "num": "2"
+  },
+  "U1.pin1": {
+   "ref": "U1",
+   "num": "1"
+  },
+  "U1.pin2": {
+   "ref": "U1",
+   "num": "2"
+  },
+  "U1.pin3": {
+   "ref": "U1",
+   "num": "3"
+  },
+  "U1.pin4": {
+   "ref": "U1",
+   "num": "4"
+  },
+  "U1.pin5": {
+   "ref": "U1",
+   "num": "5"
+  },
+  "U1.pin6": {
+   "ref": "U1",
+   "num": "6"
+  },
+  "J20L.pin1": {
+   "ref": "J20",
+   "num": "1"
+  },
+  "J20L.pin2": {
+   "ref": "J20",
+   "num": "2"
+  },
+  "J20L.pin3": {
+   "ref": "J20",
+   "num": "3"
+  },
+  "J20L.pin4": {
+   "ref": "J20",
+   "num": "4"
+  },
+  "J20L.pin5": {
+   "ref": "J20",
+   "num": "5"
+  },
+  "J20L.pin6": {
+   "ref": "J20",
+   "num": "6"
+  },
+  "J20L.pin7": {
+   "ref": "J20",
+   "num": "7"
+  },
+  "J20L.pin8": {
+   "ref": "J20",
+   "num": "8"
+  },
+  "J20L.pin9": {
+   "ref": "J20",
+   "num": "9"
+  },
+  "J20L.pin10": {
+   "ref": "J20",
+   "num": "10"
+  },
+  "J20L.pin11": {
+   "ref": "J20",
+   "num": "11"
+  },
+  "J20L.pin12": {
+   "ref": "J20",
+   "num": "12"
+  },
+  "J20L.pin13": {
+   "ref": "J20",
+   "num": "13"
+  },
+  "J20L.pin14": {
+   "ref": "J20",
+   "num": "14"
+  },
+  "J20B.pin15": {
+   "ref": "J20",
+   "num": "15"
+  },
+  "J20B.pin16": {
+   "ref": "J20",
+   "num": "16"
+  },
+  "J20B.pin17": {
+   "ref": "J20",
+   "num": "17"
+  },
+  "J20B.pin18": {
+   "ref": "J20",
+   "num": "18"
+  },
+  "J20B.pin19": {
+   "ref": "J20",
+   "num": "19"
+  },
+  "J20B.pin20": {
+   "ref": "J20",
+   "num": "20"
+  },
+  "J20B.pin21": {
+   "ref": "J20",
+   "num": "21"
+  },
+  "J20B.pin22": {
+   "ref": "J20",
+   "num": "22"
+  },
+  "J20B.pin23": {
+   "ref": "J20",
+   "num": "23"
+  },
+  "J20B.pin24": {
+   "ref": "J20",
+   "num": "24"
+  },
+  "J20B.pin25": {
+   "ref": "J20",
+   "num": "25"
+  },
+  "J20B.pin26": {
+   "ref": "J20",
+   "num": "26"
+  },
+  "J20B.pin27": {
+   "ref": "J20",
+   "num": "27"
+  },
+  "J20B.pin28": {
+   "ref": "J20",
+   "num": "28"
+  },
+  "J20R.pin29": {
+   "ref": "J20",
+   "num": "29"
+  },
+  "J20R.pin30": {
+   "ref": "J20",
+   "num": "30"
+  },
+  "J20R.pin31": {
+   "ref": "J20",
+   "num": "31"
+  },
+  "J20R.pin32": {
+   "ref": "J20",
+   "num": "32"
+  },
+  "J20R.pin33": {
+   "ref": "J20",
+   "num": "33"
+  },
+  "J20R.pin34": {
+   "ref": "J20",
+   "num": "34"
+  },
+  "J20R.pin35": {
+   "ref": "J20",
+   "num": "35"
+  },
+  "J20R.pin36": {
+   "ref": "J20",
+   "num": "36"
+  },
+  "J20R.pin37": {
+   "ref": "J20",
+   "num": "37"
+  },
+  "J20R.pin38": {
+   "ref": "J20",
+   "num": "38"
+  },
+  "J20R.pin39": {
+   "ref": "J20",
+   "num": "39"
+  },
+  "J20R.pin40": {
+   "ref": "J20",
+   "num": "40"
+  },
+  "J20R.pin41": {
+   "ref": "J20",
+   "num": "41"
+  },
+  "J20R.pin42": {
+   "ref": "J20",
+   "num": "42"
+  },
+  "J20T.pin43": {
+   "ref": "J20",
+   "num": "43"
+  },
+  "J20T.pin44": {
+   "ref": "J20",
+   "num": "44"
+  },
+  "J20T.pin45": {
+   "ref": "J20",
+   "num": "45"
+  },
+  "J20T.pin46": {
+   "ref": "J20",
+   "num": "46"
+  },
+  "J20T.pin47": {
+   "ref": "J20",
+   "num": "47"
+  },
+  "J20T.pin48": {
+   "ref": "J20",
+   "num": "48"
+  },
+  "J20T.pin49": {
+   "ref": "J20",
+   "num": "49"
+  },
+  "J20T.pin50": {
+   "ref": "J20",
+   "num": "50"
+  },
+  "J20T.pin51": {
+   "ref": "J20",
+   "num": "51"
+  },
+  "J20T.pin52": {
+   "ref": "J20",
+   "num": "52"
+  },
+  "J20T.pin53": {
+   "ref": "J20",
+   "num": "53"
+  },
+  "J20T.pin54": {
+   "ref": "J20",
+   "num": "54"
+  },
+  "J20T.pin55": {
+   "ref": "J20",
+   "num": "55"
+  },
+  "J20T.pin56": {
+   "ref": "J20",
+   "num": "56"
+  },
+  "J20G.pin1": {
+   "ref": "J20",
+   "num": "1"
+  },
+  "J20G.pin2": {
+   "ref": "J20",
+   "num": "5"
+  },
+  "J20G.pin3": {
+   "ref": "J20",
+   "num": "8"
+  },
+  "J20G.pin4": {
+   "ref": "J20",
+   "num": "11"
+  },
+  "J20G.pin5": {
+   "ref": "J20",
+   "num": "14"
+  },
+  "J20G.pin6": {
+   "ref": "J20",
+   "num": "15"
+  }
+ },
+ "netName": {
+  "VDD_HOST_1V8": "VDD_HOST_1V8",
+  "/Host and flash/FLASH_RESET": "Host_and_flash_FLASH_RESET",
+  "/Modem and SIM/SIM1_CLK_RAW": "Modem_and_SIM_SIM1_CLK_RAW",
+  "/SIM1_CLK": "SIM1_CLK",
+  "/Host and flash/RF_MATCH1": "Host_and_flash_RF_MATCH1",
+  "GND": "GND",
+  "/Host and flash/FLASH_CS": "Host_and_flash_FLASH_CS",
+  "/Host and flash/RF_MATCH2": "Host_and_flash_RF_MATCH2",
+  "/SIM2_CLK": "SIM2_CLK",
+  "/SIM2_IO": "SIM2_IO",
+  "/Host and flash/HOST_DCC": "Host_and_flash_HOST_DCC",
+  "/Host and flash/HOST_DECD": "Host_and_flash_HOST_DECD",
+  "/Host and flash/FLASH_WP": "Host_and_flash_FLASH_WP",
+  "/Host and flash/HOST_MODEM_STATUS": "Host_and_flash_HOST_MODEM_STATUS",
+  "/Modem and SIM/MODEM_STATUS": "Modem_and_SIM_MODEM_STATUS",
+  "/Host and flash/HOST_MODEM_NETWORK": "Host_and_flash_HOST_MODEM_NETWORK",
+  "/Modem and SIM/MODEM_NETWORK": "Modem_and_SIM_MODEM_NETWORK",
+  "/Modem and SIM/SIM2_RST_RAW": "Modem_and_SIM_SIM2_RST_RAW",
+  "/SIM2_RST": "SIM2_RST",
+  "/CARRIER_MODEM_DEBUG_TX": "CARRIER_MODEM_DEBUG_TX",
+  "/Modem and SIM/MODEM_DEBUG_RX": "Modem_and_SIM_MODEM_DEBUG_RX",
+  "VIN": "VIN",
+  "/Modem and SIM/SIM1_RST_RAW": "Modem_and_SIM_SIM1_RST_RAW",
+  "/SIM1_RST": "SIM1_RST",
+  "/Host and flash/HOST_DECA": "Host_and_flash_HOST_DECA",
+  "/Modem interface/HOST_MODEM_RESET": "Modem_interface_HOST_MODEM_RESET",
+  "/Power/U1_SW": "Power_U1_SW",
+  "MODEM_IO_1V8": "MODEM_IO_1V8",
+  "/GNSS/GNSS_ANT": "GNSS_GNSS_ANT",
+  "/Carrier pads/HOST_nRESET": "Carrier_pads_HOST_nRESET",
+  "/GNSS/GNSS_RESERVED_LINK": "GNSS_GNSS_RESERVED_LINK",
+  "/GNSS/GNSS_F9": "GNSS_GNSS_F9",
+  "/GNSS/GNSS_HOST_RX": "GNSS_GNSS_HOST_RX",
+  "/GNSS/GNSS_G7": "GNSS_GNSS_G7",
+  "/GNSS/GNSS_HOST_TX": "GNSS_GNSS_HOST_TX",
+  "/Host and flash/HOST_XC1": "Host_and_flash_HOST_XC1",
+  "/Host and flash/HOST_XC2": "Host_and_flash_HOST_XC2",
+  "/SIM1_VOUT": "SIM1_VOUT",
+  "/Host and flash/HOST_MODEM_CTS": "Host_and_flash_HOST_MODEM_CTS",
+  "/Modem and SIM/MODEM_RTS": "Modem_and_SIM_MODEM_RTS",
+  "/Host and flash/BLE_UFL": "Host_and_flash_BLE_UFL",
+  "/Host and flash/HOST_RESET_IC": "Host_and_flash_HOST_RESET_IC",
+  "/Host and flash/HOST_MODEM_RTS": "Host_and_flash_HOST_MODEM_RTS",
+  "/Modem and SIM/MODEM_CTS": "Modem_and_SIM_MODEM_CTS",
+  "/Host and flash/FLASH_MISO": "Host_and_flash_FLASH_MISO",
+  "/Host and flash/FLASH_MOSI": "Host_and_flash_FLASH_MOSI",
+  "/Host and flash/FLASH_SCK": "Host_and_flash_FLASH_SCK",
+  "/Carrier pads/CARRIER_I2C_SDA": "Carrier_pads_CARRIER_I2C_SDA",
+  "/Modem and SIM/SIM2_CLK_RAW": "Modem_and_SIM_SIM2_CLK_RAW",
+  "/SIM1_DET_N": "SIM1_DET_N",
+  "/Modem and SIM/SIM2_IO_RAW": "Modem_and_SIM_SIM2_IO_RAW",
+  "/Modem and SIM/LTE_ANT": "Modem_and_SIM_LTE_ANT",
+  "/Host and flash/HOST_XL1": "Host_and_flash_HOST_XL1",
+  "/Host and flash/HOST_XL2": "Host_and_flash_HOST_XL2",
+  "/Carrier pads/CARRIER_SPI_MISO": "Carrier_pads_CARRIER_SPI_MISO",
+  "/Carrier pads/CARRIER_SPI_SCK": "Carrier_pads_CARRIER_SPI_SCK",
+  "/Carrier pads/GPIO0_AIN0": "Carrier_pads_GPIO0_AIN0",
+  "/Carrier pads/GPIO1_AIN1": "Carrier_pads_GPIO1_AIN1",
+  "/Carrier pads/CARRIER_SPI_MOSI": "Carrier_pads_CARRIER_SPI_MOSI",
+  "/Carrier pads/GPIO3": "Carrier_pads_GPIO3",
+  "/Carrier pads/GPIO4": "Carrier_pads_GPIO4",
+  "/Modem interface/HOST_MODEM_POWERKEY": "Modem_interface_HOST_MODEM_POWERKEY",
+  "/GPIO5": "GPIO5",
+  "/Carrier pads/CARRIER_UART_TX": "Carrier_pads_CARRIER_UART_TX",
+  "/Carrier pads/CARRIER_UART_RX": "Carrier_pads_CARRIER_UART_RX",
+  "/Carrier pads/HOST_SWDIO": "Carrier_pads_HOST_SWDIO",
+  "/Carrier pads/HOST_SWDCLK": "Carrier_pads_HOST_SWDCLK",
+  "/Carrier pads/CARRIER_SPI_CS": "Carrier_pads_CARRIER_SPI_CS",
+  "/Carrier pads/GPIO2": "Carrier_pads_GPIO2",
+  "/Host and flash/HOST_RF": "Host_and_flash_HOST_RF",
+  "/Host and flash/HOST_MODEM_TX": "Host_and_flash_HOST_MODEM_TX",
+  "/Host and flash/HOST_MODEM_RX": "Host_and_flash_HOST_MODEM_RX",
+  "/Carrier pads/CARRIER_I2C_SCL": "Carrier_pads_CARRIER_I2C_SCL",
+  "/Modem and SIM/MODEM_RX": "Modem_and_SIM_MODEM_RX",
+  "/SIM1_IO": "SIM1_IO",
+  "/Modem and SIM/MODEM_TX": "Modem_and_SIM_MODEM_TX",
+  "/Modem and SIM/SIM1_IO_RAW": "Modem_and_SIM_SIM1_IO_RAW",
+  "/Modem and SIM/MODEM_nRESET": "Modem_and_SIM_MODEM_nRESET",
+  "/Modem and SIM/MODEM_POWERKEY": "Modem_and_SIM_MODEM_POWERKEY",
+  "/Modem and SIM/MODEM_DEBUG_TX": "Modem_and_SIM_MODEM_DEBUG_TX",
+  "/MODEM_USB_DP": "MODEM_USB_DP",
+  "/MODEM_USB_DN": "MODEM_USB_DN",
+  "/MODEM_USB_VBUS": "MODEM_USB_VBUS",
+  "/SIM2_VOUT": "SIM2_VOUT",
+  "/SIM2_DET": "SIM2_DET",
+  "/CARRIER_MODEM_DEBUG_RX": "CARRIER_MODEM_DEBUG_RX"
+ },
+ "decouple": {
+  "C1": "U3.42",
+  "C2": "U3.43",
+  "C3": "U3.42",
+  "C4": "U3.43",
+  "C5": "U3.42",
+  "C6": "U3.43",
+  "C7": "U3.42",
+  "C8": "U1.2",
+  "C9": "L1.2",
+  "C30": "U5.48",
+  "C31": "U5.10",
+  "C32": "U5.22",
+  "C33": "U5.36",
+  "C34": "U5.47",
+  "C43": "U8.8",
+  "C80": "U10.B1",
+  "C81": "U10.J4",
+  "C36": "U5.33",
+  "C37": "U5.43",
+  "C39": "U5.33",
+  "C35": "U5.45",
+  "L1": "U1.6"
+ },
+ "rf": [
+  "/Modem and SIM/LTE_ANT",
+  "/GNSS/GNSS_ANT",
+  "/Host and flash/HOST_RF",
+  "/Host and flash/RF_MATCH1",
+  "/Host and flash/RF_MATCH2",
+  "/Host and flash/BLE_UFL"
+ ]
+}

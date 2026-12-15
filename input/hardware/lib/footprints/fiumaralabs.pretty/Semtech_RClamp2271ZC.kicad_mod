@@ -1,0 +1,12 @@
+(footprint "Semtech_RClamp2271ZC"
+  (version 20240108) (generator "fiumaralabs") (layer "F.Cu")
+  (descr "Untested candidate; Semtech RClamp2271ZC final datasheet rev 2.0 p5; assembly review required")
+  (tags "Semtech TVS ESD DFN candidate")
+  (property "Reference" "REF**" (at 0 -1.1) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "Semtech_RClamp2271ZC" (at 0 1.1) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr smd)
+  (fp_rect (start -0.30 -0.15) (end 0.30 0.15) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+  (fp_rect (start -0.60 -0.40) (end 0.60 0.40) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd rect (at -0.2125 0) (size 0.25 0.27) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "2" smd rect (at 0.2125 0) (size 0.25 0.27) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

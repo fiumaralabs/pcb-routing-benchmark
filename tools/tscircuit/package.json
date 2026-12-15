@@ -1,0 +1,19 @@
+{
+  "name": "tscircuit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tscircuit/capacity-autorouter": "^0.0.1178",
+    "@tscircuit/core": "^0.0.2531",
+    "circuit-json-to-kicad": "^0.0.285",
+    "kicad-component-converter": "^0.1.41",
+    "tscircuit": "^0.0.3350"
+  }
+}

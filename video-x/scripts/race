@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+if [[ -z "$PW_CHROME" ]]; then
+ browsers=(~/Library/Caches/ms-playwright/chromium_headless_shell-*/chrome-headless-shell-mac-arm64/chrome-headless-shell(N))
+ if (( ${#browsers} )); then export PW_CHROME="$browsers[-1]"; fi
+fi
+exec uv run --offline --with playwright python -B scripts/race.py "$@"

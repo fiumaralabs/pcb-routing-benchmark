@@ -1,0 +1,258 @@
+{
+  "status": "complete",
+  "tool": "tscircuit",
+  "version": "0.0.3350",
+  "kicad_version": "10.0.5",
+  "placed": 78,
+  "top": 78,
+  "bottom": 0,
+  "nets": 126,
+  "pad_records_verified": 540,
+  "electrical_pads": 441,
+  "initial_unconnected": 315,
+  "connected": 315,
+  "unconnected": 0,
+  "completion_percent": 100,
+  "errors": 0,
+  "drc_errors": 0,
+  "warnings": 0,
+  "violations": 0,
+  "parity": 0,
+  "schematic_parity": 0,
+  "drc_flags": [
+    "--severity-all",
+    "--schematic-parity"
+  ],
+  "original_project_unchanged": true,
+  "ignored_checks_from_input_project": [
+    "missing_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries",
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch"
+  ],
+  "board_size_mm": [
+    33.0,
+    31.0
+  ],
+  "board_area_mm2": 1023,
+  "layers": 6,
+  "stackup": "JLC06161H-3313",
+  "thickness_mm": 1.6,
+  "castellations": 56,
+  "pitch_mm": 1.27,
+  "bottom_ground_lands": 6,
+  "castellation_to_courtyard_min_mm": 0.501,
+  "castellation_to_pad_min_mm": 0.676,
+  "vias": 166,
+  "via_sizes_mm": {
+    "0.3/0.15": 159,
+    "0.4/0.2": 7
+  },
+  "via_center_in_pad": 37,
+  "via_drill_overlapping_pad": 40,
+  "via_land_overlaps": 43,
+  "thermal_vias_in_exposed_pads": 7,
+  "segments": 747,
+  "track_length_mm": 771.399773,
+  "min_track_mm": 0.1,
+  "min_clearance_rule_mm": 0.1,
+  "layer_lengths_mm": {
+    "F.Cu": 328.731389,
+    "In1.Cu": 7.459924,
+    "B.Cu": 254.35686,
+    "In2.Cu": 46.841095,
+    "In3.Cu": 72.5458,
+    "In4.Cu": 61.464706
+  },
+  "zones": {
+    "F.Cu": {
+      "net": "GND",
+      "polygons": 14,
+      "area_mm2": 672.246
+    },
+    "B.Cu": {
+      "net": "GND",
+      "polygons": 4,
+      "area_mm2": 796.125
+    },
+    "In1.Cu": {
+      "net": "GND",
+      "polygons": 1,
+      "area_mm2": 927.567
+    },
+    "In2.Cu": {
+      "net": "VIN",
+      "polygons": 1,
+      "area_mm2": 884.157
+    },
+    "In3.Cu": {
+      "net": "VDD_HOST_1V8",
+      "polygons": 1,
+      "area_mm2": 880.063
+    },
+    "In4.Cu": {
+      "net": "GND",
+      "polygons": 1,
+      "area_mm2": 907.122
+    }
+  },
+  "rf": {
+    "LTE_ANT": {
+      "total_mm": 2.3875,
+      "main_mm": 2.3875,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 605,
+      "reference_hits": 605
+    },
+    "GNSS_ANT": {
+      "total_mm": 1.35,
+      "main_mm": 1.35,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 345,
+      "reference_hits": 345
+    },
+    "HOST_RF": {
+      "total_mm": 1.554074,
+      "main_mm": 1.554074,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 420,
+      "reference_hits": 420
+    },
+    "RF_MATCH1": {
+      "total_mm": 1.711244,
+      "main_mm": 0.8375,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 450,
+      "reference_hits": 450
+    },
+    "RF_MATCH2": {
+      "total_mm": 1.675,
+      "main_mm": 0.825,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 435,
+      "reference_hits": 435
+    },
+    "BLE_UFL": {
+      "total_mm": 2.103033,
+      "main_mm": 1.225,
+      "vias": 0,
+      "width_mm": 0.199,
+      "layer": "F.Cu",
+      "clearance_mm": 0.15,
+      "reference_samples": 550,
+      "reference_hits": 550
+    }
+  },
+  "rf_vias": 0,
+  "rf_main_paths_mm": {
+    "LTE": 2.3875,
+    "GNSS": 1.35,
+    "BLE": 4.441574
+  },
+  "rf_width_mm": 0.199,
+  "rf_gap_rule_mm": 0.15,
+  "rf_main_sum_mm": 8.179074,
+  "rf_total_including_shunts_mm": 10.780851,
+  "rf_ground_reference_samples": 2805,
+  "rf_ground_reference_all_pass": true,
+  "rf_impedance_target_ohm": 50,
+  "rf_impedance_measured": false,
+  "usb_delta_mm": 0.227817,
+  "decoupling_capacitors": 23,
+  "decoupling_median_mm": 2.104704,
+  "decoupling_nearest_ic_median_mm": 2.07,
+  "decoupling_metric": "Euclidean XY pad-center distance from pin 1 to the assigned IC supply or bypass pin. See decoupling.csv.",
+  "frames": 293,
+  "reconstructed": true,
+  "recording": {
+    "total": 293,
+    "phases": {
+      "place": 78,
+      "route": 209,
+      "pour": 6
+    },
+    "reconstructed": true,
+    "baseline_after_placement": 315,
+    "open_after_each_pour": [
+      42,
+      29,
+      26,
+      6,
+      6,
+      0
+    ],
+    "final_plot_matches_board": true,
+    "timestamps": "elapsed seconds since contest run start at SVG export"
+  },
+  "solver_jobs": {
+    "@tscircuit/krt-wasm": 143,
+    "@tscircuit/fanout-solver": 35,
+    "@tscircuit/core ViaStitchSolver": 31
+  },
+  "replay_geometry_equal": true,
+  "solver_tools": {
+    "tscircuit": "0.0.3350",
+    "@tscircuit/core": "0.0.2531",
+    "@tscircuit/krt-wasm": "0.1.10",
+    "@tscircuit/fanout-solver": "0.0.108",
+    "@tscircuit/copper-pour-solver": "0.0.74",
+    "calculate-packing": "0.0.90"
+  },
+  "run_started_utc": "2026-12-14T09:44:00+00:00",
+  "reported_utc": "2026-12-14T10:52:51+00:00",
+  "wall_clock_seconds": 4131,
+  "wall_clock_minutes": 68.85,
+  "heypcb_spend_usd": 0,
+  "cost_note": "No paid routing service used. Model and local compute costs were not metered here.",
+  "visual_verdict": [
+    "The modem occupies the left half, with its capacitor bank in a straight row beside the castellations.",
+    "The LTE, GNSS and BLE labels make the three launches easy to follow along the top. The optional GNSS and BLE sites show bare lands in the base assembly.",
+    "The host and flash fit tightly on the right. Most of the visible layer changes cluster around the host, especially near Q1 and the flash bus."
+  ],
+  "method": [
+    "Only J20 was fixed initially. The tscircuit PackSolver2 placed the remaining footprints with net weights, component groups, packing priorities and courtyard constraints.",
+    "The tscircuit KRT, FanoutSolver and ViaStitchSolver modules produced all traces and vias. Passes reused or rejected whole solutions. The tscircuit copper-pour solver supplied ground masks for stitching.",
+    "A custom adapter preserved the input KiCad footprints, net assignments and project. KiCad refilled six imported zone definitions, checked connectivity and parity, and exported the views.",
+    "The initial automatic pass left opens. Alternate job orders, grid origins, layer costs, power fanouts and ground stitching closed them. No hand-placed components or manually drawn tracks were used."
+  ],
+  "limitations": [
+    "The automatic flow needed a custom footprint and zone adapter, repeated solves and independent clearance checks.",
+    "Forty via drills overlap top lands, including seven in the U5 and U8 exposed ground pads. Plan for filled, copper-capped vias and confirm the construction with the fabricator before release.",
+    "The longest assigned bypass distance is C22 to U3.24 at 6.96 mm. The power fills are continuous but share their layers with some signal tracks.",
+    "The RF width, net-class clearance and reference coverage were checked geometrically. The 50-ohm target, return paths, power integrity and assembled hardware have not been electrically validated."
+  ],
+  "blocked": false,
+  "blocking_error": null,
+  "files": {
+    "out/c1.kicad_pcb": "134a8e6d0b21f4255377bbeafee5c3a5be69eabb7452b5bd5f490d540ee674c0",
+    "out/c1.kicad_pro": "f89b023f84179998282aec8eb362250f1c44caff82deb507aaf2b0f1282128d1",
+    "combined.png": "ac61d1bd007f4057a4029bdd860de6427df386367f30187aa043cd883bbe5798",
+    "top3d.png": "65b48645e0b8faac470dc7445460137e2289746b79e166c437b2abc25c41759b",
+    "drc.json": "e8d653ed3b8c48dcc27a189b1d4afbc28c134da7339111e57f4f90e7cea7d41a",
+    "metrics.json": "31b78334e55827a4867a7271cd4518de965e6118306b76fa9e10789f4f1a14fa",
+    "decoupling.csv": "416ec1fce7c84d5d414282456b40cdd26604a03c1ba7c15f78c0a0736a242f45",
+    "via-review.csv": "70cf20a1a2cb594392743702be5e94e6538ed1d207b535fed3ff670e20a7ee18",
+    "frames/log.jsonl": "5788cf24aa6a849be802cbbb660b9d2d00309cc9e45bb10c80aa2cf7e6e1f725",
+    "packing.json": "999c6b1ec79c06f99a3a3c4d0b8e38b33a473630ac5bf87ceff9faf876467280",
+    "tscircuit.json": "bd7ecafb0284aba958ae082fe3caa92bad2c28ac38894ea59fb47f3da2bb384f",
+    "replay-check.json": "aff3a0a269fdfb48fef9381a7cb79cacce4ccf09935b0c1bb0c7aa1d66b4199a",
+    "solver-check.json": "ca9d87c02d44f8a7d9f0d19f1f2c1bd6d0f704bab352205a950975dca0fa101c",
+    "recording-check.json": "6eb0bb15802e8596fcfe10c7f20835a733c80339cc452bb166f4e4eeb07323c2"
+  }
+}

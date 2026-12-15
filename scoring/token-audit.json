@@ -1,0 +1,326 @@
+{
+  "astra-mcp-1": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 18877312,
+      "input_tokens": 19101218,
+      "output_tokens": 90037,
+      "reasoning_output_tokens": 37657,
+      "total_tokens": 19191255
+    },
+    "version": "0.177.4"
+  },
+  "astra-mcp-2": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 21282432,
+      "input_tokens": 21444394,
+      "output_tokens": 73271,
+      "reasoning_output_tokens": 32054,
+      "total_tokens": 21517665
+    },
+    "version": "0.177.4"
+  },
+  "astra-script-1": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 17320320,
+      "input_tokens": 17622380,
+      "output_tokens": 97938,
+      "reasoning_output_tokens": 39844,
+      "total_tokens": 17720318
+    },
+    "version": "0.177.4"
+  },
+  "astra-script-2": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 21827072,
+      "input_tokens": 22089904,
+      "output_tokens": 103524,
+      "reasoning_output_tokens": 45491,
+      "total_tokens": 22193428
+    },
+    "version": "0.177.4"
+  },
+  "astra-tsc-1": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 27252736,
+      "input_tokens": 27560627,
+      "output_tokens": 117819,
+      "reasoning_output_tokens": 31915,
+      "total_tokens": 27678446
+    },
+    "version": "0.177.4"
+  },
+  "astra-tsc-2": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 34576128,
+      "input_tokens": 35122684,
+      "output_tokens": 125558,
+      "reasoning_output_tokens": 30891,
+      "total_tokens": 35248242
+    },
+    "version": "0.177.4"
+  },
+  "claude-mcp-1": {
+    "usage": {
+      "cache_creation_input_tokens": 960334,
+      "cache_read_input_tokens": 57926046,
+      "input_tokens": 404,
+      "output_tokens": 235794,
+      "total_tokens": 59122578
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claude-mcp-2": {
+    "usage": {
+      "cache_creation_input_tokens": 853536,
+      "cache_read_input_tokens": 39260886,
+      "input_tokens": 312,
+      "output_tokens": 171901,
+      "total_tokens": 40286635
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claude-script-1": {
+    "usage": {
+      "cache_creation_input_tokens": 224768,
+      "cache_read_input_tokens": 13752469,
+      "input_tokens": 190,
+      "output_tokens": 108671,
+      "total_tokens": 14086098
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claude-script-2": {
+    "usage": {
+      "cache_creation_input_tokens": 322672,
+      "cache_read_input_tokens": 21568580,
+      "input_tokens": 206,
+      "output_tokens": 169094,
+      "total_tokens": 22060552
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claudemax-mcp-1": {
+    "usage": {
+      "cache_creation_input_tokens": 1276027,
+      "cache_read_input_tokens": 122981099,
+      "input_tokens": 458,
+      "output_tokens": 516853,
+      "total_tokens": 124774437
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claudemax-mcp-2": {
+    "usage": {
+      "cache_creation_input_tokens": 1260749,
+      "cache_read_input_tokens": 79758078,
+      "input_tokens": 332,
+      "output_tokens": 492721,
+      "total_tokens": 81511880
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claudemax-script-1": {
+    "usage": {
+      "cache_creation_input_tokens": 576429,
+      "cache_read_input_tokens": 60817556,
+      "input_tokens": 304,
+      "output_tokens": 393959,
+      "total_tokens": 61788248
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claudemax-script-2": {
+    "usage": {
+      "cache_creation_input_tokens": 506609,
+      "cache_read_input_tokens": 49014905,
+      "input_tokens": 292,
+      "output_tokens": 332978,
+      "total_tokens": 49854784
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claudemax-tsc-1": {
+    "usage": {
+      "cache_creation_input_tokens": 641315,
+      "cache_read_input_tokens": 78840569,
+      "input_tokens": 436,
+      "output_tokens": 327032,
+      "total_tokens": 79809352
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "claudemax-tsc-2": {
+    "usage": {
+      "cache_creation_input_tokens": 624184,
+      "cache_read_input_tokens": 115879762,
+      "input_tokens": 608,
+      "output_tokens": 339176,
+      "total_tokens": 116843730
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "codex-mcp-1": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 19347584,
+      "input_tokens": 19567203,
+      "output_tokens": 99458,
+      "reasoning_output_tokens": 55275,
+      "total_tokens": 19666661
+    },
+    "version": "0.160.1"
+  },
+  "codex-mcp-2": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 15059840,
+      "input_tokens": 15299149,
+      "output_tokens": 116948,
+      "reasoning_output_tokens": 74960,
+      "total_tokens": 15416097
+    },
+    "version": "0.160.1"
+  },
+  "codex-script-1": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 16617600,
+      "input_tokens": 16812032,
+      "output_tokens": 106266,
+      "reasoning_output_tokens": 63477,
+      "total_tokens": 16918298
+    },
+    "version": "0.160.1"
+  },
+  "codex-script-2": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 16203136,
+      "input_tokens": 16404322,
+      "output_tokens": 90959,
+      "reasoning_output_tokens": 55650,
+      "total_tokens": 16495281
+    },
+    "version": "0.160.1"
+  },
+  "codex-tsc-1": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 20784768,
+      "input_tokens": 20995348,
+      "output_tokens": 80713,
+      "reasoning_output_tokens": 33307,
+      "total_tokens": 21076061
+    },
+    "version": "0.177.4"
+  },
+  "codex-tsc-2": {
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 79365504,
+      "input_tokens": 80251623,
+      "output_tokens": 373641,
+      "reasoning_output_tokens": 197616,
+      "total_tokens": 80625264
+    },
+    "version": "0.177.4"
+  },
+  "fable-mcp-1": {
+    "usage": {
+      "cache_creation_input_tokens": 1072436,
+      "cache_read_input_tokens": 11295790,
+      "input_tokens": 228,
+      "output_tokens": 691980,
+      "total_tokens": 13060434
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "fable-mcp-2": {
+    "usage": {
+      "cache_creation_input_tokens": 987433,
+      "cache_read_input_tokens": 9404725,
+      "input_tokens": 208,
+      "output_tokens": 652297,
+      "total_tokens": 11044663
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "fable-script-1": {
+    "usage": {
+      "cache_creation_input_tokens": 649960,
+      "cache_read_input_tokens": 6079963,
+      "input_tokens": 158,
+      "output_tokens": 532196,
+      "total_tokens": 7262277
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "fable-script-2": {
+    "usage": {
+      "cache_creation_input_tokens": 646430,
+      "cache_read_input_tokens": 9367509,
+      "input_tokens": 212,
+      "output_tokens": 502760,
+      "total_tokens": 10516911
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "fable-tsc-1": {
+    "usage": {
+      "cache_creation_input_tokens": 1160057,
+      "cache_read_input_tokens": 23907158,
+      "input_tokens": 464,
+      "output_tokens": 414930,
+      "total_tokens": 25482609
+    },
+    "version": [
+      "2.1.291"
+    ]
+  },
+  "fable-tsc-2": {
+    "usage": {
+      "cache_creation_input_tokens": 1029463,
+      "cache_read_input_tokens": 19610884,
+      "input_tokens": 404,
+      "output_tokens": 375524,
+      "total_tokens": 21016275
+    },
+    "version": [
+      "2.1.291"
+    ]
+  }
+}

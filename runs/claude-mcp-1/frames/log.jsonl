@@ -1,0 +1,160 @@
+{"frame": 1, "t": 435, "phase": "place", "step": "initial-parked", "placed": 1, "vias": 0, "unrouted": 315}
+{"frame": 2, "t": 442, "phase": "place", "step": "outline + J20", "placed": 2, "vias": 0, "unrouted": 314}
+{"frame": 3, "t": 444, "phase": "place", "step": "modem U3 + LTE J1", "placed": 4, "vias": 0, "unrouted": 314}
+{"frame": 4, "t": 450, "phase": "place", "step": "VIN supply bank + debug resistors", "placed": 12, "vias": 0, "unrouted": 315}
+{"frame": 5, "t": 454, "phase": "place", "step": "SIM2 series/filter + modem IO cap", "placed": 19, "vias": 0, "unrouted": 315}
+{"frame": 6, "t": 458, "phase": "place", "step": "1V8 buck U1/L1 + modem power-key Q1", "placed": 26, "vias": 0, "unrouted": 315}
+{"frame": 7, "t": 464, "phase": "place", "step": "host U5 + crystals Y1/Y2", "placed": 29, "vias": 0, "unrouted": 315}
+{"frame": 8, "t": 468, "phase": "place", "step": "BLE match network + J2", "placed": 36, "vias": 0, "unrouted": 315}
+{"frame": 9, "t": 474, "phase": "place", "step": "modem UART series R + reset network", "placed": 47, "vias": 0, "unrouted": 315}
+{"frame": 10, "t": 479, "phase": "place", "step": "host decoupling + DCDC L3/FB2", "placed": 59, "vias": 0, "unrouted": 315}
+{"frame": 11, "t": 484, "phase": "place", "step": "QSPI flash U8 + pull-ups", "placed": 66, "vias": 0, "unrouted": 315}
+{"frame": 12, "t": 487, "phase": "place", "step": "GNSS U10 + J10", "placed": 70, "vias": 0, "unrouted": 315}
+{"frame": 13, "t": 493, "phase": "place", "step": "SIM1 series/filter", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": 14, "t": 566, "phase": "route", "step": "RF50: LTE, BLE match chain, GNSS hand-routed", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": 15, "t": 577, "phase": "pour", "step": "GND In1/B.Cu, VIN+1V8 split on In3", "placed": 78, "vias": 0, "unrouted": 282}
+{"frame": 16, "t": 1119, "phase": "route", "step": "Freerouting pass 1 (40 passes)", "placed": 78, "vias": 236, "unrouted": 11}
+{"frame": 17, "t": 1240, "phase": "pour", "step": "rebuild planes solid-connect (GND In1/B, VIN/1V8 In3); GNSS RF exit fixed", "placed": 78, "vias": 0, "unrouted": 282}
+{"frame": 18, "t": 2121, "phase": "route", "step": "Freerouting pass 2 (80 passes, solid planes)", "placed": 78, "vias": 173, "unrouted": 51}
+{"frame": 19, "t": 2188, "phase": "pour", "step": "restore pre-route state (RF + solid planes)", "placed": 78, "vias": 0, "unrouted": 282}
+{"frame": 20, "t": 2729, "phase": "route", "step": "Freerouting pass 3 (60 passes, correct rules)", "placed": 78, "vias": 224, "unrouted": 14}
+{"frame": 21, "t": 3114, "phase": "route", "step": "Freerouting targeted pass on 7 leftover nets", "placed": 78, "vias": 229, "unrouted": 10}
+{"frame": 22, "t": 3311, "phase": "route", "step": "manual: RF clearance cleanup, GNSS_HOST_TX via grid router", "placed": 78, "vias": 228, "unrouted": 11}
+{"frame": 23, "t": 3881, "phase": "route", "step": "rip-up + Freerouting of U5-left group", "placed": 78, "vias": 223, "unrouted": 13}
+{"frame": 24, "t": 3949, "phase": "route", "step": "grid-router: DECA", "placed": 78, "vias": 223, "unrouted": 18}
+{"frame": 25, "t": 4527, "phase": "route", "step": "grid-router: U5-left cluster (DECD/DCC/DECA/CTS/RTS/I2C)", "placed": 78, "vias": 228, "unrouted": 16}
+{"frame": 26, "t": 5106, "phase": "pour", "step": "F.Cu GND pour + remaining manual routes", "placed": 78, "vias": 235, "unrouted": 1}
+{"frame": 27, "t": 5189, "phase": "route", "step": "fix: TX via-in-pad, VDD stub, clearance nicks", "placed": 78, "vias": 236, "unrouted": 0}
+{"frame": 28, "t": 5233, "phase": "route", "step": "final clearance fixes", "placed": 78, "vias": 236, "unrouted": 0}
+{"frame": 29, "t": 5251, "phase": "route", "step": "DRC clean", "placed": 78, "vias": 236, "unrouted": 0}
+{"frame": 30, "t": 5282, "phase": "pour", "step": "GND stitching around U.FL + buck", "placed": 78, "vias": 264, "unrouted": 0}
+{"frame": 31, "t": 5509, "phase": "route", "step": "reveal routing 10/1276 items", "placed": 78, "vias": 0, "unrouted": 309, "reconstructed": true}
+{"frame": 32, "t": 5510, "phase": "route", "step": "reveal routing 20/1276 items", "placed": 78, "vias": 0, "unrouted": 306, "reconstructed": true}
+{"frame": 33, "t": 5510, "phase": "route", "step": "reveal routing 30/1276 items", "placed": 78, "vias": 1, "unrouted": 304, "reconstructed": true}
+{"frame": 34, "t": 5511, "phase": "route", "step": "reveal routing 40/1276 items", "placed": 78, "vias": 2, "unrouted": 302, "reconstructed": true}
+{"frame": 35, "t": 5512, "phase": "route", "step": "reveal routing 51/1276 items", "placed": 78, "vias": 3, "unrouted": 299, "reconstructed": true}
+{"frame": 36, "t": 5512, "phase": "route", "step": "reveal routing 61/1276 items", "placed": 78, "vias": 4, "unrouted": 295, "reconstructed": true}
+{"frame": 37, "t": 5513, "phase": "route", "step": "reveal routing 71/1276 items", "placed": 78, "vias": 5, "unrouted": 294, "reconstructed": true}
+{"frame": 38, "t": 5514, "phase": "route", "step": "reveal routing 81/1276 items", "placed": 78, "vias": 5, "unrouted": 291, "reconstructed": true}
+{"frame": 39, "t": 5514, "phase": "route", "step": "reveal routing 91/1276 items", "placed": 78, "vias": 7, "unrouted": 290, "reconstructed": true}
+{"frame": 40, "t": 5515, "phase": "route", "step": "reveal routing 102/1276 items", "placed": 78, "vias": 9, "unrouted": 290, "reconstructed": true}
+{"frame": 41, "t": 5516, "phase": "route", "step": "reveal routing 112/1276 items", "placed": 78, "vias": 10, "unrouted": 290, "reconstructed": true}
+{"frame": 42, "t": 5516, "phase": "route", "step": "reveal routing 122/1276 items", "placed": 78, "vias": 10, "unrouted": 286, "reconstructed": true}
+{"frame": 43, "t": 5517, "phase": "route", "step": "reveal routing 132/1276 items", "placed": 78, "vias": 10, "unrouted": 283, "reconstructed": true}
+{"frame": 44, "t": 5518, "phase": "route", "step": "reveal routing 142/1276 items", "placed": 78, "vias": 11, "unrouted": 281, "reconstructed": true}
+{"frame": 45, "t": 5519, "phase": "route", "step": "reveal routing 153/1276 items", "placed": 78, "vias": 11, "unrouted": 279, "reconstructed": true}
+{"frame": 46, "t": 5519, "phase": "route", "step": "reveal routing 163/1276 items", "placed": 78, "vias": 11, "unrouted": 278, "reconstructed": true}
+{"frame": 47, "t": 5520, "phase": "route", "step": "reveal routing 173/1276 items", "placed": 78, "vias": 12, "unrouted": 277, "reconstructed": true}
+{"frame": 48, "t": 5521, "phase": "route", "step": "reveal routing 183/1276 items", "placed": 78, "vias": 13, "unrouted": 277, "reconstructed": true}
+{"frame": 49, "t": 5521, "phase": "route", "step": "reveal routing 193/1276 items", "placed": 78, "vias": 15, "unrouted": 278, "reconstructed": true}
+{"frame": 50, "t": 5522, "phase": "route", "step": "reveal routing 204/1276 items", "placed": 78, "vias": 15, "unrouted": 274, "reconstructed": true}
+{"frame": 51, "t": 5523, "phase": "route", "step": "reveal routing 214/1276 items", "placed": 78, "vias": 15, "unrouted": 272, "reconstructed": true}
+{"frame": 52, "t": 5524, "phase": "route", "step": "reveal routing 224/1276 items", "placed": 78, "vias": 16, "unrouted": 270, "reconstructed": true}
+{"frame": 53, "t": 5524, "phase": "route", "step": "reveal routing 234/1276 items", "placed": 78, "vias": 17, "unrouted": 269, "reconstructed": true}
+{"frame": 54, "t": 5525, "phase": "route", "step": "reveal routing 244/1276 items", "placed": 78, "vias": 18, "unrouted": 264, "reconstructed": true}
+{"frame": 55, "t": 5526, "phase": "route", "step": "reveal routing 255/1276 items", "placed": 78, "vias": 21, "unrouted": 264, "reconstructed": true}
+{"frame": 56, "t": 5526, "phase": "route", "step": "reveal routing 265/1276 items", "placed": 78, "vias": 22, "unrouted": 263, "reconstructed": true}
+{"frame": 57, "t": 5527, "phase": "route", "step": "reveal routing 275/1276 items", "placed": 78, "vias": 23, "unrouted": 263, "reconstructed": true}
+{"frame": 58, "t": 5528, "phase": "route", "step": "reveal routing 285/1276 items", "placed": 78, "vias": 23, "unrouted": 263, "reconstructed": true}
+{"frame": 59, "t": 5529, "phase": "route", "step": "reveal routing 296/1276 items", "placed": 78, "vias": 25, "unrouted": 261, "reconstructed": true}
+{"frame": 60, "t": 5529, "phase": "route", "step": "reveal routing 306/1276 items", "placed": 78, "vias": 26, "unrouted": 259, "reconstructed": true}
+{"frame": 61, "t": 5530, "phase": "route", "step": "reveal routing 316/1276 items", "placed": 78, "vias": 26, "unrouted": 255, "reconstructed": true}
+{"frame": 62, "t": 5531, "phase": "route", "step": "reveal routing 326/1276 items", "placed": 78, "vias": 27, "unrouted": 256, "reconstructed": true}
+{"frame": 63, "t": 5531, "phase": "route", "step": "reveal routing 336/1276 items", "placed": 78, "vias": 27, "unrouted": 256, "reconstructed": true}
+{"frame": 64, "t": 5532, "phase": "route", "step": "reveal routing 347/1276 items", "placed": 78, "vias": 27, "unrouted": 256, "reconstructed": true}
+{"frame": 65, "t": 5533, "phase": "route", "step": "reveal routing 357/1276 items", "placed": 78, "vias": 30, "unrouted": 257, "reconstructed": true}
+{"frame": 66, "t": 5534, "phase": "route", "step": "reveal routing 367/1276 items", "placed": 78, "vias": 30, "unrouted": 254, "reconstructed": true}
+{"frame": 67, "t": 5534, "phase": "route", "step": "reveal routing 377/1276 items", "placed": 78, "vias": 31, "unrouted": 254, "reconstructed": true}
+{"frame": 68, "t": 5535, "phase": "route", "step": "reveal routing 387/1276 items", "placed": 78, "vias": 32, "unrouted": 252, "reconstructed": true}
+{"frame": 69, "t": 5536, "phase": "route", "step": "reveal routing 398/1276 items", "placed": 78, "vias": 33, "unrouted": 248, "reconstructed": true}
+{"frame": 70, "t": 5536, "phase": "route", "step": "reveal routing 408/1276 items", "placed": 78, "vias": 35, "unrouted": 248, "reconstructed": true}
+{"frame": 71, "t": 5537, "phase": "route", "step": "reveal routing 418/1276 items", "placed": 78, "vias": 35, "unrouted": 249, "reconstructed": true}
+{"frame": 72, "t": 5538, "phase": "route", "step": "reveal routing 428/1276 items", "placed": 78, "vias": 37, "unrouted": 247, "reconstructed": true}
+{"frame": 73, "t": 5538, "phase": "route", "step": "reveal routing 438/1276 items", "placed": 78, "vias": 38, "unrouted": 243, "reconstructed": true}
+{"frame": 74, "t": 5539, "phase": "route", "step": "reveal routing 449/1276 items", "placed": 78, "vias": 39, "unrouted": 243, "reconstructed": true}
+{"frame": 75, "t": 5539, "phase": "route", "step": "reveal routing 459/1276 items", "placed": 78, "vias": 41, "unrouted": 243, "reconstructed": true}
+{"frame": 76, "t": 5540, "phase": "route", "step": "reveal routing 469/1276 items", "placed": 78, "vias": 43, "unrouted": 242, "reconstructed": true}
+{"frame": 77, "t": 5541, "phase": "route", "step": "reveal routing 479/1276 items", "placed": 78, "vias": 43, "unrouted": 241, "reconstructed": true}
+{"frame": 78, "t": 5541, "phase": "route", "step": "reveal routing 489/1276 items", "placed": 78, "vias": 43, "unrouted": 239, "reconstructed": true}
+{"frame": 79, "t": 5542, "phase": "route", "step": "reveal routing 500/1276 items", "placed": 78, "vias": 43, "unrouted": 236, "reconstructed": true}
+{"frame": 80, "t": 5543, "phase": "route", "step": "reveal routing 510/1276 items", "placed": 78, "vias": 46, "unrouted": 234, "reconstructed": true}
+{"frame": 81, "t": 5543, "phase": "route", "step": "reveal routing 520/1276 items", "placed": 78, "vias": 46, "unrouted": 236, "reconstructed": true}
+{"frame": 82, "t": 5544, "phase": "route", "step": "reveal routing 530/1276 items", "placed": 78, "vias": 48, "unrouted": 234, "reconstructed": true}
+{"frame": 83, "t": 5545, "phase": "route", "step": "reveal routing 541/1276 items", "placed": 78, "vias": 49, "unrouted": 232, "reconstructed": true}
+{"frame": 84, "t": 5545, "phase": "route", "step": "reveal routing 551/1276 items", "placed": 78, "vias": 49, "unrouted": 233, "reconstructed": true}
+{"frame": 85, "t": 5546, "phase": "route", "step": "reveal routing 561/1276 items", "placed": 78, "vias": 51, "unrouted": 232, "reconstructed": true}
+{"frame": 86, "t": 5546, "phase": "route", "step": "reveal routing 571/1276 items", "placed": 78, "vias": 52, "unrouted": 230, "reconstructed": true}
+{"frame": 87, "t": 5547, "phase": "route", "step": "reveal routing 581/1276 items", "placed": 78, "vias": 53, "unrouted": 231, "reconstructed": true}
+{"frame": 88, "t": 5548, "phase": "route", "step": "reveal routing 592/1276 items", "placed": 78, "vias": 55, "unrouted": 230, "reconstructed": true}
+{"frame": 89, "t": 5548, "phase": "route", "step": "reveal routing 602/1276 items", "placed": 78, "vias": 59, "unrouted": 229, "reconstructed": true}
+{"frame": 90, "t": 5549, "phase": "route", "step": "reveal routing 612/1276 items", "placed": 78, "vias": 60, "unrouted": 230, "reconstructed": true}
+{"frame": 91, "t": 5550, "phase": "route", "step": "reveal routing 622/1276 items", "placed": 78, "vias": 62, "unrouted": 231, "reconstructed": true}
+{"frame": 92, "t": 5550, "phase": "route", "step": "reveal routing 632/1276 items", "placed": 78, "vias": 65, "unrouted": 231, "reconstructed": true}
+{"frame": 93, "t": 5551, "phase": "route", "step": "reveal routing 643/1276 items", "placed": 78, "vias": 68, "unrouted": 233, "reconstructed": true}
+{"frame": 94, "t": 5552, "phase": "route", "step": "reveal routing 653/1276 items", "placed": 78, "vias": 69, "unrouted": 232, "reconstructed": true}
+{"frame": 95, "t": 5552, "phase": "route", "step": "reveal routing 663/1276 items", "placed": 78, "vias": 70, "unrouted": 230, "reconstructed": true}
+{"frame": 96, "t": 5553, "phase": "route", "step": "reveal routing 673/1276 items", "placed": 78, "vias": 72, "unrouted": 227, "reconstructed": true}
+{"frame": 97, "t": 5554, "phase": "route", "step": "reveal routing 683/1276 items", "placed": 78, "vias": 72, "unrouted": 222, "reconstructed": true}
+{"frame": 98, "t": 5555, "phase": "route", "step": "reveal routing 694/1276 items", "placed": 78, "vias": 72, "unrouted": 215, "reconstructed": true}
+{"frame": 99, "t": 5555, "phase": "route", "step": "reveal routing 704/1276 items", "placed": 78, "vias": 73, "unrouted": 213, "reconstructed": true}
+{"frame": 100, "t": 5556, "phase": "route", "step": "reveal routing 714/1276 items", "placed": 78, "vias": 73, "unrouted": 213, "reconstructed": true}
+{"frame": 101, "t": 5557, "phase": "route", "step": "reveal routing 724/1276 items", "placed": 78, "vias": 74, "unrouted": 210, "reconstructed": true}
+{"frame": 102, "t": 5557, "phase": "route", "step": "reveal routing 734/1276 items", "placed": 78, "vias": 76, "unrouted": 208, "reconstructed": true}
+{"frame": 103, "t": 5558, "phase": "route", "step": "reveal routing 745/1276 items", "placed": 78, "vias": 77, "unrouted": 205, "reconstructed": true}
+{"frame": 104, "t": 5559, "phase": "route", "step": "reveal routing 755/1276 items", "placed": 78, "vias": 78, "unrouted": 203, "reconstructed": true}
+{"frame": 105, "t": 5560, "phase": "route", "step": "reveal routing 765/1276 items", "placed": 78, "vias": 80, "unrouted": 203, "reconstructed": true}
+{"frame": 106, "t": 5560, "phase": "route", "step": "reveal routing 775/1276 items", "placed": 78, "vias": 81, "unrouted": 201, "reconstructed": true}
+{"frame": 107, "t": 5561, "phase": "route", "step": "reveal routing 786/1276 items", "placed": 78, "vias": 82, "unrouted": 198, "reconstructed": true}
+{"frame": 108, "t": 5562, "phase": "route", "step": "reveal routing 796/1276 items", "placed": 78, "vias": 84, "unrouted": 196, "reconstructed": true}
+{"frame": 109, "t": 5563, "phase": "route", "step": "reveal routing 806/1276 items", "placed": 78, "vias": 86, "unrouted": 193, "reconstructed": true}
+{"frame": 110, "t": 5563, "phase": "route", "step": "reveal routing 816/1276 items", "placed": 78, "vias": 86, "unrouted": 192, "reconstructed": true}
+{"frame": 111, "t": 5564, "phase": "route", "step": "reveal routing 826/1276 items", "placed": 78, "vias": 89, "unrouted": 190, "reconstructed": true}
+{"frame": 112, "t": 5565, "phase": "route", "step": "reveal routing 837/1276 items", "placed": 78, "vias": 90, "unrouted": 188, "reconstructed": true}
+{"frame": 113, "t": 5566, "phase": "route", "step": "reveal routing 847/1276 items", "placed": 78, "vias": 93, "unrouted": 186, "reconstructed": true}
+{"frame": 114, "t": 5567, "phase": "route", "step": "reveal routing 857/1276 items", "placed": 78, "vias": 95, "unrouted": 186, "reconstructed": true}
+{"frame": 115, "t": 5567, "phase": "route", "step": "reveal routing 867/1276 items", "placed": 78, "vias": 97, "unrouted": 185, "reconstructed": true}
+{"frame": 116, "t": 5568, "phase": "route", "step": "reveal routing 877/1276 items", "placed": 78, "vias": 98, "unrouted": 183, "reconstructed": true}
+{"frame": 117, "t": 5569, "phase": "route", "step": "reveal routing 888/1276 items", "placed": 78, "vias": 100, "unrouted": 183, "reconstructed": true}
+{"frame": 118, "t": 5570, "phase": "route", "step": "reveal routing 898/1276 items", "placed": 78, "vias": 102, "unrouted": 182, "reconstructed": true}
+{"frame": 119, "t": 5570, "phase": "route", "step": "reveal routing 908/1276 items", "placed": 78, "vias": 104, "unrouted": 182, "reconstructed": true}
+{"frame": 120, "t": 5571, "phase": "route", "step": "reveal routing 918/1276 items", "placed": 78, "vias": 106, "unrouted": 181, "reconstructed": true}
+{"frame": 121, "t": 5572, "phase": "route", "step": "reveal routing 928/1276 items", "placed": 78, "vias": 108, "unrouted": 181, "reconstructed": true}
+{"frame": 122, "t": 5573, "phase": "route", "step": "reveal routing 939/1276 items", "placed": 78, "vias": 109, "unrouted": 180, "reconstructed": true}
+{"frame": 123, "t": 5574, "phase": "route", "step": "reveal routing 949/1276 items", "placed": 78, "vias": 109, "unrouted": 178, "reconstructed": true}
+{"frame": 124, "t": 5574, "phase": "route", "step": "reveal routing 959/1276 items", "placed": 78, "vias": 111, "unrouted": 177, "reconstructed": true}
+{"frame": 125, "t": 5575, "phase": "route", "step": "reveal routing 969/1276 items", "placed": 78, "vias": 113, "unrouted": 177, "reconstructed": true}
+{"frame": 126, "t": 5576, "phase": "route", "step": "reveal routing 979/1276 items", "placed": 78, "vias": 113, "unrouted": 174, "reconstructed": true}
+{"frame": 127, "t": 5577, "phase": "route", "step": "reveal routing 990/1276 items", "placed": 78, "vias": 115, "unrouted": 172, "reconstructed": true}
+{"frame": 128, "t": 5577, "phase": "route", "step": "reveal routing 1000/1276 items", "placed": 78, "vias": 118, "unrouted": 172, "reconstructed": true}
+{"frame": 129, "t": 5578, "phase": "route", "step": "reveal routing 1010/1276 items", "placed": 78, "vias": 118, "unrouted": 172, "reconstructed": true}
+{"frame": 130, "t": 5579, "phase": "route", "step": "reveal routing 1020/1276 items", "placed": 78, "vias": 119, "unrouted": 172, "reconstructed": true}
+{"frame": 131, "t": 5580, "phase": "route", "step": "reveal routing 1031/1276 items", "placed": 78, "vias": 120, "unrouted": 171, "reconstructed": true}
+{"frame": 132, "t": 5580, "phase": "route", "step": "reveal routing 1041/1276 items", "placed": 78, "vias": 121, "unrouted": 171, "reconstructed": true}
+{"frame": 133, "t": 5581, "phase": "route", "step": "reveal routing 1051/1276 items", "placed": 78, "vias": 122, "unrouted": 170, "reconstructed": true}
+{"frame": 134, "t": 5582, "phase": "route", "step": "reveal routing 1061/1276 items", "placed": 78, "vias": 124, "unrouted": 170, "reconstructed": true}
+{"frame": 135, "t": 5582, "phase": "route", "step": "reveal routing 1071/1276 items", "placed": 78, "vias": 127, "unrouted": 168, "reconstructed": true}
+{"frame": 136, "t": 5583, "phase": "route", "step": "reveal routing 1082/1276 items", "placed": 78, "vias": 130, "unrouted": 166, "reconstructed": true}
+{"frame": 137, "t": 5584, "phase": "route", "step": "reveal routing 1092/1276 items", "placed": 78, "vias": 131, "unrouted": 165, "reconstructed": true}
+{"frame": 138, "t": 5585, "phase": "route", "step": "reveal routing 1102/1276 items", "placed": 78, "vias": 133, "unrouted": 162, "reconstructed": true}
+{"frame": 139, "t": 5586, "phase": "route", "step": "reveal routing 1112/1276 items", "placed": 78, "vias": 135, "unrouted": 160, "reconstructed": true}
+{"frame": 140, "t": 5586, "phase": "route", "step": "reveal routing 1122/1276 items", "placed": 78, "vias": 135, "unrouted": 159, "reconstructed": true}
+{"frame": 141, "t": 5587, "phase": "route", "step": "reveal routing 1133/1276 items", "placed": 78, "vias": 135, "unrouted": 157, "reconstructed": true}
+{"frame": 142, "t": 5588, "phase": "route", "step": "reveal routing 1143/1276 items", "placed": 78, "vias": 136, "unrouted": 151, "reconstructed": true}
+{"frame": 143, "t": 5589, "phase": "route", "step": "reveal routing 1153/1276 items", "placed": 78, "vias": 141, "unrouted": 152, "reconstructed": true}
+{"frame": 144, "t": 5590, "phase": "route", "step": "reveal routing 1163/1276 items", "placed": 78, "vias": 151, "unrouted": 156, "reconstructed": true}
+{"frame": 145, "t": 5591, "phase": "route", "step": "reveal routing 1173/1276 items", "placed": 78, "vias": 161, "unrouted": 161, "reconstructed": true}
+{"frame": 146, "t": 5592, "phase": "route", "step": "reveal routing 1184/1276 items", "placed": 78, "vias": 172, "unrouted": 166, "reconstructed": true}
+{"frame": 147, "t": 5592, "phase": "route", "step": "reveal routing 1194/1276 items", "placed": 78, "vias": 182, "unrouted": 168, "reconstructed": true}
+{"frame": 148, "t": 5593, "phase": "route", "step": "reveal routing 1204/1276 items", "placed": 78, "vias": 192, "unrouted": 171, "reconstructed": true}
+{"frame": 149, "t": 5594, "phase": "route", "step": "reveal routing 1214/1276 items", "placed": 78, "vias": 202, "unrouted": 171, "reconstructed": true}
+{"frame": 150, "t": 5595, "phase": "route", "step": "reveal routing 1224/1276 items", "placed": 78, "vias": 212, "unrouted": 171, "reconstructed": true}
+{"frame": 151, "t": 5596, "phase": "route", "step": "reveal routing 1235/1276 items", "placed": 78, "vias": 223, "unrouted": 171, "reconstructed": true}
+{"frame": 152, "t": 5596, "phase": "route", "step": "reveal routing 1245/1276 items", "placed": 78, "vias": 233, "unrouted": 171, "reconstructed": true}
+{"frame": 153, "t": 5597, "phase": "route", "step": "reveal routing 1255/1276 items", "placed": 78, "vias": 243, "unrouted": 172, "reconstructed": true}
+{"frame": 154, "t": 5598, "phase": "route", "step": "reveal routing 1265/1276 items", "placed": 78, "vias": 253, "unrouted": 175, "reconstructed": true}
+{"frame": 155, "t": 5598, "phase": "route", "step": "reveal routing 1276/1276 items", "placed": 78, "vias": 264, "unrouted": 175, "reconstructed": true}
+{"frame": 156, "t": 5599, "phase": "pour", "step": "reveal pour step 1/5", "placed": 78, "vias": 264, "unrouted": 32, "reconstructed": true}
+{"frame": 157, "t": 5600, "phase": "pour", "step": "reveal pour step 2/5", "placed": 78, "vias": 264, "unrouted": 25, "reconstructed": true}
+{"frame": 158, "t": 5601, "phase": "pour", "step": "reveal pour step 3/5", "placed": 78, "vias": 264, "unrouted": 16, "reconstructed": true}
+{"frame": 159, "t": 5602, "phase": "pour", "step": "reveal pour step 4/5", "placed": 78, "vias": 264, "unrouted": 10, "reconstructed": true}
+{"frame": 160, "t": 5603, "phase": "pour", "step": "reveal pour step 5/5", "placed": 78, "vias": 264, "unrouted": 0, "reconstructed": true}

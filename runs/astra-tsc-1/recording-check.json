@@ -1,0 +1,20 @@
+{
+  "total": 293,
+  "phases": {
+    "place": 78,
+    "route": 209,
+    "pour": 6
+  },
+  "reconstructed": true,
+  "baseline_after_placement": 315,
+  "open_after_each_pour": [
+    42,
+    29,
+    26,
+    6,
+    6,
+    0
+  ],
+  "final_plot_matches_board": true,
+  "timestamps": "elapsed seconds since contest run start at SVG export"
+}

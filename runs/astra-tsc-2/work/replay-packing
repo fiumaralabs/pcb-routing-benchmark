@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+mkdir -p tmp
+export TMPDIR="$PWD/tmp"
+node --input-type=module - <<'JS'
+import {solve} from './place.mjs'
+import {load} from './rlib.mjs'
+import assert from 'node:assert/strict'
+const solution=load('../solution.json')
+const replay=solve(solution.o)
+assert.deepEqual(replay.prefix,solution.prefix)
+console.log('PackSolver2 reproduced all',solution.prefix.length,'component transforms')
+JS

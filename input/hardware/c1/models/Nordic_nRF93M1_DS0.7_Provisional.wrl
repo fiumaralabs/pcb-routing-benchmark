@@ -1,0 +1,3 @@
+#VRML V2.0 utf8
+# Approximate preview envelope, not mechanical qualification.
+Transform { translation 0 -0 0.511811 children [ Shape { appearance Appearance { material Material { diffuseColor .65 .65 .67 } } geometry Box { size 7.00787 6.25984 1.02362 } } ] }

@@ -1,0 +1,21 @@
+#!/bin/sh
+# Regenerate in work/out. The submitted project in ../out is never overwritten.
+set -eu
+cd "$(dirname "$0")"
+mkdir -p logs trials tmp
+export TMPDIR="$PWD/tmp" PYTHONDONTWRITEBYTECODE=1
+if [ ! -e out ]; then cp -R input/hardware/c1 out; fi
+if [ -L out ]; then echo "Use a separate working copy in work/out"; exit 1; fi
+./fill ../solution.json solution
+./check
+./kp read.py out/c1.kicad_pcb >trials/checked-pads.json
+./kp validate_board.py >logs/replay-measurements
+node corroborate.mjs
+python3 - <<'PY'
+import json
+a=json.load(open('../verification.json'))
+b=json.load(open('verification.json'))
+print('Exact saved board hash match', a.pop('board_sha256')==b.pop('board_sha256'))
+assert a==b
+print('All geometry and measurement checks match the submitted project.')
+PY

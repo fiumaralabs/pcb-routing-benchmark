@@ -1,0 +1,651 @@
+{
+  "P": {
+    "id": "P",
+    "submission": {
+      "board_exists": true,
+      "project_exists": true,
+      "schematic_exists": true,
+      "schematic_changes": []
+    },
+    "board": {
+      "outline_valid": true,
+      "width_mm": 33.0,
+      "height_mm": 31.0,
+      "area_mm2": 1023.0,
+      "copper_layers": 6
+    },
+    "footprints": {
+      "total": 78,
+      "top": 78,
+      "bottom": 0,
+      "missing_references": [],
+      "extra_references": []
+    },
+    "pad_geometry_changes": [],
+    "j20": {
+      "identical_relative_positions_numbering_nets": true,
+      "input_pad_count": 62,
+      "submitted_pad_count": 62
+    },
+    "netlist_pad_mismatches": [],
+    "routing": {
+      "via_count": 190,
+      "via_sizes": {
+        "0.300/0.150 mm": 190
+      },
+      "segments": 4931,
+      "track_length_mm": 1843.8524036798653,
+      "length_mm_per_layer": {
+        "F.Cu": 702.5121745043431,
+        "In1.Cu": 255.3306713810791,
+        "In2.Cu": 215.8465028234074,
+        "In3.Cu": 221.9074226765699,
+        "In4.Cu": 218.1801229313505,
+        "B.Cu": 230.07550936311543
+      },
+      "zones_per_layer": {
+        "F.Cu": 1,
+        "In1.Cu": 1,
+        "In2.Cu": 0,
+        "In3.Cu": 0,
+        "In4.Cu": 0,
+        "B.Cu": 0
+      }
+    },
+    "ground_stitching": {
+      "gnd_vias": 24,
+      "vias_per_cm2": 2.3460410557184748,
+      "definition": "All GND-net vias, including functional ground vias; not only dedicated stitching."
+    },
+    "rf": {
+      "paths": {
+        "J1": {
+          "nets": [
+            "/Modem and SIM/LTE_ANT"
+          ],
+          "source_pins": [
+            {
+              "ref": "U3",
+              "pin": "35",
+              "pinfunction": "ANT_35",
+              "pintype": "passive"
+            }
+          ]
+        },
+        "J2": {
+          "nets": [
+            "/Host and flash/BLE_UFL",
+            "/Host and flash/HOST_RF",
+            "/Host and flash/RF_MATCH1",
+            "/Host and flash/RF_MATCH2"
+          ],
+          "source_pins": [
+            {
+              "ref": "U5",
+              "pin": "31",
+              "pinfunction": "ANT_31",
+              "pintype": "passive"
+            }
+          ]
+        },
+        "J10": {
+          "nets": [
+            "/GNSS/GNSS_ANT"
+          ],
+          "source_pins": [
+            {
+              "ref": "U10",
+              "pin": "B9",
+              "pinfunction": "RF_IN_B9",
+              "pintype": "input"
+            }
+          ]
+        }
+      },
+      "nets": {
+        "/GNSS/GNSS_ANT": {
+          "vias": 0,
+          "length_mm": 1.5880715419392843,
+          "segments": 4,
+          "widths_mm": [
+            0.1
+          ],
+          "length_mm_per_layer": {
+            "F.Cu": 1.5880715419392843,
+            "In1.Cu": 0,
+            "In2.Cu": 0,
+            "In3.Cu": 0,
+            "In4.Cu": 0,
+            "B.Cu": 0
+          },
+          "gnd_reference_centerline_pct": 100.0000000000003,
+          "gnd_reference_full_width_pct": 100.0000000000003
+        },
+        "/Host and flash/BLE_UFL": {
+          "vias": 0,
+          "length_mm": 8.99867515673303,
+          "segments": 21,
+          "widths_mm": [
+            0.1
+          ],
+          "length_mm_per_layer": {
+            "F.Cu": 8.99867515673303,
+            "In1.Cu": 0,
+            "In2.Cu": 0,
+            "In3.Cu": 0,
+            "In4.Cu": 0,
+            "B.Cu": 0
+          },
+          "gnd_reference_centerline_pct": 93.20754777574935,
+          "gnd_reference_full_width_pct": 92.12827209804017
+        },
+        "/Host and flash/HOST_RF": {
+          "vias": 2,
+          "length_mm": 2.4398133011307523,
+          "segments": 4,
+          "widths_mm": [
+            0.1
+          ],
+          "length_mm_per_layer": {
+            "F.Cu": 1.0605384453235942,
+            "In1.Cu": 0,
+            "In2.Cu": 1.3792748558071581,
+            "In3.Cu": 0,
+            "In4.Cu": 0,
+            "B.Cu": 0
+          },
+          "gnd_reference_centerline_pct": 18.777928692595616,
+          "gnd_reference_full_width_pct": 14.371265853173684
+        },
+        "/Host and flash/RF_MATCH1": {
+          "vias": 0,
+          "length_mm": 1.806283004278867,
+          "segments": 8,
+          "widths_mm": [
+            0.199
+          ],
+          "length_mm_per_layer": {
+            "F.Cu": 1.806283004278867,
+            "In1.Cu": 0,
+            "In2.Cu": 0,
+            "In3.Cu": 0,
+            "In4.Cu": 0,
+            "B.Cu": 0
+          },
+          "gnd_reference_centerline_pct": 57.81854488664132,
+          "gnd_reference_full_width_pct": 30.72632276190152
+        },
+        "/Host and flash/RF_MATCH2": {
+          "vias": 0,
+          "length_mm": 1.7725210360307901,
+          "segments": 3,
+          "widths_mm": [
+            0.199
+          ],
+          "length_mm_per_layer": {
+            "F.Cu": 1.7725210360307901,
+            "In1.Cu": 0,
+            "In2.Cu": 0,
+            "In3.Cu": 0,
+            "In4.Cu": 0,
+            "B.Cu": 0
+          },
+          "gnd_reference_centerline_pct": 58.293395799756745,
+          "gnd_reference_full_width_pct": 38.470276892782614
+        },
+        "/Modem and SIM/LTE_ANT": {
+          "vias": 0,
+          "length_mm": 3.581194159372554,
+          "segments": 2,
+          "widths_mm": [
+            0.199
+          ],
+          "length_mm_per_layer": {
+            "F.Cu": 3.581194159372554,
+            "In1.Cu": 0,
+            "In2.Cu": 0,
+            "In3.Cu": 0,
+            "In4.Cu": 0,
+            "B.Cu": 0
+          },
+          "gnd_reference_centerline_pct": 100.00000000000011,
+          "gnd_reference_full_width_pct": 100.00000000000011
+        }
+      },
+      "method": "Intersect routed RF centerlines with saved filled GND copper on the next deeper stack layer. Includes GND tracks/pads/vias and subtracts drills. Full-width check erodes GND by half trace width. B.Cu has no next deeper layer. No refill. These percentages do not establish impedance or connected source-to-connector paths."
+    },
+    "decoupling": {
+      "capacitors": [
+        {
+          "reference": "C1",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 2.0809923451622785,
+          "nearest_ic": "U3",
+          "nearest_pin": "43",
+          "pin_function": "VDD_43",
+          "status": "matched"
+        },
+        {
+          "reference": "C2",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 3.6375146601437853,
+          "nearest_ic": "U3",
+          "nearest_pin": "43",
+          "pin_function": "VDD_43",
+          "status": "matched"
+        },
+        {
+          "reference": "C22",
+          "pad": "1",
+          "net": "MODEM_IO_1V8",
+          "distance_mm": 15.430512953884614,
+          "nearest_ic": "U3",
+          "nearest_pin": "24",
+          "pin_function": "LDO_OUT_24",
+          "status": "matched"
+        },
+        {
+          "reference": "C23",
+          "pad": "1",
+          "net": "/SIM1_CLK",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C24",
+          "pad": "1",
+          "net": "/SIM1_RST",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C25",
+          "pad": "1",
+          "net": "/SIM1_IO",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C26",
+          "pad": "1",
+          "net": "/SIM1_VOUT",
+          "distance_mm": 24.00790842866986,
+          "nearest_ic": "U3",
+          "nearest_pin": "14",
+          "pin_function": "SIM1_VOUT_14",
+          "status": "matched"
+        },
+        {
+          "reference": "C27",
+          "pad": "1",
+          "net": "/SIM2_CLK",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C28",
+          "pad": "1",
+          "net": "/SIM2_RST",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C29",
+          "pad": "1",
+          "net": "/SIM2_IO",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C3",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 4.824966781518908,
+          "nearest_ic": "U3",
+          "nearest_pin": "42",
+          "pin_function": "VDD_42",
+          "status": "matched"
+        },
+        {
+          "reference": "C30",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 3.5106346121521996,
+          "nearest_ic": "U5",
+          "nearest_pin": "36",
+          "pin_function": "VDD_36",
+          "status": "matched"
+        },
+        {
+          "reference": "C31",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 2.7685463279564333,
+          "nearest_ic": "U5",
+          "nearest_pin": "10",
+          "pin_function": "VDD_10",
+          "status": "matched"
+        },
+        {
+          "reference": "C32",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 3.957956422440751,
+          "nearest_ic": "U5",
+          "nearest_pin": "22",
+          "pin_function": "VDD_22",
+          "status": "matched"
+        },
+        {
+          "reference": "C33",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 2.263239001970628,
+          "nearest_ic": "U5",
+          "nearest_pin": "36",
+          "pin_function": "VDD_36",
+          "status": "matched"
+        },
+        {
+          "reference": "C34",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 3.291471304757344,
+          "nearest_ic": "U5",
+          "nearest_pin": "36",
+          "pin_function": "VDD_36",
+          "status": "matched"
+        },
+        {
+          "reference": "C35",
+          "pad": "1",
+          "net": "/Host and flash/HOST_DECD",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C36",
+          "pad": "1",
+          "net": "/Host and flash/HOST_DECA",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C37",
+          "pad": "1",
+          "net": "/Host and flash/HOST_DECA",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C39",
+          "pad": "1",
+          "net": "/Host and flash/HOST_DECA",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C4",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 1.6740029309296296,
+          "nearest_ic": "U3",
+          "nearest_pin": "42",
+          "pin_function": "VDD_42",
+          "status": "matched"
+        },
+        {
+          "reference": "C40",
+          "pad": "1",
+          "net": "/Host and flash/RF_MATCH1",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C41",
+          "pad": "1",
+          "net": "/Host and flash/RF_MATCH2",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C42",
+          "pad": "1",
+          "net": "/Host and flash/BLE_UFL",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C43",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 1.935967060383259,
+          "nearest_ic": "U8",
+          "nearest_pin": "8",
+          "pin_function": "VCC_8",
+          "status": "matched"
+        },
+        {
+          "reference": "C44",
+          "pad": "1",
+          "net": "/Host and flash/HOST_RESET_IC",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C45",
+          "pad": "1",
+          "net": "/Carrier pads/HOST_nRESET",
+          "distance_mm": null,
+          "nearest_ic": null,
+          "nearest_pin": null,
+          "pin_function": null,
+          "status": "no IC power pin on this net"
+        },
+        {
+          "reference": "C5",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 2.4164663897437064,
+          "nearest_ic": "U3",
+          "nearest_pin": "42",
+          "pin_function": "VDD_42",
+          "status": "matched"
+        },
+        {
+          "reference": "C6",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 2.9180105916122,
+          "nearest_ic": "U3",
+          "nearest_pin": "42",
+          "pin_function": "VDD_42",
+          "status": "matched"
+        },
+        {
+          "reference": "C7",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 3.286612565052501,
+          "nearest_ic": "U3",
+          "nearest_pin": "42",
+          "pin_function": "VDD_42",
+          "status": "matched"
+        },
+        {
+          "reference": "C8",
+          "pad": "1",
+          "net": "VIN",
+          "distance_mm": 2.400032551862584,
+          "nearest_ic": "U1",
+          "nearest_pin": "2",
+          "pin_function": "VIN_2",
+          "status": "matched"
+        },
+        {
+          "reference": "C80",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 1.18971343932772,
+          "nearest_ic": "U10",
+          "nearest_pin": "J4",
+          "pin_function": "V_IO_J4",
+          "status": "matched"
+        },
+        {
+          "reference": "C81",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 1.8998398110674992,
+          "nearest_ic": "U10",
+          "nearest_pin": "J4",
+          "pin_function": "V_IO_J4",
+          "status": "matched"
+        },
+        {
+          "reference": "C9",
+          "pad": "1",
+          "net": "VDD_HOST_1V8",
+          "distance_mm": 6.184782923434093,
+          "nearest_ic": "U10",
+          "nearest_pin": "J4",
+          "pin_function": "V_IO_J4",
+          "status": "matched"
+        }
+      ],
+      "matched_count": 19,
+      "unmatched_count": 15,
+      "median_mm": 2.9180105916122,
+      "max_mm": 24.00790842866986,
+      "method": "Straight-line pad-center distance to nearest U-reference pin typed power_in or power_out in input netlist on the same net. RF/other shunt caps without such pins remain listed as unmatched. Not routed loop inductance."
+    },
+    "placement_checks": {
+      "courtyard_overlaps": [],
+      "missing_courtyards": [],
+      "within_0_5mm_castellation": [],
+      "method": "Geometric courtyard intersections, excluding J20. Castellation distance uses part courtyard to J20 top copper only; underside-only interior ground lands are excluded. This is a conservative assembly envelope proxy for body clearance."
+    },
+    "rules": {
+      "severity_changes": [],
+      "design_rule_changes": [],
+      "net_settings_changes": [],
+      "drc_exclusions": [],
+      "custom_rules_changed": false
+    },
+    "drc_submitted": {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 0,
+      "errors": 1,
+      "warnings": 76,
+      "errors_by_type": {
+        "copper_edge_clearance": 1
+      },
+      "warnings_by_type": {
+        "silk_overlap": 25,
+        "silk_over_copper": 50,
+        "copper_sliver": 1
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    "drc_baseline": {
+      "returncode": 0,
+      "available": true,
+      "unconnected": 0,
+      "errors": 1,
+      "warnings": 76,
+      "errors_by_type": {
+        "copper_edge_clearance": 1
+      },
+      "warnings_by_type": {
+        "silk_overlap": 25,
+        "silk_over_copper": 50,
+        "copper_sliver": 1
+      },
+      "parity": 0,
+      "parity_by_type": {},
+      "excluded": 0
+    },
+    "status": "not complete",
+    "render": {
+      "F.Cu": {
+        "returncode": 0,
+        "pixels_per_mm": 40
+      },
+      "In1.Cu": {
+        "returncode": 0,
+        "pixels_per_mm": 40
+      },
+      "In2.Cu": {
+        "returncode": 0,
+        "pixels_per_mm": 40
+      },
+      "In3.Cu": {
+        "returncode": 0,
+        "pixels_per_mm": 40
+      },
+      "In4.Cu": {
+        "returncode": 0,
+        "pixels_per_mm": 40
+      },
+      "B.Cu": {
+        "returncode": 0,
+        "pixels_per_mm": 40
+      },
+      "top3d": {
+        "returncode": 0
+      },
+      "combined": {
+        "pixels_per_mm": 40,
+        "method": "All six copper layers, translucent saved zone fills, opaque tracks and front pads, courtyard outlines and reference labels. Fixed palette and 40 px/mm."
+      }
+    },
+    "wall_clock_seconds": 8524.0
+  }
+}

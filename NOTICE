@@ -1,0 +1,20 @@
+Copyright 2026 Fiumara Labs
+
+Benchmark software, prompts, documentation and results authored for this project: MIT (LICENSE).
+
+Hardware design source: CERN-OHL-S-2.0 (LICENSES/CERN-OHL-S-2.0.txt).
+This covers the SOM-C1 schematics, custom footprints, symbols, netlists, BOM,
+board files, approximate 3D envelopes, and derived design data including
+routing geometry and manufacturing design descriptions, wherever stored.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-S v2 for applicable conditions.
+Source location: https://github.com/fiumaralabs/pcb-routing-benchmark
+
+Third-party packages, KiCad stock library material, manufacturer data and marks
+remain under their respective terms. No third-party affiliation or endorsement
+is implied. No dependency installations or vendor document collections are included.

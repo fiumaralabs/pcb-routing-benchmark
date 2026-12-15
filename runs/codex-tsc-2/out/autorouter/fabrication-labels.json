@@ -1,0 +1,728 @@
+[
+  {
+    "componentId": "U3",
+    "center": {
+      "x": -2,
+      "y": -5.324999999999999
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "J1",
+    "center": {
+      "x": -8.600000000000001,
+      "y": 5.725000000000001
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "U5",
+    "center": {
+      "x": -2.625000000000001,
+      "y": 9.288750000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "L4",
+    "center": {
+      "x": 1.4499999999999993,
+      "y": 9.808750000000003
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C40",
+    "center": {
+      "x": 2.249999999999999,
+      "y": 10.448750000000004
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "L5",
+    "center": {
+      "x": 3.049999999999999,
+      "y": 10.448750000000004
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C41",
+    "center": {
+      "x": 3.8499999999999988,
+      "y": 11.088750000000003
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "L6",
+    "center": {
+      "x": 4.649999999999999,
+      "y": 11.088750000000003
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "J2",
+    "center": {
+      "x": 7.3999999999999995,
+      "y": 11.408750000000003
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "U8",
+    "center": {
+      "x": 10.629999999999999,
+      "y": -7.991250000000001
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "Q1",
+    "center": {
+      "x": 0.2999999999999998,
+      "y": 4.1750000000000025
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "U1",
+    "center": {
+      "x": -12.4,
+      "y": 2.0631249999999994
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "Y1",
+    "center": {
+      "x": 3.0999999999999996,
+      "y": 8.198750000000004
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R32",
+    "center": {
+      "x": 7.75,
+      "y": -2.651250000000001
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R21",
+    "center": {
+      "x": 8.13,
+      "y": -12.424999999999999
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R30",
+    "center": {
+      "x": -5.550000000000002,
+      "y": 4.665781250000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C27",
+    "center": {
+      "x": 10.629999999999999,
+      "y": -3.941250000000001
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C29",
+    "center": {
+      "x": 9.02,
+      "y": -2.651250000000001
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C31",
+    "center": {
+      "x": -11.9,
+      "y": 3.4631249999999993
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "L3",
+    "center": {
+      "x": -7,
+      "y": 12.226250000000004
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C34",
+    "center": {
+      "x": 8.67,
+      "y": -1.501250000000001
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R31",
+    "center": {
+      "x": 11.9,
+      "y": -3.361250000000001
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R72",
+    "center": {
+      "x": -1.35,
+      "y": 4.631875000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R73",
+    "center": {
+      "x": 1.9499999999999993,
+      "y": 3.775000000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C80",
+    "center": {
+      "x": 10.030000000000001,
+      "y": -1.7412500000000013
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R25",
+    "center": {
+      "x": -2.62,
+      "y": 4.355000000000002
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R74",
+    "center": {
+      "x": -11.55,
+      "y": -3.4449999999999985
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C8",
+    "center": {
+      "x": -13.400000000000002,
+      "y": 0.3131249999999993
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R22",
+    "center": {
+      "x": 8.13,
+      "y": -13.505
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C37",
+    "center": {
+      "x": 1.449999999999999,
+      "y": 11.577500000000004
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R67",
+    "center": {
+      "x": 2.1799999999999997,
+      "y": 4.695000000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C28",
+    "center": {
+      "x": -3.89,
+      "y": 4.865000000000002
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C22",
+    "center": {
+      "x": 4.159999999999999,
+      "y": 3.9750000000000023
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "FB2",
+    "center": {
+      "x": -1.7935000000000008,
+      "y": 13.363750000000003
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C43",
+    "center": {
+      "x": 13.17,
+      "y": -2.021250000000001
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C45",
+    "center": {
+      "x": 10.629999999999999,
+      "y": -12.041250000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C39",
+    "center": {
+      "x": -3.2935000000000008,
+      "y": 13.363750000000003
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C9",
+    "center": {
+      "x": -12.350000000000001,
+      "y": 4.668125
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C4",
+    "center": {
+      "x": -13.43416666666667,
+      "y": -1.4318749999999993
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C26",
+    "center": {
+      "x": 11.78,
+      "y": -12.391250000000001
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C33",
+    "center": {
+      "x": 13.84,
+      "y": -3.171250000000001
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R71",
+    "center": {
+      "x": 1.4499999999999988,
+      "y": 5.965000000000002
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C44",
+    "center": {
+      "x": 2.599999999999999,
+      "y": 11.598750000000003
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R70",
+    "center": {
+      "x": 2.5999999999999988,
+      "y": 6.298750000000004
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C35",
+    "center": {
+      "x": -0.29350000000000076,
+      "y": 13.363750000000003
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R80",
+    "center": {
+      "x": 6.25,
+      "y": 5.258749999999997
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R91",
+    "center": {
+      "x": 1.539166666666666,
+      "y": 13.483750000000004
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R34",
+    "center": {
+      "x": 10.399999999999999,
+      "y": -12.961250000000001
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R24",
+    "center": {
+      "x": 7.749999999999999,
+      "y": -0.691250000000001
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C36",
+    "center": {
+      "x": 2.9191666666666656,
+      "y": 12.748750000000003
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R27",
+    "center": {
+      "x": 5.33,
+      "y": 6.298749999999997
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C42",
+    "center": {
+      "x": 4.300000000000001,
+      "y": 12.238750000000003
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R26",
+    "center": {
+      "x": 4.87,
+      "y": 7.798749999999997
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R33",
+    "center": {
+      "x": 7.550000000000001,
+      "y": 2.233749999999998
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C7",
+    "center": {
+      "x": -12.110000000000001,
+      "y": -7.151874999999998
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C32",
+    "center": {
+      "x": 6.71,
+      "y": 6.528749999999997
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R68",
+    "center": {
+      "x": -3.89,
+      "y": 3.775000000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R90",
+    "center": {
+      "x": -9.635,
+      "y": 12.445000000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C25",
+    "center": {
+      "x": 12.567499999999999,
+      "y": -13.541250000000002
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C30",
+    "center": {
+      "x": -12.065000000000001,
+      "y": 12.675000000000002
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R69",
+    "center": {
+      "x": 5.79,
+      "y": 8.028749999999997
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C23",
+    "center": {
+      "x": 12.929999999999998,
+      "y": -12.74125
+    },
+    "ccwRotationDegrees": 0,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R23",
+    "center": {
+      "x": 14.2,
+      "y": -12.983125000000001
+    },
+    "ccwRotationDegrees": 270,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R66",
+    "center": {
+      "x": -11.88,
+      "y": 6.4331249999999995
+    },
+    "ccwRotationDegrees": 180,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "R75",
+    "center": {
+      "x": -14.030000000000001,
+      "y": -10.366874999999997
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  },
+  {
+    "componentId": "C24",
+    "center": {
+      "x": 14.429999999999998,
+      "y": -11.253125000000002
+    },
+    "ccwRotationDegrees": 90,
+    "layer": "F.Fab",
+    "font_mm": 0.6,
+    "thickness_mm": 0.1
+  }
+]

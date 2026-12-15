@@ -1,0 +1,219 @@
+{"frame": 0, "t": 4342.2, "phase": "place", "step": "board outline", "placed": 0, "vias": 0, "unrouted": 315}
+{"frame": 1, "t": 4342.7, "phase": "place", "step": "J20 castellations + outline", "placed": 1, "vias": 0, "unrouted": 314}
+{"frame": 2, "t": 4343.3, "phase": "place", "step": "U3 modem", "placed": 2, "vias": 0, "unrouted": 314}
+{"frame": 3, "t": 4343.8, "phase": "place", "step": "J1 LTE U.FL", "placed": 3, "vias": 0, "unrouted": 314}
+{"frame": 4, "t": 4344.3, "phase": "place", "step": "modem VIN bank", "placed": 9, "vias": 0, "unrouted": 314}
+{"frame": 5, "t": 4344.8, "phase": "place", "step": "modem debug R", "placed": 11, "vias": 0, "unrouted": 314}
+{"frame": 6, "t": 4345.3, "phase": "place", "step": "SIM2 filter", "placed": 17, "vias": 0, "unrouted": 314}
+{"frame": 7, "t": 4345.9, "phase": "place", "step": "modem IO cap", "placed": 18, "vias": 0, "unrouted": 314}
+{"frame": 8, "t": 4346.4, "phase": "place", "step": "U5 host", "placed": 19, "vias": 0, "unrouted": 314}
+{"frame": 9, "t": 4346.9, "phase": "place", "step": "U5 DC/DC + DEC", "placed": 25, "vias": 0, "unrouted": 314}
+{"frame": 10, "t": 4347.4, "phase": "place", "step": "U5 VDD caps", "placed": 30, "vias": 0, "unrouted": 314}
+{"frame": 11, "t": 4347.9, "phase": "place", "step": "Y1 32 MHz", "placed": 31, "vias": 0, "unrouted": 314}
+{"frame": 12, "t": 4348.4, "phase": "place", "step": "BLE match + J2", "placed": 38, "vias": 0, "unrouted": 314}
+{"frame": 13, "t": 4348.9, "phase": "place", "step": "reset network", "placed": 42, "vias": 0, "unrouted": 314}
+{"frame": 14, "t": 4349.4, "phase": "place", "step": "modem UART R", "placed": 48, "vias": 0, "unrouted": 314}
+{"frame": 15, "t": 4349.9, "phase": "place", "step": "Y2 32k", "placed": 49, "vias": 0, "unrouted": 314}
+{"frame": 16, "t": 4350.4, "phase": "place", "step": "U8 flash + its decoupling", "placed": 54, "vias": 0, "unrouted": 314}
+{"frame": 17, "t": 4350.9, "phase": "place", "step": "I2C pull-ups + 1V8 DNP caps", "placed": 58, "vias": 0, "unrouted": 314}
+{"frame": 18, "t": 4351.6, "phase": "place", "step": "GNSS", "placed": 62, "vias": 0, "unrouted": 314}
+{"frame": 19, "t": 4352.7, "phase": "place", "step": "modem POWERKEY/RESET", "placed": 65, "vias": 0, "unrouted": 314}
+{"frame": 20, "t": 4353.6, "phase": "place", "step": "buck 1V8", "placed": 70, "vias": 0, "unrouted": 315}
+{"frame": 21, "t": 4354.4, "phase": "place", "step": "SIM1 filter", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": 22, "t": 4355.6, "phase": "route", "step": "GND reference planes In1/In4", "placed": 78, "vias": 0, "unrouted": 298}
+{"frame": 23, "t": 4356.2, "phase": "route", "step": "LTE feed J1-U3", "placed": 78, "vias": 0, "unrouted": 297}
+{"frame": 24, "t": 4356.8, "phase": "route", "step": "BLE match chain U5-L4-L5-L6-J2", "placed": 78, "vias": 0, "unrouted": 290}
+{"frame": 25, "t": 4357.7, "phase": "route", "step": "GNSS feed J10-U10", "placed": 78, "vias": 0, "unrouted": 289}
+{"frame": 26, "t": 4358.4, "phase": "route", "step": "VIN feed zone + modem bank", "placed": 78, "vias": 0, "unrouted": 280}
+{"frame": 27, "t": 4359.0, "phase": "route", "step": "thermal vias U5/U8 exposed pads", "placed": 78, "vias": 9, "unrouted": 276}
+{"frame": 28, "t": 4359.6, "phase": "route", "step": "GND fanout 12", "placed": 78, "vias": 21, "unrouted": 264}
+{"frame": 29, "t": 4360.2, "phase": "route", "step": "GND fanout 24", "placed": 78, "vias": 33, "unrouted": 252}
+{"frame": 30, "t": 4360.7, "phase": "route", "step": "GND fanout 36", "placed": 78, "vias": 45, "unrouted": 240}
+{"frame": 31, "t": 4361.2, "phase": "route", "step": "GND fanout 48", "placed": 78, "vias": 57, "unrouted": 228}
+{"frame": 32, "t": 4361.7, "phase": "route", "step": "GND fanout 60", "placed": 78, "vias": 69, "unrouted": 215}
+{"frame": 33, "t": 4362.2, "phase": "route", "step": "GND fanout 72", "placed": 78, "vias": 81, "unrouted": 200}
+{"frame": 34, "t": 4362.7, "phase": "route", "step": "GND fanout 84", "placed": 78, "vias": 93, "unrouted": 188}
+{"frame": 35, "t": 4363.2, "phase": "route", "step": "GND fanout 96", "placed": 78, "vias": 105, "unrouted": 174}
+{"frame": 36, "t": 4363.7, "phase": "route", "step": "GND fanout 108", "placed": 78, "vias": 117, "unrouted": 163}
+{"frame": 37, "t": 4364.2, "phase": "route", "step": "GND fanout 120", "placed": 78, "vias": 129, "unrouted": 150}
+{"frame": 38, "t": 4364.7, "phase": "route", "step": "GND fanout 132", "placed": 78, "vias": 141, "unrouted": 141}
+{"frame": 39, "t": 4365.2, "phase": "route", "step": "GND fanout complete", "placed": 78, "vias": 149, "unrouted": 137}
+{"frame": 40, "t": 4487.0, "phase": "route", "step": "autoroute: VIN", "placed": 78, "vias": 149, "unrouted": 136, "reconstructed": true}
+{"frame": 41, "t": 4487.3, "phase": "route", "step": "autoroute: VIN", "placed": 78, "vias": 151, "unrouted": 135, "reconstructed": true}
+{"frame": 42, "t": 4487.6, "phase": "route", "step": "autoroute: VIN", "placed": 78, "vias": 152, "unrouted": 133, "reconstructed": true}
+{"frame": 43, "t": 4487.9, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 135, "reconstructed": true}
+{"frame": 44, "t": 4488.2, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 135, "reconstructed": true}
+{"frame": 45, "t": 4488.5, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 135, "reconstructed": true}
+{"frame": 46, "t": 4488.8, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 134, "reconstructed": true}
+{"frame": 47, "t": 4489.1, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 134, "reconstructed": true}
+{"frame": 48, "t": 4489.4, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 131, "reconstructed": true}
+{"frame": 49, "t": 4489.7, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 131, "reconstructed": true}
+{"frame": 50, "t": 4490.0, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 130, "reconstructed": true}
+{"frame": 51, "t": 4490.3, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 126, "reconstructed": true}
+{"frame": 52, "t": 4490.6, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 124, "reconstructed": true}
+{"frame": 53, "t": 4490.9, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 120, "reconstructed": true}
+{"frame": 54, "t": 4491.3, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 117, "reconstructed": true}
+{"frame": 55, "t": 4491.7, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 114, "reconstructed": true}
+{"frame": 56, "t": 4492.3, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 152, "unrouted": 111, "reconstructed": true}
+{"frame": 57, "t": 4492.8, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 155, "unrouted": 111, "reconstructed": true}
+{"frame": 58, "t": 4493.5, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 157, "unrouted": 112, "reconstructed": true}
+{"frame": 59, "t": 4494.0, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 157, "unrouted": 110, "reconstructed": true}
+{"frame": 60, "t": 4494.7, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 157, "unrouted": 110, "reconstructed": true}
+{"frame": 61, "t": 4495.3, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 157, "unrouted": 109, "reconstructed": true}
+{"frame": 62, "t": 4495.9, "phase": "route", "step": "autoroute: VDD_HOST_1V8", "placed": 78, "vias": 157, "unrouted": 107, "reconstructed": true}
+{"frame": 63, "t": 4496.5, "phase": "route", "step": "autoroute: GNSS_RESERVED_LINK", "placed": 78, "vias": 157, "unrouted": 106, "reconstructed": true}
+{"frame": 64, "t": 4497.0, "phase": "route", "step": "autoroute: U1_SW", "placed": 78, "vias": 157, "unrouted": 105, "reconstructed": true}
+{"frame": 65, "t": 4497.5, "phase": "route", "step": "autoroute: MODEM_IO_1V8", "placed": 78, "vias": 157, "unrouted": 104, "reconstructed": true}
+{"frame": 66, "t": 4498.0, "phase": "route", "step": "autoroute: HOST_DCC", "placed": 78, "vias": 157, "unrouted": 103, "reconstructed": true}
+{"frame": 67, "t": 4498.4, "phase": "route", "step": "autoroute: HOST_XC1", "placed": 78, "vias": 157, "unrouted": 102, "reconstructed": true}
+{"frame": 68, "t": 4498.9, "phase": "route", "step": "autoroute: HOST_XL2", "placed": 78, "vias": 158, "unrouted": 102, "reconstructed": true}
+{"frame": 69, "t": 4499.3, "phase": "route", "step": "autoroute: HOST_XL2", "placed": 78, "vias": 159, "unrouted": 101, "reconstructed": true}
+{"frame": 70, "t": 4499.8, "phase": "route", "step": "autoroute: HOST_XL1", "placed": 78, "vias": 159, "unrouted": 100, "reconstructed": true}
+{"frame": 71, "t": 4500.2, "phase": "route", "step": "autoroute: SIM1_CLK", "placed": 78, "vias": 159, "unrouted": 98, "reconstructed": true}
+{"frame": 72, "t": 4500.7, "phase": "route", "step": "autoroute: SIM1_RST", "placed": 78, "vias": 159, "unrouted": 96, "reconstructed": true}
+{"frame": 73, "t": 4501.1, "phase": "route", "step": "autoroute: SIM1_IO", "placed": 78, "vias": 159, "unrouted": 94, "reconstructed": true}
+{"frame": 74, "t": 4501.6, "phase": "route", "step": "autoroute: CARRIER_MODEM_DEBUG_TX", "placed": 78, "vias": 159, "unrouted": 93, "reconstructed": true}
+{"frame": 75, "t": 4502.1, "phase": "route", "step": "autoroute: HOST_RESET_IC", "placed": 78, "vias": 159, "unrouted": 91, "reconstructed": true}
+{"frame": 76, "t": 4502.5, "phase": "route", "step": "autoroute: HOST_DECD", "placed": 78, "vias": 159, "unrouted": 89, "reconstructed": true}
+{"frame": 77, "t": 4503.0, "phase": "route", "step": "autoroute: HOST_DECD", "placed": 78, "vias": 159, "unrouted": 88, "reconstructed": true}
+{"frame": 78, "t": 4503.4, "phase": "route", "step": "autoroute: FLASH_RESET", "placed": 78, "vias": 161, "unrouted": 87, "reconstructed": true}
+{"frame": 79, "t": 4503.8, "phase": "route", "step": "autoroute: MODEM_RTS", "placed": 78, "vias": 163, "unrouted": 87, "reconstructed": true}
+{"frame": 80, "t": 4504.3, "phase": "route", "step": "autoroute: MODEM_RTS", "placed": 78, "vias": 163, "unrouted": 86, "reconstructed": true}
+{"frame": 81, "t": 4504.8, "phase": "route", "step": "autoroute: HOST_MODEM_TX", "placed": 78, "vias": 165, "unrouted": 86, "reconstructed": true}
+{"frame": 82, "t": 4505.2, "phase": "route", "step": "autoroute: HOST_MODEM_TX", "placed": 78, "vias": 165, "unrouted": 85, "reconstructed": true}
+{"frame": 83, "t": 4505.7, "phase": "route", "step": "autoroute: HOST_XC2", "placed": 78, "vias": 167, "unrouted": 84, "reconstructed": true}
+{"frame": 84, "t": 4506.1, "phase": "route", "step": "autoroute: MODEM_POWERKEY", "placed": 78, "vias": 167, "unrouted": 83, "reconstructed": true}
+{"frame": 85, "t": 4506.6, "phase": "route", "step": "autoroute: MODEM_RX", "placed": 78, "vias": 169, "unrouted": 83, "reconstructed": true}
+{"frame": 86, "t": 4507.0, "phase": "route", "step": "autoroute: MODEM_RX", "placed": 78, "vias": 169, "unrouted": 82, "reconstructed": true}
+{"frame": 87, "t": 4507.5, "phase": "route", "step": "autoroute: MODEM_CTS", "placed": 78, "vias": 169, "unrouted": 81, "reconstructed": true}
+{"frame": 88, "t": 4507.9, "phase": "route", "step": "autoroute: HOST_SWDCLK", "placed": 78, "vias": 170, "unrouted": 80, "reconstructed": true}
+{"frame": 89, "t": 4508.4, "phase": "route", "step": "autoroute: GNSS_F9", "placed": 78, "vias": 172, "unrouted": 79, "reconstructed": true}
+{"frame": 90, "t": 4508.8, "phase": "route", "step": "autoroute: GNSS_F9", "placed": 78, "vias": 172, "unrouted": 79, "reconstructed": true}
+{"frame": 91, "t": 4509.3, "phase": "route", "step": "autoroute: SIM2_IO", "placed": 78, "vias": 172, "unrouted": 77, "reconstructed": true}
+{"frame": 92, "t": 4509.7, "phase": "route", "step": "autoroute: CARRIER_SPI_CS", "placed": 78, "vias": 172, "unrouted": 76, "reconstructed": true}
+{"frame": 93, "t": 4510.2, "phase": "route", "step": "autoroute: HOST_nRESET", "placed": 78, "vias": 172, "unrouted": 75, "reconstructed": true}
+{"frame": 94, "t": 4510.6, "phase": "route", "step": "autoroute: HOST_nRESET", "placed": 78, "vias": 172, "unrouted": 73, "reconstructed": true}
+{"frame": 95, "t": 4511.0, "phase": "route", "step": "autoroute: CARRIER_UART_TX", "placed": 78, "vias": 173, "unrouted": 73, "reconstructed": true}
+{"frame": 96, "t": 4511.5, "phase": "route", "step": "autoroute: CARRIER_UART_TX", "placed": 78, "vias": 173, "unrouted": 72, "reconstructed": true}
+{"frame": 97, "t": 4511.9, "phase": "route", "step": "autoroute: GPIO2", "placed": 78, "vias": 173, "unrouted": 71, "reconstructed": true}
+{"frame": 98, "t": 4512.4, "phase": "route", "step": "autoroute: MODEM_DEBUG_TX", "placed": 78, "vias": 175, "unrouted": 70, "reconstructed": true}
+{"frame": 99, "t": 4512.8, "phase": "route", "step": "autoroute: MODEM_DEBUG_RX", "placed": 78, "vias": 178, "unrouted": 70, "reconstructed": true}
+{"frame": 100, "t": 4513.3, "phase": "route", "step": "autoroute: MODEM_DEBUG_RX", "placed": 78, "vias": 178, "unrouted": 69, "reconstructed": true}
+{"frame": 101, "t": 4514.0, "phase": "route", "step": "autoroute: SIM2_RST_RAW", "placed": 78, "vias": 180, "unrouted": 68, "reconstructed": true}
+{"frame": 102, "t": 4514.6, "phase": "route", "step": "autoroute: CARRIER_UART_RX", "placed": 78, "vias": 181, "unrouted": 68, "reconstructed": true}
+{"frame": 103, "t": 4515.2, "phase": "route", "step": "autoroute: CARRIER_UART_RX", "placed": 78, "vias": 181, "unrouted": 67, "reconstructed": true}
+{"frame": 104, "t": 4515.8, "phase": "route", "step": "autoroute: SIM2_CLK_RAW", "placed": 78, "vias": 183, "unrouted": 66, "reconstructed": true}
+{"frame": 105, "t": 4516.4, "phase": "route", "step": "autoroute: FLASH_WP", "placed": 78, "vias": 185, "unrouted": 65, "reconstructed": true}
+{"frame": 106, "t": 4516.9, "phase": "route", "step": "autoroute: HOST_SWDIO", "placed": 78, "vias": 185, "unrouted": 64, "reconstructed": true}
+{"frame": 107, "t": 4517.4, "phase": "route", "step": "autoroute: MODEM_NETWORK", "placed": 78, "vias": 188, "unrouted": 64, "reconstructed": true}
+{"frame": 108, "t": 4517.9, "phase": "route", "step": "autoroute: MODEM_NETWORK", "placed": 78, "vias": 188, "unrouted": 63, "reconstructed": true}
+{"frame": 109, "t": 4518.4, "phase": "route", "step": "autoroute: SIM2_IO_RAW", "placed": 78, "vias": 190, "unrouted": 62, "reconstructed": true}
+{"frame": 110, "t": 4519.2, "phase": "route", "step": "autoroute: GPIO3", "placed": 78, "vias": 191, "unrouted": 63, "reconstructed": true}
+{"frame": 111, "t": 4519.7, "phase": "route", "step": "autoroute: GPIO3", "placed": 78, "vias": 191, "unrouted": 61, "reconstructed": true}
+{"frame": 112, "t": 4520.3, "phase": "route", "step": "autoroute: HOST_MODEM_RX", "placed": 78, "vias": 193, "unrouted": 61, "reconstructed": true}
+{"frame": 113, "t": 4520.9, "phase": "route", "step": "autoroute: HOST_MODEM_RX", "placed": 78, "vias": 193, "unrouted": 60, "reconstructed": true}
+{"frame": 114, "t": 4521.4, "phase": "route", "step": "autoroute: CARRIER_MODEM_DEBUG_RX", "placed": 78, "vias": 193, "unrouted": 60, "reconstructed": true}
+{"frame": 115, "t": 4521.9, "phase": "route", "step": "autoroute: CARRIER_MODEM_DEBUG_RX", "placed": 78, "vias": 193, "unrouted": 59, "reconstructed": true}
+{"frame": 116, "t": 4522.4, "phase": "route", "step": "autoroute: GNSS_G7", "placed": 78, "vias": 195, "unrouted": 58, "reconstructed": true}
+{"frame": 117, "t": 4522.9, "phase": "route", "step": "autoroute: MODEM_STATUS", "placed": 78, "vias": 197, "unrouted": 57, "reconstructed": true}
+{"frame": 118, "t": 4523.5, "phase": "route", "step": "autoroute: GPIO4", "placed": 78, "vias": 198, "unrouted": 59, "reconstructed": true}
+{"frame": 119, "t": 4524.0, "phase": "route", "step": "autoroute: GPIO4", "placed": 78, "vias": 198, "unrouted": 59, "reconstructed": true}
+{"frame": 120, "t": 4524.4, "phase": "route", "step": "autoroute: GPIO4", "placed": 78, "vias": 198, "unrouted": 56, "reconstructed": true}
+{"frame": 121, "t": 4524.9, "phase": "route", "step": "autoroute: MODEM_TX", "placed": 78, "vias": 201, "unrouted": 56, "reconstructed": true}
+{"frame": 122, "t": 4525.3, "phase": "route", "step": "autoroute: MODEM_TX", "placed": 78, "vias": 201, "unrouted": 57, "reconstructed": true}
+{"frame": 123, "t": 4525.8, "phase": "route", "step": "autoroute: MODEM_TX", "placed": 78, "vias": 201, "unrouted": 55, "reconstructed": true}
+{"frame": 124, "t": 4526.2, "phase": "route", "step": "autoroute: SIM2_RST", "placed": 78, "vias": 201, "unrouted": 55, "reconstructed": true}
+{"frame": 125, "t": 4526.7, "phase": "route", "step": "autoroute: SIM2_RST", "placed": 78, "vias": 201, "unrouted": 53, "reconstructed": true}
+{"frame": 126, "t": 4527.1, "phase": "route", "step": "autoroute: HOST_MODEM_CTS", "placed": 78, "vias": 203, "unrouted": 53, "reconstructed": true}
+{"frame": 127, "t": 4527.5, "phase": "route", "step": "autoroute: HOST_MODEM_CTS", "placed": 78, "vias": 203, "unrouted": 52, "reconstructed": true}
+{"frame": 128, "t": 4528.0, "phase": "route", "step": "autoroute: HOST_MODEM_RTS", "placed": 78, "vias": 205, "unrouted": 51, "reconstructed": true}
+{"frame": 129, "t": 4528.4, "phase": "route", "step": "autoroute: MODEM_nRESET", "placed": 78, "vias": 206, "unrouted": 51, "reconstructed": true}
+{"frame": 130, "t": 4528.9, "phase": "route", "step": "autoroute: MODEM_nRESET", "placed": 78, "vias": 207, "unrouted": 50, "reconstructed": true}
+{"frame": 131, "t": 4529.3, "phase": "route", "step": "autoroute: SIM2_VOUT", "placed": 78, "vias": 208, "unrouted": 49, "reconstructed": true}
+{"frame": 132, "t": 4529.7, "phase": "route", "step": "autoroute: SIM2_CLK", "placed": 78, "vias": 208, "unrouted": 50, "reconstructed": true}
+{"frame": 133, "t": 4530.2, "phase": "route", "step": "autoroute: SIM2_CLK", "placed": 78, "vias": 208, "unrouted": 47, "reconstructed": true}
+{"frame": 134, "t": 4530.6, "phase": "route", "step": "autoroute: MODEM_USB_DN", "placed": 78, "vias": 209, "unrouted": 46, "reconstructed": true}
+{"frame": 135, "t": 4531.1, "phase": "route", "step": "autoroute: MODEM_USB_VBUS", "placed": 78, "vias": 210, "unrouted": 46, "reconstructed": true}
+{"frame": 136, "t": 4531.5, "phase": "route", "step": "autoroute: MODEM_USB_VBUS", "placed": 78, "vias": 210, "unrouted": 45, "reconstructed": true}
+{"frame": 137, "t": 4531.9, "phase": "route", "step": "autoroute: MODEM_USB_DP", "placed": 78, "vias": 211, "unrouted": 44, "reconstructed": true}
+{"frame": 138, "t": 4532.4, "phase": "route", "step": "autoroute: HOST_MODEM_NETWORK", "placed": 78, "vias": 214, "unrouted": 45, "reconstructed": true}
+{"frame": 139, "t": 4532.8, "phase": "route", "step": "autoroute: HOST_MODEM_NETWORK", "placed": 78, "vias": 214, "unrouted": 43, "reconstructed": true}
+{"frame": 140, "t": 4533.3, "phase": "route", "step": "autoroute: SIM1_CLK_RAW", "placed": 78, "vias": 216, "unrouted": 43, "reconstructed": true}
+{"frame": 141, "t": 4533.7, "phase": "route", "step": "autoroute: SIM1_CLK_RAW", "placed": 78, "vias": 216, "unrouted": 42, "reconstructed": true}
+{"frame": 142, "t": 4534.2, "phase": "route", "step": "autoroute: GNSS_HOST_TX", "placed": 78, "vias": 217, "unrouted": 42, "reconstructed": true}
+{"frame": 143, "t": 4534.6, "phase": "route", "step": "autoroute: GNSS_HOST_TX", "placed": 78, "vias": 218, "unrouted": 42, "reconstructed": true}
+{"frame": 144, "t": 4535.1, "phase": "route", "step": "autoroute: GNSS_HOST_TX", "placed": 78, "vias": 218, "unrouted": 41, "reconstructed": true}
+{"frame": 145, "t": 4535.5, "phase": "route", "step": "autoroute: SIM1_RST_RAW", "placed": 78, "vias": 221, "unrouted": 41, "reconstructed": true}
+{"frame": 146, "t": 4536.0, "phase": "route", "step": "autoroute: SIM1_RST_RAW", "placed": 78, "vias": 221, "unrouted": 41, "reconstructed": true}
+{"frame": 147, "t": 4536.5, "phase": "route", "step": "autoroute: SIM1_RST_RAW", "placed": 78, "vias": 221, "unrouted": 40, "reconstructed": true}
+{"frame": 148, "t": 4537.1, "phase": "route", "step": "autoroute: GNSS_HOST_RX", "placed": 78, "vias": 223, "unrouted": 40, "reconstructed": true}
+{"frame": 149, "t": 4537.6, "phase": "route", "step": "autoroute: GNSS_HOST_RX", "placed": 78, "vias": 223, "unrouted": 39, "reconstructed": true}
+{"frame": 150, "t": 4538.1, "phase": "route", "step": "autoroute: SIM1_IO_RAW", "placed": 78, "vias": 224, "unrouted": 39, "reconstructed": true}
+{"frame": 151, "t": 4538.5, "phase": "route", "step": "autoroute: SIM1_IO_RAW", "placed": 78, "vias": 226, "unrouted": 40, "reconstructed": true}
+{"frame": 152, "t": 4538.9, "phase": "route", "step": "autoroute: SIM1_IO_RAW", "placed": 78, "vias": 226, "unrouted": 38, "reconstructed": true}
+{"frame": 153, "t": 4539.4, "phase": "route", "step": "autoroute: HOST_DECA", "placed": 78, "vias": 226, "unrouted": 40, "reconstructed": true}
+{"frame": 154, "t": 4539.9, "phase": "route", "step": "autoroute: HOST_DECA", "placed": 78, "vias": 226, "unrouted": 37, "reconstructed": true}
+{"frame": 155, "t": 4540.4, "phase": "route", "step": "autoroute: HOST_DECA", "placed": 78, "vias": 228, "unrouted": 35, "reconstructed": true}
+{"frame": 156, "t": 4540.9, "phase": "route", "step": "autoroute: HOST_DECA", "placed": 78, "vias": 229, "unrouted": 33, "reconstructed": true}
+{"frame": 157, "t": 4541.3, "phase": "route", "step": "autoroute: CARRIER_I2C_SCL", "placed": 78, "vias": 230, "unrouted": 32, "reconstructed": true}
+{"frame": 158, "t": 4541.8, "phase": "route", "step": "autoroute: CARRIER_I2C_SCL", "placed": 78, "vias": 230, "unrouted": 34, "reconstructed": true}
+{"frame": 159, "t": 4542.3, "phase": "route", "step": "autoroute: CARRIER_I2C_SCL", "placed": 78, "vias": 230, "unrouted": 31, "reconstructed": true}
+{"frame": 160, "t": 4542.8, "phase": "route", "step": "autoroute: FLASH_MISO", "placed": 78, "vias": 232, "unrouted": 32, "reconstructed": true}
+{"frame": 161, "t": 4543.3, "phase": "route", "step": "autoroute: FLASH_MISO", "placed": 78, "vias": 232, "unrouted": 30, "reconstructed": true}
+{"frame": 162, "t": 4543.7, "phase": "route", "step": "autoroute: FLASH_SCK", "placed": 78, "vias": 234, "unrouted": 31, "reconstructed": true}
+{"frame": 163, "t": 4544.2, "phase": "route", "step": "autoroute: FLASH_SCK", "placed": 78, "vias": 234, "unrouted": 30, "reconstructed": true}
+{"frame": 164, "t": 4544.7, "phase": "route", "step": "autoroute: FLASH_SCK", "placed": 78, "vias": 234, "unrouted": 29, "reconstructed": true}
+{"frame": 165, "t": 4545.1, "phase": "route", "step": "autoroute: CARRIER_I2C_SDA", "placed": 78, "vias": 234, "unrouted": 28, "reconstructed": true}
+{"frame": 166, "t": 4545.5, "phase": "route", "step": "autoroute: CARRIER_I2C_SDA", "placed": 78, "vias": 235, "unrouted": 28, "reconstructed": true}
+{"frame": 167, "t": 4546.0, "phase": "route", "step": "autoroute: CARRIER_I2C_SDA", "placed": 78, "vias": 235, "unrouted": 27, "reconstructed": true}
+{"frame": 168, "t": 4546.7, "phase": "route", "step": "autoroute: FLASH_MOSI", "placed": 78, "vias": 238, "unrouted": 28, "reconstructed": true}
+{"frame": 169, "t": 4547.3, "phase": "route", "step": "autoroute: FLASH_MOSI", "placed": 78, "vias": 238, "unrouted": 28, "reconstructed": true}
+{"frame": 170, "t": 4547.8, "phase": "route", "step": "autoroute: FLASH_MOSI", "placed": 78, "vias": 238, "unrouted": 26, "reconstructed": true}
+{"frame": 171, "t": 4548.3, "phase": "route", "step": "autoroute: SIM2_DET", "placed": 78, "vias": 239, "unrouted": 27, "reconstructed": true}
+{"frame": 172, "t": 4549.0, "phase": "route", "step": "autoroute: SIM2_DET", "placed": 78, "vias": 239, "unrouted": 25, "reconstructed": true}
+{"frame": 173, "t": 4549.6, "phase": "route", "step": "autoroute: SIM1_VOUT", "placed": 78, "vias": 240, "unrouted": 24, "reconstructed": true}
+{"frame": 174, "t": 4550.1, "phase": "route", "step": "autoroute: SIM1_VOUT", "placed": 78, "vias": 240, "unrouted": 23, "reconstructed": true}
+{"frame": 175, "t": 4550.6, "phase": "route", "step": "autoroute: GPIO0_AIN0", "placed": 78, "vias": 241, "unrouted": 23, "reconstructed": true}
+{"frame": 176, "t": 4551.0, "phase": "route", "step": "autoroute: GPIO0_AIN0", "placed": 78, "vias": 241, "unrouted": 22, "reconstructed": true}
+{"frame": 177, "t": 4551.4, "phase": "route", "step": "autoroute: CARRIER_SPI_MOSI", "placed": 78, "vias": 242, "unrouted": 24, "reconstructed": true}
+{"frame": 178, "t": 4551.8, "phase": "route", "step": "autoroute: CARRIER_SPI_MOSI", "placed": 78, "vias": 242, "unrouted": 24, "reconstructed": true}
+{"frame": 179, "t": 4552.2, "phase": "route", "step": "autoroute: CARRIER_SPI_MOSI", "placed": 78, "vias": 242, "unrouted": 21, "reconstructed": true}
+{"frame": 180, "t": 4552.6, "phase": "route", "step": "autoroute: FLASH_CS", "placed": 78, "vias": 243, "unrouted": 20, "reconstructed": true}
+{"frame": 181, "t": 4553.0, "phase": "route", "step": "autoroute: FLASH_CS", "placed": 78, "vias": 245, "unrouted": 20, "reconstructed": true}
+{"frame": 182, "t": 4553.3, "phase": "route", "step": "autoroute: FLASH_CS", "placed": 78, "vias": 245, "unrouted": 19, "reconstructed": true}
+{"frame": 183, "t": 4553.7, "phase": "route", "step": "autoroute: CARRIER_SPI_MISO", "placed": 78, "vias": 246, "unrouted": 20, "reconstructed": true}
+{"frame": 184, "t": 4554.1, "phase": "route", "step": "autoroute: CARRIER_SPI_MISO", "placed": 78, "vias": 246, "unrouted": 18, "reconstructed": true}
+{"frame": 185, "t": 4554.5, "phase": "route", "step": "autoroute: HOST_MODEM_POWERKEY", "placed": 78, "vias": 247, "unrouted": 17, "reconstructed": true}
+{"frame": 186, "t": 4554.9, "phase": "route", "step": "autoroute: HOST_MODEM_POWERKEY", "placed": 78, "vias": 248, "unrouted": 19, "reconstructed": true}
+{"frame": 187, "t": 4555.3, "phase": "route", "step": "autoroute: HOST_MODEM_POWERKEY", "placed": 78, "vias": 248, "unrouted": 16, "reconstructed": true}
+{"frame": 188, "t": 4555.8, "phase": "route", "step": "autoroute: CARRIER_SPI_SCK", "placed": 78, "vias": 250, "unrouted": 18, "reconstructed": true}
+{"frame": 189, "t": 4556.2, "phase": "route", "step": "autoroute: CARRIER_SPI_SCK", "placed": 78, "vias": 250, "unrouted": 16, "reconstructed": true}
+{"frame": 190, "t": 4556.7, "phase": "route", "step": "autoroute: CARRIER_SPI_SCK", "placed": 78, "vias": 250, "unrouted": 15, "reconstructed": true}
+{"frame": 191, "t": 4557.1, "phase": "route", "step": "autoroute: HOST_MODEM_RESET", "placed": 78, "vias": 250, "unrouted": 16, "reconstructed": true}
+{"frame": 192, "t": 4557.6, "phase": "route", "step": "autoroute: HOST_MODEM_RESET", "placed": 78, "vias": 252, "unrouted": 14, "reconstructed": true}
+{"frame": 193, "t": 4558.0, "phase": "route", "step": "autoroute: HOST_MODEM_RESET", "placed": 78, "vias": 252, "unrouted": 16, "reconstructed": true}
+{"frame": 194, "t": 4558.4, "phase": "route", "step": "autoroute: HOST_MODEM_RESET", "placed": 78, "vias": 252, "unrouted": 13, "reconstructed": true}
+{"frame": 195, "t": 4558.8, "phase": "route", "step": "autoroute: GPIO1_AIN1", "placed": 78, "vias": 254, "unrouted": 15, "reconstructed": true}
+{"frame": 196, "t": 4559.3, "phase": "route", "step": "autoroute: GPIO1_AIN1", "placed": 78, "vias": 254, "unrouted": 15, "reconstructed": true}
+{"frame": 197, "t": 4559.8, "phase": "route", "step": "autoroute: GPIO1_AIN1", "placed": 78, "vias": 254, "unrouted": 12, "reconstructed": true}
+{"frame": 198, "t": 4560.2, "phase": "route", "step": "autoroute: HOST_MODEM_STATUS", "placed": 78, "vias": 256, "unrouted": 12, "reconstructed": true}
+{"frame": 199, "t": 4560.7, "phase": "route", "step": "autoroute: HOST_MODEM_STATUS", "placed": 78, "vias": 259, "unrouted": 14, "reconstructed": true}
+{"frame": 200, "t": 4561.1, "phase": "route", "step": "autoroute: HOST_MODEM_STATUS", "placed": 78, "vias": 259, "unrouted": 13, "reconstructed": true}
+{"frame": 201, "t": 4561.6, "phase": "route", "step": "autoroute: HOST_MODEM_STATUS", "placed": 78, "vias": 259, "unrouted": 13, "reconstructed": true}
+{"frame": 202, "t": 4562.0, "phase": "route", "step": "autoroute: HOST_MODEM_STATUS", "placed": 78, "vias": 259, "unrouted": 11, "reconstructed": true}
+{"frame": 203, "t": 4562.5, "phase": "route", "step": "autoroute: GPIO5", "placed": 78, "vias": 260, "unrouted": 14, "reconstructed": true}
+{"frame": 204, "t": 4563.0, "phase": "route", "step": "autoroute: GPIO5", "placed": 78, "vias": 260, "unrouted": 12, "reconstructed": true}
+{"frame": 205, "t": 4563.6, "phase": "route", "step": "autoroute: GPIO5", "placed": 78, "vias": 260, "unrouted": 10, "reconstructed": true}
+{"frame": 206, "t": 4564.2, "phase": "route", "step": "autoroute: SIM1_DET_N", "placed": 78, "vias": 261, "unrouted": 9, "reconstructed": true}
+{"frame": 207, "t": 4564.7, "phase": "route", "step": "autoroute: SIM1_DET_N", "placed": 78, "vias": 261, "unrouted": 10, "reconstructed": true}
+{"frame": 208, "t": 4565.2, "phase": "route", "step": "autoroute: SIM1_DET_N", "placed": 78, "vias": 261, "unrouted": 8, "reconstructed": true}
+{"frame": 209, "t": 4565.7, "phase": "route", "step": "autoroute: GND", "placed": 78, "vias": 261, "unrouted": 8, "reconstructed": true}
+{"frame": 210, "t": 4566.2, "phase": "route", "step": "autoroute: GND", "placed": 78, "vias": 263, "unrouted": 7, "reconstructed": true}
+{"frame": 211, "t": 4567.2, "phase": "route", "step": "post: via drills, neck-downs, EP tie-ins", "placed": 78, "vias": 263, "unrouted": 7}
+{"frame": 212, "t": 4568.1, "phase": "pour", "step": "pour F.Cu: VIN_feed, GND_F", "placed": 78, "vias": 263, "unrouted": 7}
+{"frame": 213, "t": 4568.6, "phase": "pour", "step": "pour In1.Cu: GND_In1", "placed": 78, "vias": 263, "unrouted": 1}
+{"frame": 214, "t": 4569.1, "phase": "pour", "step": "pour In2.Cu: GND_In2", "placed": 78, "vias": 263, "unrouted": 1}
+{"frame": 215, "t": 4569.6, "phase": "pour", "step": "pour In3.Cu: GND_In3", "placed": 78, "vias": 263, "unrouted": 1}
+{"frame": 216, "t": 4570.1, "phase": "pour", "step": "pour In4.Cu: GND_In4", "placed": 78, "vias": 263, "unrouted": 1}
+{"frame": 217, "t": 4570.7, "phase": "pour", "step": "pour B.Cu: GND_B", "placed": 78, "vias": 263, "unrouted": 0}
+{"frame": 218, "t": 4571.6, "phase": "pour", "step": "RF stitching vias + refill", "placed": 78, "vias": 290, "unrouted": 0}

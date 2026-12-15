@@ -1,0 +1,201 @@
+{"frame": 0, "t": 1971.1, "phase": "place", "step": "parked start", "placed": 1, "vias": 0, "unrouted": 315}
+{"frame": 1, "t": 2081.7, "phase": "place", "step": "J20 + outline", "placed": 2, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 2, "t": 2082.8, "phase": "place", "step": "U3 modem", "placed": 3, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 3, "t": 2084.1, "phase": "place", "step": "J1 LTE U.FL", "placed": 4, "vias": 0, "unrouted": 314, "reconstructed": true}
+{"frame": 4, "t": 2085.3, "phase": "place", "step": "VIN bank C1 C4-C7", "placed": 8, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 5, "t": 2086.3, "phase": "place", "step": "bulk C2 C3", "placed": 10, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 6, "t": 2087.5, "phase": "place", "step": "debug R74 R75", "placed": 12, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 7, "t": 2089.0, "phase": "place", "step": "buck U1 L1 C8 C9", "placed": 16, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 8, "t": 2091.3, "phase": "place", "step": "SIM2 22R/33pF", "placed": 22, "vias": 0, "unrouted": 315, "reconstructed": true}
+{"frame": 9, "t": 2105.3, "phase": "place", "step": "C22 modem IO", "placed": 23, "vias": 0, "unrouted": 315}
+{"frame": 10, "t": 2106.2, "phase": "place", "step": "U5 host", "placed": 24, "vias": 0, "unrouted": 315}
+{"frame": 11, "t": 2107.3, "phase": "place", "step": "U5 VDD/DCC C31 L3 C35", "placed": 27, "vias": 0, "unrouted": 315}
+{"frame": 12, "t": 2108.3, "phase": "place", "step": "DECA FB2 C36 C37 C39", "placed": 31, "vias": 0, "unrouted": 315}
+{"frame": 13, "t": 2109.2, "phase": "place", "step": "VDD C30 C32-C34", "placed": 35, "vias": 0, "unrouted": 315}
+{"frame": 14, "t": 2109.9, "phase": "place", "step": "Y1 32 MHz", "placed": 36, "vias": 0, "unrouted": 315}
+{"frame": 15, "t": 2110.5, "phase": "place", "step": "Y2 32 kHz", "placed": 37, "vias": 0, "unrouted": 315}
+{"frame": 16, "t": 2111.2, "phase": "place", "step": "BLE L4-L6", "placed": 40, "vias": 0, "unrouted": 315}
+{"frame": 17, "t": 2111.7, "phase": "place", "step": "BLE C40-C42", "placed": 43, "vias": 0, "unrouted": 315}
+{"frame": 18, "t": 2112.4, "phase": "place", "step": "J2 BLE U.FL", "placed": 44, "vias": 0, "unrouted": 315}
+{"frame": 19, "t": 2112.9, "phase": "place", "step": "U8 flash", "placed": 45, "vias": 0, "unrouted": 315}
+{"frame": 20, "t": 2113.5, "phase": "place", "step": "flash pullups C43", "placed": 49, "vias": 0, "unrouted": 315}
+{"frame": 21, "t": 2114.1, "phase": "place", "step": "modem 1k R68-R73", "placed": 55, "vias": 0, "unrouted": 315}
+{"frame": 22, "t": 2114.8, "phase": "place", "step": "reset/I2C pullups", "placed": 61, "vias": 0, "unrouted": 315}
+{"frame": 23, "t": 2115.4, "phase": "place", "step": "C26 SIM1 VOUT", "placed": 62, "vias": 0, "unrouted": 315}
+{"frame": 24, "t": 2116.2, "phase": "place", "step": "SIM1 22R", "placed": 65, "vias": 0, "unrouted": 315}
+{"frame": 25, "t": 2117.0, "phase": "place", "step": "SIM1 33pF R27", "placed": 69, "vias": 0, "unrouted": 315}
+{"frame": 26, "t": 2117.9, "phase": "place", "step": "Q1 R66 R67", "placed": 72, "vias": 0, "unrouted": 315}
+{"frame": 27, "t": 2119.0, "phase": "place", "step": "U10 GNSS", "placed": 73, "vias": 0, "unrouted": 315}
+{"frame": 28, "t": 2120.0, "phase": "place", "step": "J10 GNSS U.FL", "placed": 74, "vias": 0, "unrouted": 315}
+{"frame": 29, "t": 2121.1, "phase": "place", "step": "GNSS passives: all 78 placed", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": 30, "t": 2306.3, "phase": "route", "step": "RF50 lines hand-routed (LTE, GNSS, BLE chain)", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": 31, "t": 2474.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 2, "unrouted": 304}
+{"frame": 32, "t": 2475.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 2, "unrouted": 303}
+{"frame": 33, "t": 2476.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 2, "unrouted": 302}
+{"frame": 34, "t": 2477.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 3, "unrouted": 303}
+{"frame": 35, "t": 2478.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 3, "unrouted": 302}
+{"frame": 36, "t": 2479.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 3, "unrouted": 301}
+{"frame": 37, "t": 2480.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 4, "unrouted": 302}
+{"frame": 38, "t": 2481.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 4, "unrouted": 301}
+{"frame": 39, "t": 2482.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 5, "unrouted": 302}
+{"frame": 40, "t": 2496.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 5, "unrouted": 301}
+{"frame": 41, "t": 2497.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 5, "unrouted": 300}
+{"frame": 42, "t": 2498.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 5, "unrouted": 300}
+{"frame": 43, "t": 2499.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 6, "unrouted": 300}
+{"frame": 44, "t": 2501.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 6, "unrouted": 300}
+{"frame": 45, "t": 2501.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 6, "unrouted": 300}
+{"frame": 46, "t": 2503.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 7, "unrouted": 300}
+{"frame": 47, "t": 2504.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 7, "unrouted": 300}
+{"frame": 48, "t": 2505.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 7, "unrouted": 300}
+{"frame": 49, "t": 2506.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 7, "unrouted": 299}
+{"frame": 50, "t": 2507.0, "phase": "route", "step": "power fan-out step (MCP backup)", "placed": 78, "vias": 7, "unrouted": 299}
+{"frame": 51, "t": 2518.7, "phase": "route", "step": "power fanout: U5 VDD, U10 VCC, U1 buck (manual)", "placed": 78, "vias": 8, "unrouted": 299}
+{"frame": 52, "t": 2522.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 1, "unrouted": 313, "reconstructed": true}
+{"frame": 53, "t": 2525.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 2, "unrouted": 313, "reconstructed": true}
+{"frame": 54, "t": 2529.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 4, "unrouted": 312, "reconstructed": true}
+{"frame": 55, "t": 2532.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 7, "unrouted": 309, "reconstructed": true}
+{"frame": 56, "t": 2536.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 9, "unrouted": 307, "reconstructed": true}
+{"frame": 57, "t": 2539.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 10, "unrouted": 306, "reconstructed": true}
+{"frame": 58, "t": 2543.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 12, "unrouted": 304, "reconstructed": true}
+{"frame": 59, "t": 2546.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 14, "unrouted": 302, "reconstructed": true}
+{"frame": 60, "t": 2550.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 15, "unrouted": 301, "reconstructed": true}
+{"frame": 61, "t": 2553.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 17, "unrouted": 299, "reconstructed": true}
+{"frame": 62, "t": 2557.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 19, "unrouted": 297, "reconstructed": true}
+{"frame": 63, "t": 2561.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 21, "unrouted": 295, "reconstructed": true}
+{"frame": 64, "t": 2564.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 24, "unrouted": 291, "reconstructed": true}
+{"frame": 65, "t": 2568.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 26, "unrouted": 290, "reconstructed": true}
+{"frame": 66, "t": 2571.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 28, "unrouted": 289, "reconstructed": true}
+{"frame": 67, "t": 2575.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 29, "unrouted": 287, "reconstructed": true}
+{"frame": 68, "t": 2578.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 29, "unrouted": 287, "reconstructed": true}
+{"frame": 69, "t": 2582.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 31, "unrouted": 285, "reconstructed": true}
+{"frame": 70, "t": 2585.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 34, "unrouted": 283, "reconstructed": true}
+{"frame": 71, "t": 2589.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 35, "unrouted": 282, "reconstructed": true}
+{"frame": 72, "t": 2592.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 38, "unrouted": 281, "reconstructed": true}
+{"frame": 73, "t": 2596.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 40, "unrouted": 281, "reconstructed": true}
+{"frame": 74, "t": 2599.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 42, "unrouted": 279, "reconstructed": true}
+{"frame": 75, "t": 2603.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 44, "unrouted": 274, "reconstructed": true}
+{"frame": 76, "t": 2606.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 46, "unrouted": 271, "reconstructed": true}
+{"frame": 77, "t": 2610.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 48, "unrouted": 269, "reconstructed": true}
+{"frame": 78, "t": 2613.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 50, "unrouted": 267, "reconstructed": true}
+{"frame": 79, "t": 2617.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 53, "unrouted": 267, "reconstructed": true}
+{"frame": 80, "t": 2620.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 56, "unrouted": 265, "reconstructed": true}
+{"frame": 81, "t": 2624.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 58, "unrouted": 266, "reconstructed": true}
+{"frame": 82, "t": 2627.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 60, "unrouted": 265, "reconstructed": true}
+{"frame": 83, "t": 2631.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 64, "unrouted": 264, "reconstructed": true}
+{"frame": 84, "t": 2635.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 65, "unrouted": 260, "reconstructed": true}
+{"frame": 85, "t": 2638.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 66, "unrouted": 258, "reconstructed": true}
+{"frame": 86, "t": 2642.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 69, "unrouted": 255, "reconstructed": true}
+{"frame": 87, "t": 2645.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 71, "unrouted": 250, "reconstructed": true}
+{"frame": 88, "t": 2649.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 73, "unrouted": 247, "reconstructed": true}
+{"frame": 89, "t": 2652.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 78, "unrouted": 244, "reconstructed": true}
+{"frame": 90, "t": 2656.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 79, "unrouted": 242, "reconstructed": true}
+{"frame": 91, "t": 2659.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 80, "unrouted": 240, "reconstructed": true}
+{"frame": 92, "t": 2663.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 82, "unrouted": 238, "reconstructed": true}
+{"frame": 93, "t": 2666.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 86, "unrouted": 237, "reconstructed": true}
+{"frame": 94, "t": 2670.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 90, "unrouted": 234, "reconstructed": true}
+{"frame": 95, "t": 2673.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 93, "unrouted": 233, "reconstructed": true}
+{"frame": 96, "t": 2677.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 95, "unrouted": 230, "reconstructed": true}
+{"frame": 97, "t": 2680.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 97, "unrouted": 230, "reconstructed": true}
+{"frame": 98, "t": 2684.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 98, "unrouted": 229, "reconstructed": true}
+{"frame": 99, "t": 2687.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 99, "unrouted": 225, "reconstructed": true}
+{"frame": 100, "t": 2691.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 101, "unrouted": 223, "reconstructed": true}
+{"frame": 101, "t": 2694.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 103, "unrouted": 222, "reconstructed": true}
+{"frame": 102, "t": 2698.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 104, "unrouted": 219, "reconstructed": true}
+{"frame": 103, "t": 2701.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 106, "unrouted": 219, "reconstructed": true}
+{"frame": 104, "t": 2705.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 107, "unrouted": 214, "reconstructed": true}
+{"frame": 105, "t": 2709.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 108, "unrouted": 208, "reconstructed": true}
+{"frame": 106, "t": 2712.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 111, "unrouted": 207, "reconstructed": true}
+{"frame": 107, "t": 2716.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 116, "unrouted": 204, "reconstructed": true}
+{"frame": 108, "t": 2719.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 119, "unrouted": 201, "reconstructed": true}
+{"frame": 109, "t": 2723.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 121, "unrouted": 200, "reconstructed": true}
+{"frame": 110, "t": 2726.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 124, "unrouted": 197, "reconstructed": true}
+{"frame": 111, "t": 2730.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 128, "unrouted": 195, "reconstructed": true}
+{"frame": 112, "t": 2733.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 129, "unrouted": 189, "reconstructed": true}
+{"frame": 113, "t": 2737.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 133, "unrouted": 187, "reconstructed": true}
+{"frame": 114, "t": 2740.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 136, "unrouted": 186, "reconstructed": true}
+{"frame": 115, "t": 2744.2, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 139, "unrouted": 181, "reconstructed": true}
+{"frame": 116, "t": 2747.7, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 141, "unrouted": 172, "reconstructed": true}
+{"frame": 117, "t": 2751.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 143, "unrouted": 164, "reconstructed": true}
+{"frame": 118, "t": 2754.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 144, "unrouted": 156, "reconstructed": true}
+{"frame": 119, "t": 2758.3, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 146, "unrouted": 148, "reconstructed": true}
+{"frame": 120, "t": 2761.8, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 151, "unrouted": 145, "reconstructed": true}
+{"frame": 121, "t": 2765.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 154, "unrouted": 138, "reconstructed": true}
+{"frame": 122, "t": 2768.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 159, "unrouted": 134, "reconstructed": true}
+{"frame": 123, "t": 2772.4, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 161, "unrouted": 129, "reconstructed": true}
+{"frame": 124, "t": 2775.9, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 165, "unrouted": 123, "reconstructed": true}
+{"frame": 125, "t": 2779.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 171, "unrouted": 122, "reconstructed": true}
+{"frame": 126, "t": 2783.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 174, "unrouted": 115, "reconstructed": true}
+{"frame": 127, "t": 2786.5, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 178, "unrouted": 112, "reconstructed": true}
+{"frame": 128, "t": 2790.0, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 184, "unrouted": 112, "reconstructed": true}
+{"frame": 129, "t": 2793.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 187, "unrouted": 111, "reconstructed": true}
+{"frame": 130, "t": 2797.1, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 192, "unrouted": 110, "reconstructed": true}
+{"frame": 131, "t": 2800.6, "phase": "route", "step": "Freerouting pass (reconstructed reveal)", "placed": 78, "vias": 198, "unrouted": 111, "reconstructed": true}
+{"frame": 132, "t": 2800.6, "phase": "route", "step": "Freerouting pass (GND/VIN/1V8 via planes, signals)", "placed": 78, "vias": 178, "unrouted": 107}
+{"frame": 133, "t": 3217.7, "phase": "route", "step": "Freerouting pass 2 (GND + 4 leftover nets)", "placed": 78, "vias": 181, "unrouted": 102}
+{"frame": 134, "t": 3596.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 177, "unrouted": 108}
+{"frame": 135, "t": 3597.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 177, "unrouted": 107}
+{"frame": 136, "t": 3598.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 178, "unrouted": 108}
+{"frame": 137, "t": 3599.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 178, "unrouted": 107}
+{"frame": 138, "t": 3600.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 179, "unrouted": 108}
+{"frame": 139, "t": 3602.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 179, "unrouted": 107}
+{"frame": 140, "t": 3603.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 180, "unrouted": 108}
+{"frame": 141, "t": 3604.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 180, "unrouted": 107}
+{"frame": 142, "t": 3605.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 181, "unrouted": 108}
+{"frame": 143, "t": 3606.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 181, "unrouted": 107}
+{"frame": 144, "t": 3607.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 182, "unrouted": 108}
+{"frame": 145, "t": 3608.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 182, "unrouted": 107}
+{"frame": 146, "t": 3609.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 183, "unrouted": 108}
+{"frame": 147, "t": 3610.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 183, "unrouted": 107}
+{"frame": 148, "t": 3611.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 184, "unrouted": 108}
+{"frame": 149, "t": 3611.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 184, "unrouted": 107}
+{"frame": 150, "t": 3613.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 185, "unrouted": 108}
+{"frame": 151, "t": 3649.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 185, "unrouted": 107}
+{"frame": 152, "t": 3649.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 183, "unrouted": 108}
+{"frame": 153, "t": 3651.0, "phase": "route", "step": "escape vias / GND stitching (MCP backup)", "placed": 78, "vias": 184, "unrouted": 109}
+{"frame": 154, "t": 3654.8, "phase": "route", "step": "rip-up U5 bottom escapes; manual escape vias + U.FL GND stitching", "placed": 78, "vias": 184, "unrouted": 108}
+{"frame": 155, "t": 4141.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 116}
+{"frame": 156, "t": 4142.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 117}
+{"frame": 157, "t": 4142.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 117}
+{"frame": 158, "t": 4143.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 178, "unrouted": 116}
+{"frame": 159, "t": 4144.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 117}
+{"frame": 160, "t": 4146.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 116}
+{"frame": 161, "t": 4146.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 116}
+{"frame": 162, "t": 4148.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 180, "unrouted": 116}
+{"frame": 163, "t": 4148.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 180, "unrouted": 116}
+{"frame": 164, "t": 4149.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 181, "unrouted": 116}
+{"frame": 165, "t": 4150.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 182, "unrouted": 117}
+{"frame": 166, "t": 4152.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 182, "unrouted": 117}
+{"frame": 167, "t": 4153.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 182, "unrouted": 116}
+{"frame": 168, "t": 4154.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 182, "unrouted": 115}
+{"frame": 169, "t": 4187.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 182, "unrouted": 115}
+{"frame": 170, "t": 4188.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 181, "unrouted": 115}
+{"frame": 171, "t": 4188.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 180, "unrouted": 116}
+{"frame": 172, "t": 4189.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 116}
+{"frame": 173, "t": 4189.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 178, "unrouted": 116}
+{"frame": 174, "t": 4206.0, "phase": "route", "step": "via repairs (MCP backup)", "placed": 78, "vias": 179, "unrouted": 116}
+{"frame": 175, "t": 4374.8, "phase": "route", "step": "Freerouting full pass after escape fixes", "placed": 78, "vias": 193, "unrouted": 105}
+{"frame": 176, "t": 4553.9, "phase": "route", "step": "Freerouting full pass incl. RF50 rules (FLASH_MOSI reroute)", "placed": 78, "vias": 188, "unrouted": 106}
+{"frame": 177, "t": 4724.9, "phase": "route", "step": "STATUS hand-routed (grid A* helper, applied via MCP)", "placed": 78, "vias": 190, "unrouted": 105}
+{"frame": 178, "t": 5005.7, "phase": "route", "step": "STATUS + FLASH_MOSI hand-routed", "placed": 78, "vias": 189, "unrouted": 106}
+{"frame": 179, "t": 5118.2, "phase": "pour", "step": "GND pours F.Cu/B.Cu + RF via fence", "placed": 78, "vias": 201, "unrouted": 111}
+{"frame": 180, "t": 5668.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 181, "t": 5670.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 182, "t": 5671.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 183, "t": 5672.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 184, "t": 5674.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 185, "t": 5675.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 186, "t": 5676.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 187, "t": 5678.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 188, "t": 5679.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 189, "t": 5680.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 190, "t": 5682.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 191, "t": 5683.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 192, "t": 5684.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 193, "t": 5686.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 194, "t": 5687.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 195, "t": 5705.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 0}
+{"frame": 196, "t": 5707.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 197, "t": 5708.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 1}
+{"frame": 198, "t": 5709.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 0}
+{"frame": 199, "t": 5719.0, "phase": "route", "step": "via-in-pad removal + GNSS/RESET re-route (MCP backup)", "placed": 78, "vias": 198, "unrouted": 0}
+{"frame": 200, "t": 5720.6, "phase": "pour", "step": "final: zones filled, DRC 0/0/0, no via-in-pad", "placed": 78, "vias": 198, "unrouted": 0}

@@ -1,0 +1,4 @@
+#!/bin/sh
+export PYTHONDONTWRITEBYTECODE=1 TMPDIR="$PWD/tmp"
+export PYTHONPATH="$PWD/../../tools/mcp-pydeps"
+exec /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 "$@" 2>>logs/kicad-python.log

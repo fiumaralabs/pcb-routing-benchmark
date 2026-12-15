@@ -1,0 +1,146 @@
+{
+  "L4,L5,L6": [
+    {
+      "componentId": "L4",
+      "center": {
+        "x": -1.53,
+        "y": 0
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "L5",
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "L6",
+      "center": {
+        "x": 1.5299999999999996,
+        "y": 0
+      },
+      "ccwRotationOffset": 0
+    }
+  ],
+  "L4,L5,L6,C40,C41,C42": [
+    {
+      "componentId": "L4",
+      "center": {
+        "x": -1.53,
+        "y": 0.415
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "L5",
+      "center": {
+        "x": 0,
+        "y": 0.415
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "L6",
+      "center": {
+        "x": 1.5299999999999996,
+        "y": 0.415
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "C40",
+      "center": {
+        "x": -1.53,
+        "y": -0.4150000000000001
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "C41",
+      "center": {
+        "x": 0,
+        "y": -0.4150000000000001
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "C42",
+      "center": {
+        "x": 1.5299999999999996,
+        "y": -0.4150000000000001
+      },
+      "ccwRotationOffset": 0
+    }
+  ],
+  "R68,R69,R70,R71": [
+    {
+      "componentId": "R68",
+      "center": {
+        "x": 0,
+        "y": 1.245
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "R69",
+      "center": {
+        "x": 0,
+        "y": 0.415
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "R70",
+      "center": {
+        "x": 0,
+        "y": -0.41499999999999987
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "R71",
+      "center": {
+        "x": 0,
+        "y": -1.245
+      },
+      "ccwRotationOffset": 0
+    }
+  ],
+  "C4,C5,C6,C7": [
+    {
+      "componentId": "C4",
+      "center": {
+        "x": 0,
+        "y": 1.575
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "C5",
+      "center": {
+        "x": 0,
+        "y": 0.5249999999999999
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "C6",
+      "center": {
+        "x": 0,
+        "y": -0.5250000000000001
+      },
+      "ccwRotationOffset": 0
+    },
+    {
+      "componentId": "C7",
+      "center": {
+        "x": 0,
+        "y": -1.5750000000000004
+      },
+      "ccwRotationOffset": 0
+    }
+  ]
+}

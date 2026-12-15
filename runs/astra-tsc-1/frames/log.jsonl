@@ -1,0 +1,293 @@
+{"frame":1,"t":3528.054,"phase":"place","step":1,"placed":1,"vias":0,"unrouted":24,"reconstructed":true,"subject":"J20","file":"0001.svg"}
+{"frame":2,"t":3528.634,"phase":"place","step":2,"placed":2,"vias":0,"unrouted":98,"reconstructed":true,"subject":"U3","file":"0002.svg"}
+{"frame":3,"t":3529.225,"phase":"place","step":3,"placed":3,"vias":0,"unrouted":124,"reconstructed":true,"subject":"U5","file":"0003.svg"}
+{"frame":4,"t":3529.82,"phase":"place","step":4,"placed":4,"vias":0,"unrouted":126,"reconstructed":true,"subject":"Y2","file":"0004.svg"}
+{"frame":5,"t":3535.719,"phase":"place","step":5,"placed":5,"vias":0,"unrouted":130,"reconstructed":true,"subject":"Y1","file":"0005.svg"}
+{"frame":6,"t":3536.341,"phase":"place","step":6,"placed":6,"vias":0,"unrouted":137,"reconstructed":true,"subject":"U8","file":"0006.svg"}
+{"frame":7,"t":3537.002,"phase":"place","step":7,"placed":7,"vias":0,"unrouted":138,"reconstructed":true,"subject":"L4","file":"0007.svg"}
+{"frame":8,"t":3537.665,"phase":"place","step":8,"placed":8,"vias":0,"unrouted":139,"reconstructed":true,"subject":"L5","file":"0008.svg"}
+{"frame":9,"t":3538.276,"phase":"place","step":9,"placed":9,"vias":0,"unrouted":140,"reconstructed":true,"subject":"L6","file":"0009.svg"}
+{"frame":10,"t":3538.897,"phase":"place","step":10,"placed":10,"vias":0,"unrouted":143,"reconstructed":true,"subject":"J2","file":"0010.svg"}
+{"frame":11,"t":3539.521,"phase":"place","step":11,"placed":11,"vias":0,"unrouted":146,"reconstructed":true,"subject":"J1","file":"0011.svg"}
+{"frame":12,"t":3540.109,"phase":"place","step":12,"placed":12,"vias":0,"unrouted":151,"reconstructed":true,"subject":"U1","file":"0012.svg"}
+{"frame":13,"t":3540.72,"phase":"place","step":13,"placed":13,"vias":0,"unrouted":153,"reconstructed":true,"subject":"L1","file":"0013.svg"}
+{"frame":14,"t":3541.306,"phase":"place","step":14,"placed":14,"vias":0,"unrouted":155,"reconstructed":true,"subject":"C8","file":"0014.svg"}
+{"frame":15,"t":3541.881,"phase":"place","step":15,"placed":15,"vias":0,"unrouted":157,"reconstructed":true,"subject":"C9","file":"0015.svg"}
+{"frame":16,"t":3542.476,"phase":"place","step":16,"placed":16,"vias":0,"unrouted":186,"reconstructed":true,"subject":"U10","file":"0016.svg"}
+{"frame":17,"t":3543.071,"phase":"place","step":17,"placed":17,"vias":0,"unrouted":189,"reconstructed":true,"subject":"J10","file":"0017.svg"}
+{"frame":18,"t":3543.65,"phase":"place","step":18,"placed":18,"vias":0,"unrouted":191,"reconstructed":true,"subject":"R24","file":"0018.svg"}
+{"frame":19,"t":3544.237,"phase":"place","step":19,"placed":19,"vias":0,"unrouted":193,"reconstructed":true,"subject":"R25","file":"0019.svg"}
+{"frame":20,"t":3544.824,"phase":"place","step":20,"placed":20,"vias":0,"unrouted":195,"reconstructed":true,"subject":"R26","file":"0020.svg"}
+{"frame":21,"t":3545.407,"phase":"place","step":21,"placed":21,"vias":0,"unrouted":197,"reconstructed":true,"subject":"C40","file":"0021.svg"}
+{"frame":22,"t":3545.998,"phase":"place","step":22,"placed":22,"vias":0,"unrouted":199,"reconstructed":true,"subject":"C41","file":"0022.svg"}
+{"frame":23,"t":3546.612,"phase":"place","step":23,"placed":23,"vias":0,"unrouted":201,"reconstructed":true,"subject":"C42","file":"0023.svg"}
+{"frame":24,"t":3547.209,"phase":"place","step":24,"placed":24,"vias":0,"unrouted":203,"reconstructed":true,"subject":"L3","file":"0024.svg"}
+{"frame":25,"t":3547.797,"phase":"place","step":25,"placed":25,"vias":0,"unrouted":205,"reconstructed":true,"subject":"FB2","file":"0025.svg"}
+{"frame":26,"t":3548.384,"phase":"place","step":26,"placed":26,"vias":0,"unrouted":207,"reconstructed":true,"subject":"C35","file":"0026.svg"}
+{"frame":27,"t":3548.986,"phase":"place","step":27,"placed":27,"vias":0,"unrouted":209,"reconstructed":true,"subject":"C36","file":"0027.svg"}
+{"frame":28,"t":3549.589,"phase":"place","step":28,"placed":28,"vias":0,"unrouted":211,"reconstructed":true,"subject":"C39","file":"0028.svg"}
+{"frame":29,"t":3550.181,"phase":"place","step":29,"placed":29,"vias":0,"unrouted":213,"reconstructed":true,"subject":"C37","file":"0029.svg"}
+{"frame":30,"t":3550.76,"phase":"place","step":30,"placed":30,"vias":0,"unrouted":215,"reconstructed":true,"subject":"C34","file":"0030.svg"}
+{"frame":31,"t":3551.345,"phase":"place","step":31,"placed":31,"vias":0,"unrouted":217,"reconstructed":true,"subject":"C31","file":"0031.svg"}
+{"frame":32,"t":3551.961,"phase":"place","step":32,"placed":32,"vias":0,"unrouted":219,"reconstructed":true,"subject":"C32","file":"0032.svg"}
+{"frame":33,"t":3552.602,"phase":"place","step":33,"placed":33,"vias":0,"unrouted":221,"reconstructed":true,"subject":"C33","file":"0033.svg"}
+{"frame":34,"t":3553.209,"phase":"place","step":34,"placed":34,"vias":0,"unrouted":223,"reconstructed":true,"subject":"C30","file":"0034.svg"}
+{"frame":35,"t":3553.804,"phase":"place","step":35,"placed":35,"vias":0,"unrouted":225,"reconstructed":true,"subject":"C4","file":"0035.svg"}
+{"frame":36,"t":3554.409,"phase":"place","step":36,"placed":36,"vias":0,"unrouted":227,"reconstructed":true,"subject":"C5","file":"0036.svg"}
+{"frame":37,"t":3555.021,"phase":"place","step":37,"placed":37,"vias":0,"unrouted":229,"reconstructed":true,"subject":"C6","file":"0037.svg"}
+{"frame":38,"t":3555.626,"phase":"place","step":38,"placed":38,"vias":0,"unrouted":231,"reconstructed":true,"subject":"C7","file":"0038.svg"}
+{"frame":39,"t":3556.228,"phase":"place","step":39,"placed":39,"vias":0,"unrouted":233,"reconstructed":true,"subject":"C1","file":"0039.svg"}
+{"frame":40,"t":3556.833,"phase":"place","step":40,"placed":40,"vias":0,"unrouted":235,"reconstructed":true,"subject":"C2","file":"0040.svg"}
+{"frame":41,"t":3557.41,"phase":"place","step":41,"placed":41,"vias":0,"unrouted":237,"reconstructed":true,"subject":"C3","file":"0041.svg"}
+{"frame":42,"t":3558.019,"phase":"place","step":42,"placed":42,"vias":0,"unrouted":239,"reconstructed":true,"subject":"C22","file":"0042.svg"}
+{"frame":43,"t":3558.6,"phase":"place","step":43,"placed":43,"vias":0,"unrouted":241,"reconstructed":true,"subject":"C26","file":"0043.svg"}
+{"frame":44,"t":3559.169,"phase":"place","step":44,"placed":44,"vias":0,"unrouted":243,"reconstructed":true,"subject":"C43","file":"0044.svg"}
+{"frame":45,"t":3559.727,"phase":"place","step":45,"placed":45,"vias":0,"unrouted":245,"reconstructed":true,"subject":"C80","file":"0045.svg"}
+{"frame":46,"t":3560.276,"phase":"place","step":46,"placed":46,"vias":0,"unrouted":247,"reconstructed":true,"subject":"C81","file":"0046.svg"}
+{"frame":47,"t":3560.819,"phase":"place","step":47,"placed":47,"vias":0,"unrouted":249,"reconstructed":true,"subject":"R33","file":"0047.svg"}
+{"frame":48,"t":3561.378,"phase":"place","step":48,"placed":48,"vias":0,"unrouted":251,"reconstructed":true,"subject":"C44","file":"0048.svg"}
+{"frame":49,"t":3561.917,"phase":"place","step":49,"placed":49,"vias":0,"unrouted":257,"reconstructed":true,"subject":"Q1","file":"0049.svg"}
+{"frame":50,"t":3562.477,"phase":"place","step":50,"placed":50,"vias":0,"unrouted":259,"reconstructed":true,"subject":"R21","file":"0050.svg"}
+{"frame":51,"t":3563.048,"phase":"place","step":51,"placed":51,"vias":0,"unrouted":261,"reconstructed":true,"subject":"R22","file":"0051.svg"}
+{"frame":52,"t":3563.632,"phase":"place","step":52,"placed":52,"vias":0,"unrouted":263,"reconstructed":true,"subject":"R23","file":"0052.svg"}
+{"frame":53,"t":3564.216,"phase":"place","step":53,"placed":53,"vias":0,"unrouted":265,"reconstructed":true,"subject":"R68","file":"0053.svg"}
+{"frame":54,"t":3564.796,"phase":"place","step":54,"placed":54,"vias":0,"unrouted":267,"reconstructed":true,"subject":"R69","file":"0054.svg"}
+{"frame":55,"t":3565.393,"phase":"place","step":55,"placed":55,"vias":0,"unrouted":269,"reconstructed":true,"subject":"R70","file":"0055.svg"}
+{"frame":56,"t":3565.981,"phase":"place","step":56,"placed":56,"vias":0,"unrouted":271,"reconstructed":true,"subject":"R71","file":"0056.svg"}
+{"frame":57,"t":3566.554,"phase":"place","step":57,"placed":57,"vias":0,"unrouted":273,"reconstructed":true,"subject":"R72","file":"0057.svg"}
+{"frame":58,"t":3567.109,"phase":"place","step":58,"placed":58,"vias":0,"unrouted":275,"reconstructed":true,"subject":"R73","file":"0058.svg"}
+{"frame":59,"t":3567.677,"phase":"place","step":59,"placed":59,"vias":0,"unrouted":277,"reconstructed":true,"subject":"R74","file":"0059.svg"}
+{"frame":60,"t":3568.251,"phase":"place","step":60,"placed":60,"vias":0,"unrouted":279,"reconstructed":true,"subject":"R75","file":"0060.svg"}
+{"frame":61,"t":3568.942,"phase":"place","step":61,"placed":61,"vias":0,"unrouted":281,"reconstructed":true,"subject":"R80","file":"0061.svg"}
+{"frame":62,"t":3569.735,"phase":"place","step":62,"placed":62,"vias":0,"unrouted":283,"reconstructed":true,"subject":"R81","file":"0062.svg"}
+{"frame":63,"t":3570.706,"phase":"place","step":63,"placed":63,"vias":0,"unrouted":285,"reconstructed":true,"subject":"R30","file":"0063.svg"}
+{"frame":64,"t":3571.384,"phase":"place","step":64,"placed":64,"vias":0,"unrouted":287,"reconstructed":true,"subject":"R31","file":"0064.svg"}
+{"frame":65,"t":3571.968,"phase":"place","step":65,"placed":65,"vias":0,"unrouted":289,"reconstructed":true,"subject":"R32","file":"0065.svg"}
+{"frame":66,"t":3572.503,"phase":"place","step":66,"placed":66,"vias":0,"unrouted":291,"reconstructed":true,"subject":"R34","file":"0066.svg"}
+{"frame":67,"t":3573.044,"phase":"place","step":67,"placed":67,"vias":0,"unrouted":293,"reconstructed":true,"subject":"R66","file":"0067.svg"}
+{"frame":68,"t":3573.614,"phase":"place","step":68,"placed":68,"vias":0,"unrouted":295,"reconstructed":true,"subject":"R67","file":"0068.svg"}
+{"frame":69,"t":3574.271,"phase":"place","step":69,"placed":69,"vias":0,"unrouted":297,"reconstructed":true,"subject":"R90","file":"0069.svg"}
+{"frame":70,"t":3574.933,"phase":"place","step":70,"placed":70,"vias":0,"unrouted":299,"reconstructed":true,"subject":"R91","file":"0070.svg"}
+{"frame":71,"t":3575.715,"phase":"place","step":71,"placed":71,"vias":0,"unrouted":301,"reconstructed":true,"subject":"R27","file":"0071.svg"}
+{"frame":72,"t":3576.342,"phase":"place","step":72,"placed":72,"vias":0,"unrouted":303,"reconstructed":true,"subject":"C45","file":"0072.svg"}
+{"frame":73,"t":3576.917,"phase":"place","step":73,"placed":73,"vias":0,"unrouted":305,"reconstructed":true,"subject":"C23","file":"0073.svg"}
+{"frame":74,"t":3577.652,"phase":"place","step":74,"placed":74,"vias":0,"unrouted":307,"reconstructed":true,"subject":"C24","file":"0074.svg"}
+{"frame":75,"t":3578.318,"phase":"place","step":75,"placed":75,"vias":0,"unrouted":309,"reconstructed":true,"subject":"C25","file":"0075.svg"}
+{"frame":76,"t":3578.934,"phase":"place","step":76,"placed":76,"vias":0,"unrouted":311,"reconstructed":true,"subject":"C27","file":"0076.svg"}
+{"frame":77,"t":3579.511,"phase":"place","step":77,"placed":77,"vias":0,"unrouted":313,"reconstructed":true,"subject":"C28","file":"0077.svg"}
+{"frame":78,"t":3580.089,"phase":"place","step":78,"placed":78,"vias":0,"unrouted":315,"reconstructed":true,"subject":"C29","file":"0078.svg"}
+{"frame":79,"t":3580.643,"phase":"route","step":1,"placed":78,"vias":0,"unrouted":314,"reconstructed":true,"subject":"/Host and flash/RF_MATCH2","file":"0079.svg"}
+{"frame":80,"t":3581.16,"phase":"route","step":2,"placed":78,"vias":0,"unrouted":313,"reconstructed":true,"subject":"/Host and flash/RF_MATCH1","file":"0080.svg"}
+{"frame":81,"t":3581.686,"phase":"route","step":3,"placed":78,"vias":0,"unrouted":312,"reconstructed":true,"subject":"/Host and flash/RF_MATCH2","file":"0081.svg"}
+{"frame":82,"t":3582.273,"phase":"route","step":4,"placed":78,"vias":0,"unrouted":311,"reconstructed":true,"subject":"/Host and flash/RF_MATCH1","file":"0082.svg"}
+{"frame":83,"t":3582.777,"phase":"route","step":5,"placed":78,"vias":0,"unrouted":310,"reconstructed":true,"subject":"/Host and flash/BLE_UFL","file":"0083.svg"}
+{"frame":84,"t":3583.304,"phase":"route","step":6,"placed":78,"vias":0,"unrouted":309,"reconstructed":true,"subject":"/Host and flash/BLE_UFL","file":"0084.svg"}
+{"frame":85,"t":3583.906,"phase":"route","step":7,"placed":78,"vias":0,"unrouted":308,"reconstructed":true,"subject":"/Host and flash/HOST_RF","file":"0085.svg"}
+{"frame":86,"t":3584.662,"phase":"route","step":8,"placed":78,"vias":0,"unrouted":307,"reconstructed":true,"subject":"/GNSS/GNSS_ANT","file":"0086.svg"}
+{"frame":87,"t":3585.154,"phase":"route","step":9,"placed":78,"vias":0,"unrouted":306,"reconstructed":true,"subject":"/Modem and SIM/LTE_ANT","file":"0087.svg"}
+{"frame":88,"t":3585.701,"phase":"route","step":10,"placed":78,"vias":0,"unrouted":305,"reconstructed":true,"subject":"/Host and flash/HOST_XC2","file":"0088.svg"}
+{"frame":89,"t":3586.322,"phase":"route","step":11,"placed":78,"vias":0,"unrouted":304,"reconstructed":true,"subject":"/Host and flash/HOST_XL1","file":"0089.svg"}
+{"frame":90,"t":3587.467,"phase":"route","step":12,"placed":78,"vias":0,"unrouted":303,"reconstructed":true,"subject":"/Host and flash/HOST_XL2","file":"0090.svg"}
+{"frame":91,"t":3588.072,"phase":"route","step":13,"placed":78,"vias":0,"unrouted":302,"reconstructed":true,"subject":"/Host and flash/HOST_XC1","file":"0091.svg"}
+{"frame":92,"t":3588.682,"phase":"route","step":14,"placed":78,"vias":0,"unrouted":301,"reconstructed":true,"subject":"/Power/U1_SW","file":"0092.svg"}
+{"frame":93,"t":3589.327,"phase":"route","step":15,"placed":78,"vias":0,"unrouted":300,"reconstructed":true,"subject":"/GNSS/GNSS_RESERVED_LINK","file":"0093.svg"}
+{"frame":94,"t":3590.166,"phase":"route","step":16,"placed":78,"vias":0,"unrouted":299,"reconstructed":true,"subject":"/Host and flash/HOST_DECD","file":"0094.svg"}
+{"frame":95,"t":3590.892,"phase":"route","step":17,"placed":78,"vias":0,"unrouted":298,"reconstructed":true,"subject":"/Host and flash/HOST_DECD","file":"0095.svg"}
+{"frame":96,"t":3591.605,"phase":"route","step":18,"placed":78,"vias":0,"unrouted":297,"reconstructed":true,"subject":"/Host and flash/HOST_DECD","file":"0096.svg"}
+{"frame":97,"t":3592.268,"phase":"route","step":19,"placed":78,"vias":0,"unrouted":296,"reconstructed":true,"subject":"/Host and flash/HOST_DCC","file":"0097.svg"}
+{"frame":98,"t":3592.97,"phase":"route","step":20,"placed":78,"vias":2,"unrouted":295,"reconstructed":true,"subject":"/Host and flash/HOST_RESET_IC","file":"0098.svg"}
+{"frame":99,"t":3593.651,"phase":"route","step":21,"placed":78,"vias":3,"unrouted":294,"reconstructed":true,"subject":"/MODEM_USB_DN","file":"0099.svg"}
+{"frame":100,"t":3594.334,"phase":"route","step":22,"placed":78,"vias":4,"unrouted":293,"reconstructed":true,"subject":"/MODEM_USB_DP","file":"0100.svg"}
+{"frame":101,"t":3594.991,"phase":"route","step":23,"placed":78,"vias":5,"unrouted":293,"reconstructed":true,"subject":"VIN","file":"0101.svg"}
+{"frame":102,"t":3595.66,"phase":"route","step":24,"placed":78,"vias":6,"unrouted":293,"reconstructed":true,"subject":"VIN","file":"0102.svg"}
+{"frame":103,"t":3596.34,"phase":"route","step":25,"placed":78,"vias":7,"unrouted":293,"reconstructed":true,"subject":"VIN","file":"0103.svg"}
+{"frame":104,"t":3596.999,"phase":"route","step":26,"placed":78,"vias":8,"unrouted":293,"reconstructed":true,"subject":"VIN","file":"0104.svg"}
+{"frame":105,"t":3597.663,"phase":"route","step":27,"placed":78,"vias":9,"unrouted":293,"reconstructed":true,"subject":"VIN","file":"0105.svg"}
+{"frame":106,"t":3598.275,"phase":"route","step":28,"placed":78,"vias":10,"unrouted":293,"reconstructed":true,"subject":"VIN","file":"0106.svg"}
+{"frame":107,"t":3598.86,"phase":"route","step":29,"placed":78,"vias":12,"unrouted":292,"reconstructed":true,"subject":"/GNSS/GNSS_HOST_TX","file":"0107.svg"}
+{"frame":108,"t":3599.46,"phase":"route","step":30,"placed":78,"vias":14,"unrouted":291,"reconstructed":true,"subject":"/GNSS/GNSS_HOST_RX","file":"0108.svg"}
+{"frame":109,"t":3600.04,"phase":"route","step":31,"placed":78,"vias":16,"unrouted":290,"reconstructed":true,"subject":"/Host and flash/FLASH_CS","file":"0109.svg"}
+{"frame":110,"t":3600.621,"phase":"route","step":32,"placed":78,"vias":18,"unrouted":289,"reconstructed":true,"subject":"/Host and flash/HOST_MODEM_STATUS","file":"0110.svg"}
+{"frame":111,"t":3601.247,"phase":"route","step":33,"placed":78,"vias":20,"unrouted":288,"reconstructed":true,"subject":"/Host and flash/HOST_MODEM_CTS","file":"0111.svg"}
+{"frame":112,"t":3601.933,"phase":"route","step":34,"placed":78,"vias":21,"unrouted":287,"reconstructed":true,"subject":"/Carrier pads/GPIO2","file":"0112.svg"}
+{"frame":113,"t":3602.489,"phase":"route","step":35,"placed":78,"vias":22,"unrouted":286,"reconstructed":true,"subject":"/Carrier pads/CARRIER_SPI_MOSI","file":"0113.svg"}
+{"frame":114,"t":3603.024,"phase":"route","step":36,"placed":78,"vias":23,"unrouted":285,"reconstructed":true,"subject":"/Carrier pads/CARRIER_SPI_MISO","file":"0114.svg"}
+{"frame":115,"t":3603.549,"phase":"route","step":37,"placed":78,"vias":24,"unrouted":284,"reconstructed":true,"subject":"/Carrier pads/GPIO0_AIN0","file":"0115.svg"}
+{"frame":116,"t":3604.031,"phase":"route","step":38,"placed":78,"vias":25,"unrouted":283,"reconstructed":true,"subject":"/GPIO5","file":"0116.svg"}
+{"frame":117,"t":3604.509,"phase":"route","step":39,"placed":78,"vias":27,"unrouted":282,"reconstructed":true,"subject":"/Host and flash/FLASH_MOSI","file":"0117.svg"}
+{"frame":118,"t":3605.041,"phase":"route","step":40,"placed":78,"vias":27,"unrouted":281,"reconstructed":true,"subject":"/Host and flash/HOST_DECA","file":"0118.svg"}
+{"frame":119,"t":3605.658,"phase":"route","step":41,"placed":78,"vias":27,"unrouted":280,"reconstructed":true,"subject":"/Host and flash/HOST_DECA","file":"0119.svg"}
+{"frame":120,"t":3607.158,"phase":"route","step":42,"placed":78,"vias":29,"unrouted":279,"reconstructed":true,"subject":"/Host and flash/HOST_DECA","file":"0120.svg"}
+{"frame":121,"t":3609.162,"phase":"route","step":43,"placed":78,"vias":31,"unrouted":278,"reconstructed":true,"subject":"/Host and flash/HOST_DECA","file":"0121.svg"}
+{"frame":122,"t":3611.135,"phase":"route","step":44,"placed":78,"vias":33,"unrouted":277,"reconstructed":true,"subject":"/Host and flash/HOST_DECA","file":"0122.svg"}
+{"frame":123,"t":3613.306,"phase":"route","step":45,"placed":78,"vias":34,"unrouted":276,"reconstructed":true,"subject":"/Carrier pads/CARRIER_UART_TX","file":"0123.svg"}
+{"frame":124,"t":3617.669,"phase":"route","step":46,"placed":78,"vias":34,"unrouted":275,"reconstructed":true,"subject":"/Carrier pads/GPIO3","file":"0124.svg"}
+{"frame":125,"t":3620.225,"phase":"route","step":47,"placed":78,"vias":35,"unrouted":274,"reconstructed":true,"subject":"/Carrier pads/CARRIER_UART_RX","file":"0125.svg"}
+{"frame":126,"t":3622.44,"phase":"route","step":48,"placed":78,"vias":35,"unrouted":273,"reconstructed":true,"subject":"/Carrier pads/GPIO4","file":"0126.svg"}
+{"frame":127,"t":3624.123,"phase":"route","step":49,"placed":78,"vias":35,"unrouted":272,"reconstructed":true,"subject":"/Carrier pads/HOST_SWDIO","file":"0127.svg"}
+{"frame":128,"t":3625.596,"phase":"route","step":50,"placed":78,"vias":36,"unrouted":271,"reconstructed":true,"subject":"/Carrier pads/HOST_SWDCLK","file":"0128.svg"}
+{"frame":129,"t":3626.197,"phase":"route","step":51,"placed":78,"vias":36,"unrouted":270,"reconstructed":true,"subject":"/SIM2_CLK","file":"0129.svg"}
+{"frame":130,"t":3626.703,"phase":"route","step":52,"placed":78,"vias":36,"unrouted":269,"reconstructed":true,"subject":"/SIM1_IO","file":"0130.svg"}
+{"frame":131,"t":3627.191,"phase":"route","step":53,"placed":78,"vias":36,"unrouted":268,"reconstructed":true,"subject":"/SIM2_IO","file":"0131.svg"}
+{"frame":132,"t":3627.647,"phase":"route","step":54,"placed":78,"vias":36,"unrouted":267,"reconstructed":true,"subject":"/SIM1_CLK","file":"0132.svg"}
+{"frame":133,"t":3628.101,"phase":"route","step":55,"placed":78,"vias":36,"unrouted":266,"reconstructed":true,"subject":"/SIM2_RST","file":"0133.svg"}
+{"frame":134,"t":3628.55,"phase":"route","step":56,"placed":78,"vias":36,"unrouted":265,"reconstructed":true,"subject":"/Host and flash/HOST_RESET_IC","file":"0134.svg"}
+{"frame":135,"t":3629.003,"phase":"route","step":57,"placed":78,"vias":36,"unrouted":264,"reconstructed":true,"subject":"/SIM1_RST","file":"0135.svg"}
+{"frame":136,"t":3629.44,"phase":"route","step":58,"placed":78,"vias":36,"unrouted":263,"reconstructed":true,"subject":"/Carrier pads/HOST_nRESET","file":"0136.svg"}
+{"frame":137,"t":3629.869,"phase":"route","step":59,"placed":78,"vias":36,"unrouted":262,"reconstructed":true,"subject":"/SIM1_VOUT","file":"0137.svg"}
+{"frame":138,"t":3630.332,"phase":"route","step":60,"placed":78,"vias":36,"unrouted":261,"reconstructed":true,"subject":"/Modem and SIM/MODEM_RX","file":"0138.svg"}
+{"frame":139,"t":3630.784,"phase":"route","step":61,"placed":78,"vias":37,"unrouted":260,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0139.svg"}
+{"frame":140,"t":3631.238,"phase":"route","step":62,"placed":78,"vias":38,"unrouted":260,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0140.svg"}
+{"frame":141,"t":3631.681,"phase":"route","step":63,"placed":78,"vias":39,"unrouted":260,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0141.svg"}
+{"frame":142,"t":3632.129,"phase":"route","step":64,"placed":78,"vias":41,"unrouted":259,"reconstructed":true,"subject":"/Host and flash/HOST_MODEM_NETWORK","file":"0142.svg"}
+{"frame":143,"t":3632.579,"phase":"route","step":65,"placed":78,"vias":43,"unrouted":258,"reconstructed":true,"subject":"/Host and flash/HOST_MODEM_RX","file":"0143.svg"}
+{"frame":144,"t":3633.062,"phase":"route","step":66,"placed":78,"vias":44,"unrouted":258,"reconstructed":true,"subject":"/Modem interface/HOST_MODEM_RESET","file":"0144.svg"}
+{"frame":145,"t":3633.512,"phase":"route","step":67,"placed":78,"vias":47,"unrouted":257,"reconstructed":true,"subject":"/Carrier pads/CARRIER_I2C_SDA","file":"0145.svg"}
+{"frame":146,"t":3633.963,"phase":"route","step":68,"placed":78,"vias":49,"unrouted":256,"reconstructed":true,"subject":"/SIM1_DET_N","file":"0146.svg"}
+{"frame":147,"t":3634.41,"phase":"route","step":69,"placed":78,"vias":51,"unrouted":255,"reconstructed":true,"subject":"/Carrier pads/GPIO1_AIN1","file":"0147.svg"}
+{"frame":148,"t":3634.852,"phase":"route","step":70,"placed":78,"vias":54,"unrouted":254,"reconstructed":true,"subject":"/Host and flash/FLASH_MISO","file":"0148.svg"}
+{"frame":149,"t":3635.288,"phase":"route","step":71,"placed":78,"vias":56,"unrouted":253,"reconstructed":true,"subject":"/Host and flash/HOST_MODEM_TX","file":"0149.svg"}
+{"frame":150,"t":3635.718,"phase":"route","step":72,"placed":78,"vias":58,"unrouted":252,"reconstructed":true,"subject":"/Carrier pads/CARRIER_SPI_CS","file":"0150.svg"}
+{"frame":151,"t":3636.137,"phase":"route","step":73,"placed":78,"vias":60,"unrouted":251,"reconstructed":true,"subject":"/Host and flash/HOST_MODEM_RTS","file":"0151.svg"}
+{"frame":152,"t":3636.547,"phase":"route","step":74,"placed":78,"vias":60,"unrouted":250,"reconstructed":true,"subject":"/SIM1_DET_N","file":"0152.svg"}
+{"frame":153,"t":3636.987,"phase":"route","step":75,"placed":78,"vias":60,"unrouted":249,"reconstructed":true,"subject":"/Carrier pads/HOST_nRESET","file":"0153.svg"}
+{"frame":154,"t":3637.423,"phase":"route","step":76,"placed":78,"vias":60,"unrouted":248,"reconstructed":true,"subject":"/SIM2_RST","file":"0154.svg"}
+{"frame":155,"t":3637.868,"phase":"route","step":77,"placed":78,"vias":60,"unrouted":247,"reconstructed":true,"subject":"/SIM2_IO","file":"0155.svg"}
+{"frame":156,"t":3638.291,"phase":"route","step":78,"placed":78,"vias":60,"unrouted":246,"reconstructed":true,"subject":"/SIM2_CLK","file":"0156.svg"}
+{"frame":157,"t":3638.723,"phase":"route","step":79,"placed":78,"vias":60,"unrouted":245,"reconstructed":true,"subject":"/Host and flash/FLASH_CS","file":"0157.svg"}
+{"frame":158,"t":3639.169,"phase":"route","step":80,"placed":78,"vias":60,"unrouted":244,"reconstructed":true,"subject":"/Carrier pads/HOST_nRESET","file":"0158.svg"}
+{"frame":159,"t":3639.588,"phase":"route","step":81,"placed":78,"vias":62,"unrouted":243,"reconstructed":true,"subject":"/GNSS/GNSS_G7","file":"0159.svg"}
+{"frame":160,"t":3640.01,"phase":"route","step":82,"placed":78,"vias":62,"unrouted":242,"reconstructed":true,"subject":"/Modem and SIM/MODEM_TX","file":"0160.svg"}
+{"frame":161,"t":3640.433,"phase":"route","step":83,"placed":78,"vias":62,"unrouted":241,"reconstructed":true,"subject":"/SIM1_IO","file":"0161.svg"}
+{"frame":162,"t":3640.858,"phase":"route","step":84,"placed":78,"vias":62,"unrouted":240,"reconstructed":true,"subject":"/GNSS/GNSS_F9","file":"0162.svg"}
+{"frame":163,"t":3641.275,"phase":"route","step":85,"placed":78,"vias":62,"unrouted":239,"reconstructed":true,"subject":"/Modem and SIM/MODEM_CTS","file":"0163.svg"}
+{"frame":164,"t":3641.716,"phase":"route","step":86,"placed":78,"vias":62,"unrouted":238,"reconstructed":true,"subject":"/CARRIER_MODEM_DEBUG_RX","file":"0164.svg"}
+{"frame":165,"t":3642.433,"phase":"route","step":87,"placed":78,"vias":62,"unrouted":237,"reconstructed":true,"subject":"/Host and flash/FLASH_WP","file":"0165.svg"}
+{"frame":166,"t":3643.054,"phase":"route","step":88,"placed":78,"vias":63,"unrouted":236,"reconstructed":true,"subject":"/CARRIER_MODEM_DEBUG_TX","file":"0166.svg"}
+{"frame":167,"t":3643.561,"phase":"route","step":89,"placed":78,"vias":64,"unrouted":235,"reconstructed":true,"subject":"/SIM1_RST","file":"0167.svg"}
+{"frame":168,"t":3644.055,"phase":"route","step":90,"placed":78,"vias":64,"unrouted":234,"reconstructed":true,"subject":"/Modem and SIM/MODEM_DEBUG_RX","file":"0168.svg"}
+{"frame":169,"t":3644.509,"phase":"route","step":91,"placed":78,"vias":64,"unrouted":233,"reconstructed":true,"subject":"/Modem interface/HOST_MODEM_POWERKEY","file":"0169.svg"}
+{"frame":170,"t":3644.966,"phase":"route","step":92,"placed":78,"vias":64,"unrouted":232,"reconstructed":true,"subject":"/SIM1_CLK","file":"0170.svg"}
+{"frame":171,"t":3645.415,"phase":"route","step":93,"placed":78,"vias":64,"unrouted":231,"reconstructed":true,"subject":"/Modem and SIM/MODEM_DEBUG_TX","file":"0171.svg"}
+{"frame":172,"t":3645.89,"phase":"route","step":94,"placed":78,"vias":64,"unrouted":230,"reconstructed":true,"subject":"/Modem and SIM/SIM1_CLK_RAW","file":"0172.svg"}
+{"frame":173,"t":3646.378,"phase":"route","step":95,"placed":78,"vias":64,"unrouted":229,"reconstructed":true,"subject":"/Modem and SIM/MODEM_RTS","file":"0173.svg"}
+{"frame":174,"t":3646.82,"phase":"route","step":96,"placed":78,"vias":64,"unrouted":228,"reconstructed":true,"subject":"/Modem and SIM/SIM1_RST_RAW","file":"0174.svg"}
+{"frame":175,"t":3647.296,"phase":"route","step":97,"placed":78,"vias":64,"unrouted":227,"reconstructed":true,"subject":"/Modem and SIM/MODEM_STATUS","file":"0175.svg"}
+{"frame":176,"t":3647.835,"phase":"route","step":98,"placed":78,"vias":66,"unrouted":226,"reconstructed":true,"subject":"/Modem and SIM/SIM1_IO_RAW","file":"0176.svg"}
+{"frame":177,"t":3648.313,"phase":"route","step":99,"placed":78,"vias":66,"unrouted":225,"reconstructed":true,"subject":"MODEM_IO_1V8","file":"0177.svg"}
+{"frame":178,"t":3648.773,"phase":"route","step":100,"placed":78,"vias":66,"unrouted":224,"reconstructed":true,"subject":"/Carrier pads/CARRIER_I2C_SCL","file":"0178.svg"}
+{"frame":179,"t":3649.207,"phase":"route","step":101,"placed":78,"vias":68,"unrouted":223,"reconstructed":true,"subject":"/Modem and SIM/MODEM_NETWORK","file":"0179.svg"}
+{"frame":180,"t":3649.631,"phase":"route","step":102,"placed":78,"vias":69,"unrouted":222,"reconstructed":true,"subject":"/SIM1_VOUT","file":"0180.svg"}
+{"frame":181,"t":3650.097,"phase":"route","step":103,"placed":78,"vias":72,"unrouted":221,"reconstructed":true,"subject":"/Modem and SIM/MODEM_POWERKEY","file":"0181.svg"}
+{"frame":182,"t":3650.538,"phase":"route","step":104,"placed":78,"vias":73,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0182.svg"}
+{"frame":183,"t":3650.968,"phase":"route","step":105,"placed":78,"vias":74,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0183.svg"}
+{"frame":184,"t":3651.393,"phase":"route","step":106,"placed":78,"vias":75,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0184.svg"}
+{"frame":185,"t":3651.82,"phase":"route","step":107,"placed":78,"vias":76,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0185.svg"}
+{"frame":186,"t":3652.264,"phase":"route","step":108,"placed":78,"vias":77,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0186.svg"}
+{"frame":187,"t":3652.699,"phase":"route","step":109,"placed":78,"vias":78,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0187.svg"}
+{"frame":188,"t":3653.151,"phase":"route","step":110,"placed":78,"vias":79,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0188.svg"}
+{"frame":189,"t":3653.594,"phase":"route","step":111,"placed":78,"vias":80,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0189.svg"}
+{"frame":190,"t":3654.039,"phase":"route","step":112,"placed":78,"vias":81,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0190.svg"}
+{"frame":191,"t":3654.529,"phase":"route","step":113,"placed":78,"vias":82,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0191.svg"}
+{"frame":192,"t":3655.033,"phase":"route","step":114,"placed":78,"vias":83,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0192.svg"}
+{"frame":193,"t":3655.513,"phase":"route","step":115,"placed":78,"vias":84,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0193.svg"}
+{"frame":194,"t":3655.97,"phase":"route","step":116,"placed":78,"vias":85,"unrouted":220,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0194.svg"}
+{"frame":195,"t":3656.4,"phase":"route","step":117,"placed":78,"vias":88,"unrouted":219,"reconstructed":true,"subject":"/Host and flash/FLASH_SCK","file":"0195.svg"}
+{"frame":196,"t":3656.838,"phase":"route","step":118,"placed":78,"vias":88,"unrouted":218,"reconstructed":true,"subject":"/Carrier pads/CARRIER_I2C_SDA","file":"0196.svg"}
+{"frame":197,"t":3657.269,"phase":"route","step":119,"placed":78,"vias":89,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0197.svg"}
+{"frame":198,"t":3657.688,"phase":"route","step":120,"placed":78,"vias":90,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0198.svg"}
+{"frame":199,"t":3658.121,"phase":"route","step":121,"placed":78,"vias":91,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0199.svg"}
+{"frame":200,"t":3658.565,"phase":"route","step":122,"placed":78,"vias":92,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0200.svg"}
+{"frame":201,"t":3659.019,"phase":"route","step":123,"placed":78,"vias":93,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0201.svg"}
+{"frame":202,"t":3659.466,"phase":"route","step":124,"placed":78,"vias":94,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0202.svg"}
+{"frame":203,"t":3659.896,"phase":"route","step":125,"placed":78,"vias":95,"unrouted":218,"reconstructed":true,"subject":"GND","file":"0203.svg"}
+{"frame":204,"t":3660.325,"phase":"route","step":126,"placed":78,"vias":96,"unrouted":218,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0204.svg"}
+{"frame":205,"t":3660.769,"phase":"route","step":127,"placed":78,"vias":97,"unrouted":217,"reconstructed":true,"subject":"/Carrier pads/CARRIER_SPI_SCK","file":"0205.svg"}
+{"frame":206,"t":3661.241,"phase":"route","step":128,"placed":78,"vias":97,"unrouted":216,"reconstructed":true,"subject":"/Modem interface/HOST_MODEM_POWERKEY","file":"0206.svg"}
+{"frame":207,"t":3661.769,"phase":"route","step":129,"placed":78,"vias":99,"unrouted":215,"reconstructed":true,"subject":"/Carrier pads/CARRIER_I2C_SCL","file":"0207.svg"}
+{"frame":208,"t":3662.286,"phase":"route","step":130,"placed":78,"vias":100,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0208.svg"}
+{"frame":209,"t":3662.754,"phase":"route","step":131,"placed":78,"vias":102,"unrouted":213,"reconstructed":true,"subject":"/Modem interface/HOST_MODEM_RESET","file":"0209.svg"}
+{"frame":210,"t":3663.302,"phase":"route","step":132,"placed":78,"vias":104,"unrouted":212,"reconstructed":true,"subject":"/Modem and SIM/MODEM_nRESET","file":"0210.svg"}
+{"frame":211,"t":3663.94,"phase":"route","step":133,"placed":78,"vias":104,"unrouted":211,"reconstructed":true,"subject":"VIN","file":"0211.svg"}
+{"frame":212,"t":3664.508,"phase":"route","step":134,"placed":78,"vias":104,"unrouted":210,"reconstructed":true,"subject":"VIN","file":"0212.svg"}
+{"frame":213,"t":3665.026,"phase":"route","step":135,"placed":78,"vias":104,"unrouted":209,"reconstructed":true,"subject":"VIN","file":"0213.svg"}
+{"frame":214,"t":3665.536,"phase":"route","step":136,"placed":78,"vias":104,"unrouted":208,"reconstructed":true,"subject":"VIN","file":"0214.svg"}
+{"frame":215,"t":3666.022,"phase":"route","step":137,"placed":78,"vias":104,"unrouted":208,"reconstructed":true,"subject":"VIN","file":"0215.svg"}
+{"frame":216,"t":3666.503,"phase":"route","step":138,"placed":78,"vias":104,"unrouted":207,"reconstructed":true,"subject":"VIN","file":"0216.svg"}
+{"frame":217,"t":3666.962,"phase":"route","step":139,"placed":78,"vias":104,"unrouted":206,"reconstructed":true,"subject":"VIN","file":"0217.svg"}
+{"frame":218,"t":3667.397,"phase":"route","step":140,"placed":78,"vias":104,"unrouted":205,"reconstructed":true,"subject":"VIN","file":"0218.svg"}
+{"frame":219,"t":3667.857,"phase":"route","step":141,"placed":78,"vias":104,"unrouted":204,"reconstructed":true,"subject":"VIN","file":"0219.svg"}
+{"frame":220,"t":3668.318,"phase":"route","step":142,"placed":78,"vias":104,"unrouted":203,"reconstructed":true,"subject":"VIN","file":"0220.svg"}
+{"frame":221,"t":3668.801,"phase":"route","step":143,"placed":78,"vias":104,"unrouted":202,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0221.svg"}
+{"frame":222,"t":3669.308,"phase":"route","step":144,"placed":78,"vias":104,"unrouted":201,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0222.svg"}
+{"frame":223,"t":3669.813,"phase":"route","step":145,"placed":78,"vias":104,"unrouted":200,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0223.svg"}
+{"frame":224,"t":3670.293,"phase":"route","step":146,"placed":78,"vias":104,"unrouted":199,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0224.svg"}
+{"frame":225,"t":3670.761,"phase":"route","step":147,"placed":78,"vias":105,"unrouted":199,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0225.svg"}
+{"frame":226,"t":3671.233,"phase":"route","step":148,"placed":78,"vias":106,"unrouted":199,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0226.svg"}
+{"frame":227,"t":3671.841,"phase":"route","step":149,"placed":78,"vias":107,"unrouted":199,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0227.svg"}
+{"frame":228,"t":3672.589,"phase":"route","step":150,"placed":78,"vias":108,"unrouted":199,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0228.svg"}
+{"frame":229,"t":3673.313,"phase":"route","step":151,"placed":78,"vias":109,"unrouted":199,"reconstructed":true,"subject":"VIN","file":"0229.svg"}
+{"frame":230,"t":3674.003,"phase":"route","step":152,"placed":78,"vias":110,"unrouted":199,"reconstructed":true,"subject":"VDD_HOST_1V8","file":"0230.svg"}
+{"frame":231,"t":3674.621,"phase":"route","step":153,"placed":78,"vias":110,"unrouted":198,"reconstructed":true,"subject":"/Host and flash/FLASH_RESET","file":"0231.svg"}
+{"frame":232,"t":3675.224,"phase":"route","step":154,"placed":78,"vias":112,"unrouted":197,"reconstructed":true,"subject":"/Modem and SIM/SIM2_RST_RAW","file":"0232.svg"}
+{"frame":233,"t":3675.829,"phase":"route","step":155,"placed":78,"vias":112,"unrouted":196,"reconstructed":true,"subject":"/Modem and SIM/SIM2_CLK_RAW","file":"0233.svg"}
+{"frame":234,"t":3676.639,"phase":"route","step":156,"placed":78,"vias":114,"unrouted":195,"reconstructed":true,"subject":"/Modem and SIM/SIM2_IO_RAW","file":"0234.svg"}
+{"frame":235,"t":3677.471,"phase":"route","step":157,"placed":78,"vias":115,"unrouted":194,"reconstructed":true,"subject":"/SIM2_VOUT","file":"0235.svg"}
+{"frame":236,"t":3678.207,"phase":"route","step":158,"placed":78,"vias":116,"unrouted":193,"reconstructed":true,"subject":"/MODEM_USB_VBUS","file":"0236.svg"}
+{"frame":237,"t":3678.93,"phase":"route","step":159,"placed":78,"vias":117,"unrouted":192,"reconstructed":true,"subject":"/SIM2_DET","file":"0237.svg"}
+{"frame":238,"t":3679.656,"phase":"route","step":160,"placed":78,"vias":117,"unrouted":191,"reconstructed":true,"subject":"VIN","file":"0238.svg"}
+{"frame":239,"t":3680.307,"phase":"route","step":161,"placed":78,"vias":118,"unrouted":192,"reconstructed":true,"subject":"GND","file":"0239.svg"}
+{"frame":240,"t":3680.908,"phase":"route","step":162,"placed":78,"vias":119,"unrouted":193,"reconstructed":true,"subject":"GND","file":"0240.svg"}
+{"frame":241,"t":3681.503,"phase":"route","step":163,"placed":78,"vias":120,"unrouted":194,"reconstructed":true,"subject":"GND","file":"0241.svg"}
+{"frame":242,"t":3682.066,"phase":"route","step":164,"placed":78,"vias":121,"unrouted":195,"reconstructed":true,"subject":"GND","file":"0242.svg"}
+{"frame":243,"t":3682.595,"phase":"route","step":165,"placed":78,"vias":122,"unrouted":196,"reconstructed":true,"subject":"GND","file":"0243.svg"}
+{"frame":244,"t":3683.109,"phase":"route","step":166,"placed":78,"vias":123,"unrouted":197,"reconstructed":true,"subject":"GND","file":"0244.svg"}
+{"frame":245,"t":3683.622,"phase":"route","step":167,"placed":78,"vias":124,"unrouted":198,"reconstructed":true,"subject":"GND","file":"0245.svg"}
+{"frame":246,"t":3684.133,"phase":"route","step":168,"placed":78,"vias":125,"unrouted":199,"reconstructed":true,"subject":"GND","file":"0246.svg"}
+{"frame":247,"t":3684.645,"phase":"route","step":169,"placed":78,"vias":126,"unrouted":200,"reconstructed":true,"subject":"GND","file":"0247.svg"}
+{"frame":248,"t":3685.158,"phase":"route","step":170,"placed":78,"vias":127,"unrouted":201,"reconstructed":true,"subject":"GND","file":"0248.svg"}
+{"frame":249,"t":3685.69,"phase":"route","step":171,"placed":78,"vias":128,"unrouted":202,"reconstructed":true,"subject":"GND","file":"0249.svg"}
+{"frame":250,"t":3686.267,"phase":"route","step":172,"placed":78,"vias":129,"unrouted":203,"reconstructed":true,"subject":"GND","file":"0250.svg"}
+{"frame":251,"t":3686.833,"phase":"route","step":173,"placed":78,"vias":130,"unrouted":204,"reconstructed":true,"subject":"GND","file":"0251.svg"}
+{"frame":252,"t":3687.362,"phase":"route","step":174,"placed":78,"vias":131,"unrouted":205,"reconstructed":true,"subject":"GND","file":"0252.svg"}
+{"frame":253,"t":3687.88,"phase":"route","step":175,"placed":78,"vias":132,"unrouted":206,"reconstructed":true,"subject":"GND","file":"0253.svg"}
+{"frame":254,"t":3688.398,"phase":"route","step":176,"placed":78,"vias":133,"unrouted":207,"reconstructed":true,"subject":"GND","file":"0254.svg"}
+{"frame":255,"t":3688.923,"phase":"route","step":177,"placed":78,"vias":134,"unrouted":208,"reconstructed":true,"subject":"GND","file":"0255.svg"}
+{"frame":256,"t":3689.439,"phase":"route","step":178,"placed":78,"vias":135,"unrouted":209,"reconstructed":true,"subject":"GND","file":"0256.svg"}
+{"frame":257,"t":3690.013,"phase":"route","step":179,"placed":78,"vias":136,"unrouted":210,"reconstructed":true,"subject":"GND","file":"0257.svg"}
+{"frame":258,"t":3690.594,"phase":"route","step":180,"placed":78,"vias":137,"unrouted":211,"reconstructed":true,"subject":"GND","file":"0258.svg"}
+{"frame":259,"t":3691.111,"phase":"route","step":181,"placed":78,"vias":138,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0259.svg"}
+{"frame":260,"t":3691.631,"phase":"route","step":182,"placed":78,"vias":139,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0260.svg"}
+{"frame":261,"t":3692.157,"phase":"route","step":183,"placed":78,"vias":140,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0261.svg"}
+{"frame":262,"t":3692.681,"phase":"route","step":184,"placed":78,"vias":141,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0262.svg"}
+{"frame":263,"t":3693.195,"phase":"route","step":185,"placed":78,"vias":142,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0263.svg"}
+{"frame":264,"t":3693.714,"phase":"route","step":186,"placed":78,"vias":143,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0264.svg"}
+{"frame":265,"t":3694.237,"phase":"route","step":187,"placed":78,"vias":144,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0265.svg"}
+{"frame":266,"t":3694.751,"phase":"route","step":188,"placed":78,"vias":145,"unrouted":212,"reconstructed":true,"subject":"GND","file":"0266.svg"}
+{"frame":267,"t":3695.253,"phase":"route","step":189,"placed":78,"vias":146,"unrouted":213,"reconstructed":true,"subject":"GND","file":"0267.svg"}
+{"frame":268,"t":3695.835,"phase":"route","step":190,"placed":78,"vias":147,"unrouted":214,"reconstructed":true,"subject":"GND","file":"0268.svg"}
+{"frame":269,"t":3696.405,"phase":"route","step":191,"placed":78,"vias":148,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0269.svg"}
+{"frame":270,"t":3696.995,"phase":"route","step":192,"placed":78,"vias":149,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0270.svg"}
+{"frame":271,"t":3697.565,"phase":"route","step":193,"placed":78,"vias":150,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0271.svg"}
+{"frame":272,"t":3698.14,"phase":"route","step":194,"placed":78,"vias":151,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0272.svg"}
+{"frame":273,"t":3698.711,"phase":"route","step":195,"placed":78,"vias":152,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0273.svg"}
+{"frame":274,"t":3699.306,"phase":"route","step":196,"placed":78,"vias":153,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0274.svg"}
+{"frame":275,"t":3699.831,"phase":"route","step":197,"placed":78,"vias":154,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0275.svg"}
+{"frame":276,"t":3700.357,"phase":"route","step":198,"placed":78,"vias":155,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0276.svg"}
+{"frame":277,"t":3700.865,"phase":"route","step":199,"placed":78,"vias":156,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0277.svg"}
+{"frame":278,"t":3701.416,"phase":"route","step":200,"placed":78,"vias":157,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0278.svg"}
+{"frame":279,"t":3701.983,"phase":"route","step":201,"placed":78,"vias":158,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0279.svg"}
+{"frame":280,"t":3702.519,"phase":"route","step":202,"placed":78,"vias":159,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0280.svg"}
+{"frame":281,"t":3703.144,"phase":"route","step":203,"placed":78,"vias":160,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0281.svg"}
+{"frame":282,"t":3703.73,"phase":"route","step":204,"placed":78,"vias":161,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0282.svg"}
+{"frame":283,"t":3704.271,"phase":"route","step":205,"placed":78,"vias":162,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0283.svg"}
+{"frame":284,"t":3704.825,"phase":"route","step":206,"placed":78,"vias":163,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0284.svg"}
+{"frame":285,"t":3705.354,"phase":"route","step":207,"placed":78,"vias":164,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0285.svg"}
+{"frame":286,"t":3705.872,"phase":"route","step":208,"placed":78,"vias":165,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0286.svg"}
+{"frame":287,"t":3706.389,"phase":"route","step":209,"placed":78,"vias":166,"unrouted":215,"reconstructed":true,"subject":"GND","file":"0287.svg"}
+{"frame":288,"t":3708.762,"phase":"pour","step":1,"placed":78,"vias":166,"unrouted":42,"reconstructed":true,"subject":"F.Cu GND","file":"0288.svg"}
+{"frame":289,"t":3711.063,"phase":"pour","step":2,"placed":78,"vias":166,"unrouted":29,"reconstructed":true,"subject":"In1.Cu GND","file":"0289.svg"}
+{"frame":290,"t":3713.491,"phase":"pour","step":3,"placed":78,"vias":166,"unrouted":26,"reconstructed":true,"subject":"In2.Cu VIN","file":"0290.svg"}
+{"frame":291,"t":3716.162,"phase":"pour","step":4,"placed":78,"vias":166,"unrouted":6,"reconstructed":true,"subject":"In3.Cu VDD_HOST_1V8","file":"0291.svg"}
+{"frame":292,"t":3718.664,"phase":"pour","step":5,"placed":78,"vias":166,"unrouted":6,"reconstructed":true,"subject":"In4.Cu GND","file":"0292.svg"}
+{"frame":293,"t":3719.297,"phase":"pour","step":6,"placed":78,"vias":166,"unrouted":0,"reconstructed":true,"subject":"B.Cu GND","file":"0293.svg"}

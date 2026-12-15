@@ -1,0 +1,27 @@
+import fs from 'node:fs';
+import {PackSolver2} from 'calculate-packing';
+const parts=JSON.parse(fs.readFileSync('input-geometry.json'));
+const label=process.argv[2];const gap=Number(process.argv[3]??.1);const strategy=process.argv[4]??'minimum_sum_squared_distance_to_network';
+const groupDefs=(process.env.GROUPS_SPEC??'U3,J1;U5,L4,C40,L5,C41,L6,J2;U10,J10').split(';').map(g=>g.split(','));
+const pad=p=>({padId:p.id,networkId:p.net==='GND'?p.id:p.net||p.id,type:'rect',offset:p.offset,size:Math.abs(p.rotation%180)===90?{x:p.size.y,y:p.size.x}:p.size});
+let components=parts.filter(p=>p.ref!=='J20').map(p=>{const c=process.env.NORMALIZE_ORIGINS?p.courtyard.offsetFromCenter:{x:0,y:0};return {componentId:p.ref,pads:p.pads.filter(d=>d.layers.some(l=>l.endsWith('.Cu'))).map(d=>({...pad(d),offset:{x:d.offset.x-c.x,y:d.offset.y-c.y}})),courtyard:{...p.courtyard,offsetFromCenter:process.env.NORMALIZE_ORIGINS?{x:0,y:0}:p.courtyard.offsetFromCenter}}});
+const clusters={};
+for(let gi=0;gi<groupDefs.length;gi++){
+ const refs=groupDefs[gi];const id=`GROUP${gi}`;
+ const input={components:components.filter(c=>refs.includes(c.componentId)),minGap:gap,packOrderStrategy:'largest_to_smallest',packPlacementStrategy:strategy,packFirst:refs};
+ const s=new PackSolver2(input);s.solve();if(!s.solved)throw Error('Cluster '+id+' failed');
+ const cs=s.packedComponents;const bounds=cs.map(c=>{const a=c.ccwRotationOffset*Math.PI/180;const cx=c.center.x+c.courtyard.offsetFromCenter.x*Math.cos(a)-c.courtyard.offsetFromCenter.y*Math.sin(a),cy=c.center.y+c.courtyard.offsetFromCenter.x*Math.sin(a)+c.courtyard.offsetFromCenter.y*Math.cos(a);const swap=Math.abs(c.ccwRotationOffset%180)===90;const w=swap?c.courtyard.height:c.courtyard.width,h=swap?c.courtyard.width:c.courtyard.height;return {x0:cx-w/2,x1:cx+w/2,y0:cy-h/2,y1:cy+h/2}});
+ const x0=Math.min(...bounds.map(b=>b.x0)),x1=Math.max(...bounds.map(b=>b.x1)),y0=Math.min(...bounds.map(b=>b.y0)),y1=Math.max(...bounds.map(b=>b.y1));const ox=(x0+x1)/2,oy=(y0+y1)/2;
+ clusters[id]=cs.map(c=>({...c,center:{x:c.center.x-ox,y:c.center.y-oy}}));
+ components=components.filter(c=>!refs.includes(c.componentId));components.push({componentId:id,courtyard:{offsetFromCenter:{x:0,y:0},width:x1-x0,height:y1-y0},pads:cs.flatMap(c=>c.pads.map(p=>({padId:p.padId,networkId:p.networkId,type:'rect',offset:{x:p.absoluteCenter.x-ox,y:p.absoluteCenter.y-oy},size:Math.abs(c.ccwRotationOffset%180)===90?{x:p.size.y,y:p.size.x}:p.size})))});
+ if(process.env.NONRECT){const g=components.find(c=>c.componentId===id);g.courtyard=undefined;g.pads.push(...bounds.map((b,i)=>({padId:`body_${id}_${i}`,networkId:`body_${id}_${i}`,type:'rect',offset:{x:(b.x0+b.x1)/2-ox,y:(b.y0+b.y1)/2-oy},size:{x:b.x1-b.x0,y:b.y1-b.y0}})));}
+ console.log('group',id,x1-x0,y1-y0);
+}
+const ring=parts.find(p=>p.ref==='J20');const fixed=ring.pads.filter(p=>p.drill>0).map(p=>({componentId:p.id,isStatic:true,center:p.offset,ccwRotationOffset:0,courtyard:{offsetFromCenter:{x:0,y:0},width:pad(p).size.x+1-2*gap,height:pad(p).size.y+1-2*gap},pads:[{...pad(p),networkId:process.env.RING_NETS?pad(p).networkId:p.id,offset:{x:0,y:0}}]}));
+for(const c of components){const r=JSON.parse(process.env.GROUP_ROTATIONS??'{}')[c.componentId];if(r)c.availableRotationDegrees=r;}
+const input={components:[...fixed.filter(p=>!process.env.RING_SIDE||({left:p.center.x<-16,right:p.center.x>16,top:p.center.y>15,bottom:p.center.y<-15})[process.env.RING_SIDE]),...components],bounds:{minX:process.env.KEEPIN?-15.00001:-16.24,maxX:process.env.KEEPIN?15.00001:16.24,minY:process.env.KEEPIN?-14.00001:-15.24,maxY:process.env.KEEPIN?14.00001:15.24},minGap:gap,disconnectedPackDirection:process.env.DIRECTION??'nearest_to_center',packOrderStrategy:'largest_to_smallest',packPlacementStrategy:strategy,packFirst:(process.env.PACK_FIRST??'').split(',').filter(Boolean)};
+function flatten(ps){return ps.filter(p=>!p.isStatic).flatMap(p=>clusters[p.componentId]?clusters[p.componentId].map(c=>{const a=p.ccwRotationOffset*Math.PI/180;return {...c,center:{x:p.center.x+c.center.x*Math.cos(a)-c.center.y*Math.sin(a),y:p.center.y+c.center.x*Math.sin(a)+c.center.y*Math.cos(a)},ccwRotationOffset:(c.ccwRotationOffset+p.ccwRotationOffset)%360,pads:undefined}}):[p])}
+function exportPlacement(ps){return flatten(ps).map(p=>{if(!process.env.NORMALIZE_ORIGINS)return p;const c=parts.find(f=>f.ref===p.componentId).courtyard.offsetFromCenter,a=p.ccwRotationOffset*Math.PI/180;return {...p,center:{x:p.center.x-c.x*Math.cos(a)+c.y*Math.sin(a),y:p.center.y-c.x*Math.sin(a)-c.y*Math.cos(a)}}})}
+fs.mkdirSync(`attempts/${label}`,{recursive:true});fs.writeFileSync(`attempts/${label}/pack-input.json`,JSON.stringify(input));fs.writeFileSync(`attempts/${label}/cluster-solutions.json`,JSON.stringify(clusters));
+const s=new PackSolver2(input);let count=-1,start=Date.now();while(!s.solved&&!s.failed){s.step();if(s.packedComponents.length!==count){count=s.packedComponents.length;const out=exportPlacement(s.packedComponents);fs.writeFileSync(`attempts/${label}/placement-${out.length}.json`,JSON.stringify(out));console.log(label,out.length)}if(Date.now()-start>120000)break;}
+const out=exportPlacement(s.packedComponents);fs.writeFileSync(`attempts/${label}/placement.json`,JSON.stringify(out));const status={solved:s.solved,failed:s.failed,error:s.error,subError:s.activeSubSolver?.error,placed:out.length,timeMs:Date.now()-start};fs.writeFileSync(`attempts/${label}/status.json`,JSON.stringify(status));console.log('END',status);

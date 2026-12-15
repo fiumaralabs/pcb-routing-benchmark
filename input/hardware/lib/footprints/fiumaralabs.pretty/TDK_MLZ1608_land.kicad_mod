@@ -1,0 +1,12 @@
+(footprint "TDK_MLZ1608_land"
+  (version 20240108) (generator "fiumaralabs") (layer "F.Cu")
+  (descr "TDK MLZ1608 catalog 20201224 p5 reflow lands; candidate untested; assembly review required")
+  (tags "TDK MLZ1608 inductor candidate")
+  (property "Reference" "REF**" (at 0 -1.4) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "TDK_MLZ1608_land" (at 0 1.4) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr smd)
+  (fp_rect (start -0.8 -0.4) (end 0.8 0.4) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+  (fp_rect (start -1.35 -0.65) (end 1.35 0.65) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd rect (at -0.7 0) (size 0.6 0.8) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "2" smd rect (at 0.7 0) (size 0.6 0.8) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

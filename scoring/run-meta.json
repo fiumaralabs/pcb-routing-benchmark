@@ -1,0 +1,99 @@
+{
+  "note": "Recomputed from session logs. Codex uses the last total_token_usage in the run cwd rollout. Claude uses the last usage for each unique assistant message ID in the run window, adding input, cache creation, cache read and output once. Windows include the entire logged end second. Cached input is included. Subscription cost treatment follows the organiser\u2019s original metadata, with no API pricing applied.",
+  "models": {
+    "astra": {
+      "label": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "reasoning": "max",
+      "harness": "Codex CLI 0.177.4"
+    },
+    "codex": {
+      "label": "GPT-6 Astra",
+      "model_id": "gpt-6-astra",
+      "reasoning": "high",
+      "harness": "Codex CLI 0.160.1 for script and mcp, 0.177.4 for tsc"
+    },
+    "claude": {
+      "label": "Claude Opus 5.5",
+      "model_id": "claude-opus-5-5",
+      "reasoning": "medium (Claude Code default effortLevel)",
+      "harness": "Claude Code 2.1.291"
+    },
+    "claudemax": {
+      "label": "Claude Opus 5.5",
+      "model_id": "claude-opus-5-5",
+      "reasoning": "max",
+      "harness": "Claude Code 2.1.291"
+    },
+    "fable": {
+      "label": "Claude Fable 5.2",
+      "model_id": "claude-fable-5-2",
+      "reasoning": "max",
+      "harness": "Claude Code 2.1.291"
+    }
+  },
+  "tokens_total_incl_cached": {
+    "astra-script-1": 17720318,
+    "astra-script-2": 22193428,
+    "astra-mcp-1": 19191255,
+    "astra-mcp-2": 21517665,
+    "codex-script-1": 16918298,
+    "codex-script-2": 16495281,
+    "codex-mcp-1": 19666661,
+    "codex-mcp-2": 15416097,
+    "claude-script-1": 14086098,
+    "claude-script-2": 22060552,
+    "claude-mcp-1": 59122578,
+    "claude-mcp-2": 40286635,
+    "astra-tsc-1": 27678446,
+    "astra-tsc-2": 35248242,
+    "claudemax-mcp-1": 124774437,
+    "claudemax-mcp-2": 81511880,
+    "claudemax-script-1": 61788248,
+    "claudemax-script-2": 49854784,
+    "claudemax-tsc-1": 79809352,
+    "claudemax-tsc-2": 116843730,
+    "codex-tsc-1": 21076061,
+    "codex-tsc-2": 80625264,
+    "fable-mcp-1": 13060434,
+    "fable-mcp-2": 11044663,
+    "fable-script-1": 7262277,
+    "fable-script-2": 10516911,
+    "fable-tsc-1": 25482609,
+    "fable-tsc-2": 21016275
+  },
+  "tokens_output_incl_reasoning": {
+    "astra-script-1": 97938,
+    "astra-script-2": 103524,
+    "astra-mcp-1": 90037,
+    "astra-mcp-2": 73271,
+    "codex-script-1": 106266,
+    "codex-script-2": 90959,
+    "codex-mcp-1": 99458,
+    "codex-mcp-2": 116948,
+    "claude-script-1": 108671,
+    "claude-script-2": 169094,
+    "claude-mcp-1": 235794,
+    "claude-mcp-2": 171901,
+    "astra-tsc-1": 117819,
+    "astra-tsc-2": 125558,
+    "claudemax-mcp-1": 516853,
+    "claudemax-mcp-2": 492721,
+    "claudemax-script-1": 393959,
+    "claudemax-script-2": 332978,
+    "claudemax-tsc-1": 327032,
+    "claudemax-tsc-2": 339176,
+    "codex-tsc-1": 80713,
+    "codex-tsc-2": 373641,
+    "fable-mcp-1": 691980,
+    "fable-mcp-2": 652297,
+    "fable-script-1": 532196,
+    "fable-script-2": 502760,
+    "fable-tsc-1": 414930,
+    "fable-tsc-2": 375524
+  },
+  "stackup": {
+    "all_28_boards": "Contest specification of 6 layers, JLC06161H-3313, 1.6 mm. See objective.json for measured geometry.",
+    "layer_use_source": "RESULTS.md and objective.json, measured with saved copper."
+  }
+}

@@ -1,0 +1,7 @@
+import fs from'node:fs';
+const src=process.argv[2],dest=process.argv[3];fs.mkdirSync(`attempts/${dest}`,{recursive:true});fs.copyFileSync(`attempts/${src}/placement.json`,`attempts/${dest}/placement.json`);
+for(const name of ['rest-input.json','rest-output.json']){const s=JSON.parse(fs.readFileSync(`attempts/${src}/${name}`));const layers=s.layerCount===5?['top','inner1','inner2','inner3','bottom']:['top','inner1','inner2','inner3','inner4','bottom'];let fixed=0;
+for(const o of s.obstacles){if(o.zLayers)o.zLayers=o.layers.map(l=>layers.indexOf(l));if(o.__zLayers)o.__zLayers=o.layers.map(l=>layers.indexOf(l));}
+for(const t of s.traces??[])for(let i=0;i<t.route.length;i++){const p=t.route[i];if(p.route_type==='via'&&p.from_layer===p.to_layer){const end=t.route[i+1];if(i!==t.route.length-2||end.route_type!=='wire'||end.x!==p.x||end.y!==p.y)throw Error('Collapsed via is not a plane-termination endpoint');p.to_layer=p.from_layer==='bottom'?'top':'bottom';end.layer=p.to_layer;fixed++;}}
+fs.writeFileSync(`attempts/${dest}/${name}`,JSON.stringify(s));console.log(name,'normalized through-barrel terminal layer labels',fixed);}
+fs.cpSync(`attempts/${src}/eval`,`attempts/${dest}/eval`,{recursive:true});fs.writeFileSync(`attempts/${dest}/conversion-note.txt`,'Corrected layer-index metadata and collapsed logical endpoints for existing full through barrels. Coordinates, diameters, drills and every nonzero copper segment are unchanged. Physical KiCad copper is unchanged.');

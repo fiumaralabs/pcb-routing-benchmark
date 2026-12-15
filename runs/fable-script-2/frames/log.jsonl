@@ -1,0 +1,252 @@
+{"frame": 1, "t": 3402.5, "phase": "place", "step": "board outline 33x31 on Edge.Cuts", "placed": 0, "vias": 0, "unrouted": 315}
+{"frame": 2, "t": 3402.5, "phase": "place", "step": "carrier pads: J20", "placed": 1, "vias": 0, "unrouted": 314}
+{"frame": 3, "t": 3402.5, "phase": "place", "step": "modem: U3", "placed": 2, "vias": 0, "unrouted": 314}
+{"frame": 4, "t": 3402.5, "phase": "place", "step": "LTE antenna: J1", "placed": 3, "vias": 0, "unrouted": 314}
+{"frame": 5, "t": 3402.5, "phase": "place", "step": "modem VIN bank: C2", "placed": 4, "vias": 0, "unrouted": 314}
+{"frame": 6, "t": 3402.5, "phase": "place", "step": "modem VIN bank: C3", "placed": 5, "vias": 0, "unrouted": 314}
+{"frame": 7, "t": 3402.6, "phase": "place", "step": "modem VIN bank: C7", "placed": 6, "vias": 0, "unrouted": 314}
+{"frame": 8, "t": 3402.6, "phase": "place", "step": "modem VIN bank: C6", "placed": 7, "vias": 0, "unrouted": 314}
+{"frame": 9, "t": 3402.6, "phase": "place", "step": "modem VIN bank: C5", "placed": 8, "vias": 0, "unrouted": 314}
+{"frame": 10, "t": 3402.6, "phase": "place", "step": "modem VIN bank: C4", "placed": 9, "vias": 0, "unrouted": 314}
+{"frame": 11, "t": 3402.6, "phase": "place", "step": "modem VIN bank: C1", "placed": 10, "vias": 0, "unrouted": 315}
+{"frame": 12, "t": 3402.6, "phase": "place", "step": "modem debug: R74", "placed": 11, "vias": 0, "unrouted": 315}
+{"frame": 13, "t": 3402.6, "phase": "place", "step": "modem debug: R75", "placed": 12, "vias": 0, "unrouted": 315}
+{"frame": 14, "t": 3402.6, "phase": "place", "step": "buck: C8", "placed": 13, "vias": 0, "unrouted": 315}
+{"frame": 15, "t": 3402.7, "phase": "place", "step": "buck: U1", "placed": 14, "vias": 0, "unrouted": 315}
+{"frame": 16, "t": 3402.7, "phase": "place", "step": "buck: L1", "placed": 15, "vias": 0, "unrouted": 315}
+{"frame": 17, "t": 3402.7, "phase": "place", "step": "buck: C9", "placed": 16, "vias": 0, "unrouted": 315}
+{"frame": 18, "t": 3402.7, "phase": "place", "step": "host MCU: U5", "placed": 17, "vias": 0, "unrouted": 315}
+{"frame": 19, "t": 3402.7, "phase": "place", "step": "host DCDC/decoupling: C32", "placed": 18, "vias": 0, "unrouted": 315}
+{"frame": 20, "t": 3402.7, "phase": "place", "step": "host DCDC/decoupling: C31", "placed": 19, "vias": 0, "unrouted": 315}
+{"frame": 21, "t": 3402.7, "phase": "place", "step": "host DCDC/decoupling: L3", "placed": 20, "vias": 0, "unrouted": 315}
+{"frame": 22, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: FB2", "placed": 21, "vias": 0, "unrouted": 315}
+{"frame": 23, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: C35", "placed": 22, "vias": 0, "unrouted": 315}
+{"frame": 24, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: C37", "placed": 23, "vias": 0, "unrouted": 315}
+{"frame": 25, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: C39", "placed": 24, "vias": 0, "unrouted": 315}
+{"frame": 26, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: C36", "placed": 25, "vias": 0, "unrouted": 315}
+{"frame": 27, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: C34", "placed": 26, "vias": 0, "unrouted": 315}
+{"frame": 28, "t": 3402.8, "phase": "place", "step": "host DCDC/decoupling: C33", "placed": 27, "vias": 0, "unrouted": 315}
+{"frame": 29, "t": 3402.8, "phase": "place", "step": "host crystals: Y1", "placed": 28, "vias": 0, "unrouted": 315}
+{"frame": 30, "t": 3402.9, "phase": "place", "step": "host crystals: Y2", "placed": 29, "vias": 0, "unrouted": 315}
+{"frame": 31, "t": 3402.9, "phase": "place", "step": "BLE RF chain: L4", "placed": 30, "vias": 0, "unrouted": 315}
+{"frame": 32, "t": 3402.9, "phase": "place", "step": "BLE RF chain: L5", "placed": 31, "vias": 0, "unrouted": 315}
+{"frame": 33, "t": 3402.9, "phase": "place", "step": "BLE RF chain: L6", "placed": 32, "vias": 0, "unrouted": 315}
+{"frame": 34, "t": 3402.9, "phase": "place", "step": "BLE RF chain: C40", "placed": 33, "vias": 0, "unrouted": 315}
+{"frame": 35, "t": 3402.9, "phase": "place", "step": "BLE RF chain: C41", "placed": 34, "vias": 0, "unrouted": 315}
+{"frame": 36, "t": 3402.9, "phase": "place", "step": "BLE RF chain: C42", "placed": 35, "vias": 0, "unrouted": 315}
+{"frame": 37, "t": 3403.0, "phase": "place", "step": "BLE RF chain: J2", "placed": 36, "vias": 0, "unrouted": 315}
+{"frame": 38, "t": 3403.0, "phase": "place", "step": "host reset: C44", "placed": 37, "vias": 0, "unrouted": 315}
+{"frame": 39, "t": 3403.0, "phase": "place", "step": "host reset: R33", "placed": 38, "vias": 0, "unrouted": 315}
+{"frame": 40, "t": 3403.0, "phase": "place", "step": "host reset: C45", "placed": 39, "vias": 0, "unrouted": 315}
+{"frame": 41, "t": 3403.0, "phase": "place", "step": "host reset: R34", "placed": 40, "vias": 0, "unrouted": 315}
+{"frame": 42, "t": 3403.0, "phase": "place", "step": "I2C pull-ups: R90", "placed": 41, "vias": 0, "unrouted": 315}
+{"frame": 43, "t": 3403.0, "phase": "place", "step": "I2C pull-ups: R91", "placed": 42, "vias": 0, "unrouted": 315}
+{"frame": 44, "t": 3403.1, "phase": "place", "step": "flash: U8", "placed": 43, "vias": 0, "unrouted": 315}
+{"frame": 45, "t": 3403.1, "phase": "place", "step": "flash: C43", "placed": 44, "vias": 0, "unrouted": 315}
+{"frame": 46, "t": 3403.1, "phase": "place", "step": "flash: C30", "placed": 45, "vias": 0, "unrouted": 315}
+{"frame": 47, "t": 3403.1, "phase": "place", "step": "flash: R32", "placed": 46, "vias": 0, "unrouted": 315}
+{"frame": 48, "t": 3403.1, "phase": "place", "step": "flash: R30", "placed": 47, "vias": 0, "unrouted": 315}
+{"frame": 49, "t": 3403.1, "phase": "place", "step": "flash: R31", "placed": 48, "vias": 0, "unrouted": 315}
+{"frame": 50, "t": 3403.1, "phase": "place", "step": "GNSS: U10", "placed": 49, "vias": 0, "unrouted": 315}
+{"frame": 51, "t": 3403.2, "phase": "place", "step": "GNSS: J10", "placed": 50, "vias": 0, "unrouted": 315}
+{"frame": 52, "t": 3403.2, "phase": "place", "step": "GNSS: C81", "placed": 51, "vias": 0, "unrouted": 315}
+{"frame": 53, "t": 3403.2, "phase": "place", "step": "GNSS: C80", "placed": 52, "vias": 0, "unrouted": 315}
+{"frame": 54, "t": 3403.2, "phase": "place", "step": "GNSS: R81", "placed": 53, "vias": 0, "unrouted": 315}
+{"frame": 55, "t": 3403.2, "phase": "place", "step": "GNSS: R80", "placed": 54, "vias": 0, "unrouted": 315}
+{"frame": 56, "t": 3403.2, "phase": "place", "step": "modem-host series R: R69", "placed": 55, "vias": 0, "unrouted": 315}
+{"frame": 57, "t": 3403.3, "phase": "place", "step": "modem-host series R: R68", "placed": 56, "vias": 0, "unrouted": 315}
+{"frame": 58, "t": 3403.3, "phase": "place", "step": "modem-host series R: R73", "placed": 57, "vias": 0, "unrouted": 315}
+{"frame": 59, "t": 3403.3, "phase": "place", "step": "modem-host series R: R71", "placed": 58, "vias": 0, "unrouted": 315}
+{"frame": 60, "t": 3403.3, "phase": "place", "step": "modem-host series R: R70", "placed": 59, "vias": 0, "unrouted": 315}
+{"frame": 61, "t": 3403.3, "phase": "place", "step": "modem-host series R: R72", "placed": 60, "vias": 0, "unrouted": 315}
+{"frame": 62, "t": 3403.3, "phase": "place", "step": "modem power-key/reset FETs: Q1", "placed": 61, "vias": 0, "unrouted": 315}
+{"frame": 63, "t": 3403.4, "phase": "place", "step": "modem power-key/reset FETs: R67", "placed": 62, "vias": 0, "unrouted": 315}
+{"frame": 64, "t": 3403.4, "phase": "place", "step": "modem power-key/reset FETs: R66", "placed": 63, "vias": 0, "unrouted": 315}
+{"frame": 65, "t": 3403.4, "phase": "place", "step": "SIM1: R23", "placed": 64, "vias": 0, "unrouted": 315}
+{"frame": 66, "t": 3403.4, "phase": "place", "step": "SIM1: R22", "placed": 65, "vias": 0, "unrouted": 315}
+{"frame": 67, "t": 3403.4, "phase": "place", "step": "SIM1: R21", "placed": 66, "vias": 0, "unrouted": 315}
+{"frame": 68, "t": 3403.4, "phase": "place", "step": "SIM1: R27", "placed": 67, "vias": 0, "unrouted": 315}
+{"frame": 69, "t": 3403.4, "phase": "place", "step": "SIM1: C25", "placed": 68, "vias": 0, "unrouted": 315}
+{"frame": 70, "t": 3403.5, "phase": "place", "step": "SIM1: C24", "placed": 69, "vias": 0, "unrouted": 315}
+{"frame": 71, "t": 3403.5, "phase": "place", "step": "SIM1: C23", "placed": 70, "vias": 0, "unrouted": 315}
+{"frame": 72, "t": 3403.5, "phase": "place", "step": "SIM1: C26", "placed": 71, "vias": 0, "unrouted": 315}
+{"frame": 73, "t": 3403.5, "phase": "place", "step": "SIM2: R24", "placed": 72, "vias": 0, "unrouted": 315}
+{"frame": 74, "t": 3403.5, "phase": "place", "step": "SIM2: R25", "placed": 73, "vias": 0, "unrouted": 315}
+{"frame": 75, "t": 3403.5, "phase": "place", "step": "SIM2: R26", "placed": 74, "vias": 0, "unrouted": 315}
+{"frame": 76, "t": 3403.6, "phase": "place", "step": "SIM2: C27", "placed": 75, "vias": 0, "unrouted": 315}
+{"frame": 77, "t": 3403.6, "phase": "place", "step": "SIM2: C28", "placed": 76, "vias": 0, "unrouted": 315}
+{"frame": 78, "t": 3403.6, "phase": "place", "step": "SIM2: C29", "placed": 77, "vias": 0, "unrouted": 315}
+{"frame": 79, "t": 3403.6, "phase": "place", "step": "modem IO decoupling: C22", "placed": 78, "vias": 0, "unrouted": 315}
+{"frame": 80, "t": 7175.2, "phase": "route", "step": "RF: LTE_ANT U3.35 -> J1 (straight, F.Cu)", "placed": 78, "vias": 0, "unrouted": 314}
+{"frame": 81, "t": 7175.3, "phase": "route", "step": "RF: GNSS_ANT U10.B9 -> J10", "placed": 78, "vias": 0, "unrouted": 313}
+{"frame": 82, "t": 7175.3, "phase": "route", "step": "RF: HOST_RF U5.31 -> L4", "placed": 78, "vias": 0, "unrouted": 312}
+{"frame": 83, "t": 7175.3, "phase": "route", "step": "RF: match node 1 L4 -> L5", "placed": 78, "vias": 0, "unrouted": 311}
+{"frame": 84, "t": 7175.4, "phase": "route", "step": "RF: shunt C40 tap", "placed": 78, "vias": 0, "unrouted": 310}
+{"frame": 85, "t": 7175.4, "phase": "route", "step": "RF: match node 2 L5 -> L6", "placed": 78, "vias": 0, "unrouted": 309}
+{"frame": 86, "t": 7175.5, "phase": "route", "step": "RF: shunt C41 tap", "placed": 78, "vias": 0, "unrouted": 308}
+{"frame": 87, "t": 7175.5, "phase": "route", "step": "RF: BLE_UFL L6 -> J2", "placed": 78, "vias": 0, "unrouted": 307}
+{"frame": 88, "t": 7175.6, "phase": "route", "step": "RF: shunt C42 tap", "placed": 78, "vias": 0, "unrouted": 306}
+{"frame": 89, "t": 7175.7, "phase": "route", "step": "buck: C8 -> U1.VIN", "placed": 78, "vias": 0, "unrouted": 305}
+{"frame": 90, "t": 7175.7, "phase": "route", "step": "buck: U1.VIN -> U1.EN", "placed": 78, "vias": 0, "unrouted": 304}
+{"frame": 91, "t": 7175.8, "phase": "route", "step": "buck: SW U1 -> L1", "placed": 78, "vias": 0, "unrouted": 303}
+{"frame": 92, "t": 7175.8, "phase": "route", "step": "buck: U1.GND -> C8.GND", "placed": 78, "vias": 0, "unrouted": 302}
+{"frame": 93, "t": 7175.8, "phase": "route", "step": "buck: L1 -> C9 (1V8 out)", "placed": 78, "vias": 0, "unrouted": 301}
+{"frame": 94, "t": 7175.9, "phase": "route", "step": "buck: FB sense U1.6 -> C9", "placed": 78, "vias": 0, "unrouted": 300}
+{"frame": 95, "t": 7175.9, "phase": "route", "step": "xtal 32M: XC2", "placed": 78, "vias": 0, "unrouted": 299}
+{"frame": 96, "t": 7176.1, "phase": "route", "step": "xtal 32M: XC1", "placed": 78, "vias": 0, "unrouted": 298}
+{"frame": 97, "t": 7176.1, "phase": "route", "step": "xtal 32k: XL1", "placed": 78, "vias": 0, "unrouted": 297}
+{"frame": 98, "t": 7176.1, "phase": "route", "step": "xtal 32k: XL2", "placed": 78, "vias": 0, "unrouted": 296}
+{"frame": 99, "t": 7176.2, "phase": "route", "step": "VDD: U5.48 -> C32", "placed": 78, "vias": 0, "unrouted": 295}
+{"frame": 100, "t": 7176.3, "phase": "route", "step": "VDD: U5.47 = U5.48", "placed": 78, "vias": 0, "unrouted": 294}
+{"frame": 101, "t": 7176.3, "phase": "route", "step": "VDD: U5.36 -> C32", "placed": 78, "vias": 0, "unrouted": 293}
+{"frame": 102, "t": 7176.4, "phase": "route", "step": "VDD: U5.10 -> C34", "placed": 78, "vias": 0, "unrouted": 292}
+{"frame": 103, "t": 7176.5, "phase": "route", "step": "GND: U5.32 -> EP", "placed": 78, "vias": 0, "unrouted": 291}
+{"frame": 104, "t": 7176.5, "phase": "route", "step": "GND: U5.44 -> EP", "placed": 78, "vias": 0, "unrouted": 290}
+{"frame": 105, "t": 7176.6, "phase": "route", "step": "DECA: U5.33 stub", "placed": 78, "vias": 0, "unrouted": 290}
+{"frame": 106, "t": 7176.6, "phase": "route", "step": "DECA: U5.33 via", "placed": 78, "vias": 1, "unrouted": 290}
+{"frame": 107, "t": 7176.6, "phase": "route", "step": "VDD: U8.8 -> C43", "placed": 78, "vias": 1, "unrouted": 289}
+{"frame": 108, "t": 7176.7, "phase": "route", "step": "GND: U8.4 -> EP", "placed": 78, "vias": 1, "unrouted": 288}
+{"frame": 109, "t": 7176.7, "phase": "route", "step": "VDD: U10.B1 -> C81", "placed": 78, "vias": 1, "unrouted": 287}
+{"frame": 110, "t": 7176.8, "phase": "route", "step": "GND: U5 EP vias", "placed": 78, "vias": 6, "unrouted": 287}
+{"frame": 111, "t": 7176.8, "phase": "route", "step": "GND: U8 EP vias", "placed": 78, "vias": 10, "unrouted": 287}
+{"frame": 112, "t": 7176.8, "phase": "route", "step": "GND: modem centre pad vias", "placed": 78, "vias": 16, "unrouted": 285}
+{"frame": 113, "t": 7176.9, "phase": "route", "step": "fanout via C9.1 (VDD_HOST_1V8)", "placed": 78, "vias": 17, "unrouted": 285}
+{"frame": 114, "t": 7177.0, "phase": "route", "step": "fanout via C9.1 (VDD_HOST_1V8)", "placed": 78, "vias": 18, "unrouted": 285}
+{"frame": 115, "t": 7177.0, "phase": "route", "step": "fanout via C30.1 (VDD_HOST_1V8)", "placed": 78, "vias": 19, "unrouted": 285}
+{"frame": 116, "t": 7177.1, "phase": "route", "step": "fanout via C31.1 (VDD_HOST_1V8)", "placed": 78, "vias": 20, "unrouted": 285}
+{"frame": 117, "t": 7177.2, "phase": "route", "step": "fanout via C32.1 (VDD_HOST_1V8)", "placed": 78, "vias": 21, "unrouted": 285}
+{"frame": 118, "t": 7177.3, "phase": "route", "step": "fanout via C33.1 (VDD_HOST_1V8)", "placed": 78, "vias": 22, "unrouted": 285}
+{"frame": 119, "t": 7177.3, "phase": "route", "step": "fanout via C34.1 (VDD_HOST_1V8)", "placed": 78, "vias": 23, "unrouted": 285}
+{"frame": 120, "t": 7177.4, "phase": "route", "step": "fanout via C43.1 (VDD_HOST_1V8)", "placed": 78, "vias": 24, "unrouted": 285}
+{"frame": 121, "t": 7177.4, "phase": "route", "step": "fanout via C80.1 (VDD_HOST_1V8)", "placed": 78, "vias": 25, "unrouted": 285}
+{"frame": 122, "t": 7177.4, "phase": "route", "step": "fanout via C81.1 (VDD_HOST_1V8)", "placed": 78, "vias": 26, "unrouted": 285}
+{"frame": 123, "t": 7177.5, "phase": "route", "step": "fanout via U10.J4 (VDD_HOST_1V8)", "placed": 78, "vias": 27, "unrouted": 285}
+{"frame": 124, "t": 7177.5, "phase": "route", "step": "fanout via U5.22 (VDD_HOST_1V8)", "placed": 78, "vias": 28, "unrouted": 285}
+{"frame": 125, "t": 7177.6, "phase": "route", "step": "fanout via R27.1 (VDD_HOST_1V8)", "placed": 78, "vias": 29, "unrouted": 285}
+{"frame": 126, "t": 7177.7, "phase": "route", "step": "fanout via R30.1 (VDD_HOST_1V8)", "placed": 78, "vias": 30, "unrouted": 285}
+{"frame": 127, "t": 7177.8, "phase": "route", "step": "fanout via R31.1 (VDD_HOST_1V8)", "placed": 78, "vias": 31, "unrouted": 285}
+{"frame": 128, "t": 7177.8, "phase": "route", "step": "fanout via R32.1 (VDD_HOST_1V8)", "placed": 78, "vias": 32, "unrouted": 285}
+{"frame": 129, "t": 7177.9, "phase": "route", "step": "fanout via R34.1 (VDD_HOST_1V8)", "placed": 78, "vias": 33, "unrouted": 285}
+{"frame": 130, "t": 7177.9, "phase": "route", "step": "fanout via R90.1 (VDD_HOST_1V8)", "placed": 78, "vias": 34, "unrouted": 285}
+{"frame": 131, "t": 7178.0, "phase": "route", "step": "fanout via R91.1 (VDD_HOST_1V8)", "placed": 78, "vias": 35, "unrouted": 285}
+{"frame": 132, "t": 7178.0, "phase": "route", "step": "fanout via C1.2 (GND)", "placed": 78, "vias": 36, "unrouted": 285}
+{"frame": 133, "t": 7178.1, "phase": "route", "step": "fanout via C5.2 (GND)", "placed": 78, "vias": 37, "unrouted": 285}
+{"frame": 134, "t": 7178.1, "phase": "route", "step": "fanout via C7.2 (GND)", "placed": 78, "vias": 38, "unrouted": 285}
+{"frame": 135, "t": 7178.2, "phase": "route", "step": "fanout via C6.2 (GND)", "placed": 78, "vias": 39, "unrouted": 285}
+{"frame": 136, "t": 7178.2, "phase": "route", "step": "fanout via C4.2 (GND)", "placed": 78, "vias": 40, "unrouted": 285}
+{"frame": 137, "t": 7178.3, "phase": "route", "step": "fanout via C8.2 (GND)", "placed": 78, "vias": 41, "unrouted": 285}
+{"frame": 138, "t": 7178.3, "phase": "route", "step": "fanout via C9.2 (GND)", "placed": 78, "vias": 42, "unrouted": 285}
+{"frame": 139, "t": 7178.4, "phase": "route", "step": "fanout via C22.2 (GND)", "placed": 78, "vias": 43, "unrouted": 285}
+{"frame": 140, "t": 7178.4, "phase": "route", "step": "fanout via C30.2 (GND)", "placed": 78, "vias": 44, "unrouted": 285}
+{"frame": 141, "t": 7178.5, "phase": "route", "step": "fanout via C31.2 (GND)", "placed": 78, "vias": 45, "unrouted": 285}
+{"frame": 142, "t": 7178.6, "phase": "route", "step": "fanout via C32.2 (GND)", "placed": 78, "vias": 46, "unrouted": 285}
+{"frame": 143, "t": 7178.6, "phase": "route", "step": "fanout via C33.2 (GND)", "placed": 78, "vias": 47, "unrouted": 285}
+{"frame": 144, "t": 7178.7, "phase": "route", "step": "fanout via C34.2 (GND)", "placed": 78, "vias": 48, "unrouted": 285}
+{"frame": 145, "t": 7178.7, "phase": "route", "step": "fanout via C35.2 (GND)", "placed": 78, "vias": 49, "unrouted": 285}
+{"frame": 146, "t": 7178.8, "phase": "route", "step": "fanout via C36.2 (GND)", "placed": 78, "vias": 50, "unrouted": 285}
+{"frame": 147, "t": 7178.8, "phase": "route", "step": "fanout via C37.2 (GND)", "placed": 78, "vias": 51, "unrouted": 285}
+{"frame": 148, "t": 7178.9, "phase": "route", "step": "fanout via C39.2 (GND)", "placed": 78, "vias": 52, "unrouted": 285}
+{"frame": 149, "t": 7178.9, "phase": "route", "step": "fanout via C43.2 (GND)", "placed": 78, "vias": 53, "unrouted": 285}
+{"frame": 150, "t": 7179.0, "phase": "route", "step": "fanout via C40.2 (GND)", "placed": 78, "vias": 54, "unrouted": 285}
+{"frame": 151, "t": 7179.0, "phase": "route", "step": "fanout via C41.2 (GND)", "placed": 78, "vias": 55, "unrouted": 285}
+{"frame": 152, "t": 7179.1, "phase": "route", "step": "fanout via C42.2 (GND)", "placed": 78, "vias": 56, "unrouted": 285}
+{"frame": 153, "t": 7179.2, "phase": "route", "step": "fanout via C80.2 (GND)", "placed": 78, "vias": 57, "unrouted": 285}
+{"frame": 154, "t": 7179.3, "phase": "route", "step": "fanout via C81.2 (GND)", "placed": 78, "vias": 58, "unrouted": 285}
+{"frame": 155, "t": 7179.3, "phase": "route", "step": "fanout via C2.2 (GND)", "placed": 78, "vias": 59, "unrouted": 285}
+{"frame": 156, "t": 7179.3, "phase": "route", "step": "fanout via C2.2 (GND)", "placed": 78, "vias": 60, "unrouted": 285}
+{"frame": 157, "t": 7179.4, "phase": "route", "step": "fanout via C3.2 (GND)", "placed": 78, "vias": 61, "unrouted": 285}
+{"frame": 158, "t": 7179.4, "phase": "route", "step": "fanout via C3.2 (GND)", "placed": 78, "vias": 62, "unrouted": 285}
+{"frame": 159, "t": 7179.5, "phase": "route", "step": "fanout via Y1.2 (GND)", "placed": 78, "vias": 63, "unrouted": 285}
+{"frame": 160, "t": 7179.6, "phase": "route", "step": "fanout via U1.3 (GND)", "placed": 78, "vias": 64, "unrouted": 285}
+{"frame": 161, "t": 7179.6, "phase": "route", "step": "fanout via Y1.4 (GND)", "placed": 78, "vias": 65, "unrouted": 285}
+{"frame": 162, "t": 7179.7, "phase": "route", "step": "GND: J1 shield vias", "placed": 78, "vias": 69, "unrouted": 289}
+{"frame": 163, "t": 7179.8, "phase": "route", "step": "GND: J2 shield vias", "placed": 78, "vias": 73, "unrouted": 293}
+{"frame": 164, "t": 7179.8, "phase": "route", "step": "GND: J10 shield vias", "placed": 78, "vias": 77, "unrouted": 297}
+{"frame": 165, "t": 7179.9, "phase": "route", "step": "fanout via C24.2 (GND)", "placed": 78, "vias": 78, "unrouted": 297}
+{"frame": 166, "t": 7180.0, "phase": "route", "step": "fanout via C25.2 (GND)", "placed": 78, "vias": 79, "unrouted": 297}
+{"frame": 167, "t": 7180.0, "phase": "route", "step": "fanout via C28.2 (GND)", "placed": 78, "vias": 80, "unrouted": 297}
+{"frame": 168, "t": 7180.1, "phase": "route", "step": "fanout via C29.2 (GND)", "placed": 78, "vias": 81, "unrouted": 297}
+{"frame": 169, "t": 7181.0, "phase": "route", "step": "RF: GND via fence along the coplanar antenna traces (10 vias)", "placed": 78, "vias": 91, "unrouted": 307}
+{"frame": 170, "t": 7181.1, "phase": "pour", "step": "VIN pour F.Cu: J20 -> bulk caps -> modem VBAT -> buck", "placed": 78, "vias": 91, "unrouted": 296}
+{"frame": 171, "t": 7580.5, "phase": "route", "step": "freerouting: /GNSS/GNSS_RESERVED_LINK", "placed": 78, "vias": 91, "unrouted": 295, "reconstructed": true}
+{"frame": 172, "t": 7580.6, "phase": "route", "step": "freerouting: /Host and flash/FLASH_WP", "placed": 78, "vias": 91, "unrouted": 294, "reconstructed": true}
+{"frame": 173, "t": 7580.7, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_TX", "placed": 78, "vias": 91, "unrouted": 293, "reconstructed": true}
+{"frame": 174, "t": 7580.8, "phase": "route", "step": "freerouting: /Host and flash/HOST_DCC", "placed": 78, "vias": 91, "unrouted": 292, "reconstructed": true}
+{"frame": 175, "t": 7580.8, "phase": "route", "step": "freerouting: /GNSS/GNSS_F9", "placed": 78, "vias": 91, "unrouted": 291, "reconstructed": true}
+{"frame": 176, "t": 7580.9, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_RTS", "placed": 78, "vias": 91, "unrouted": 290, "reconstructed": true}
+{"frame": 177, "t": 7581.0, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_DEBUG_TX", "placed": 78, "vias": 91, "unrouted": 289, "reconstructed": true}
+{"frame": 178, "t": 7581.1, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_DEBUG_RX", "placed": 78, "vias": 91, "unrouted": 288, "reconstructed": true}
+{"frame": 179, "t": 7581.2, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_RX", "placed": 78, "vias": 91, "unrouted": 287, "reconstructed": true}
+{"frame": 180, "t": 7581.2, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_NETWORK", "placed": 78, "vias": 91, "unrouted": 286, "reconstructed": true}
+{"frame": 181, "t": 7581.4, "phase": "route", "step": "freerouting: /Host and flash/HOST_XC2", "placed": 78, "vias": 91, "unrouted": 286, "reconstructed": true}
+{"frame": 182, "t": 7581.5, "phase": "route", "step": "freerouting: /Host and flash/FLASH_RESET", "placed": 78, "vias": 91, "unrouted": 285, "reconstructed": true}
+{"frame": 183, "t": 7581.6, "phase": "route", "step": "freerouting: /Host and flash/HOST_XL1", "placed": 78, "vias": 91, "unrouted": 285, "reconstructed": true}
+{"frame": 184, "t": 7581.7, "phase": "route", "step": "freerouting: /SIM2_IO", "placed": 78, "vias": 91, "unrouted": 283, "reconstructed": true}
+{"frame": 185, "t": 7581.8, "phase": "route", "step": "freerouting: MODEM_IO_1V8", "placed": 78, "vias": 93, "unrouted": 282, "reconstructed": true}
+{"frame": 186, "t": 7581.9, "phase": "route", "step": "freerouting: /SIM2_RST", "placed": 78, "vias": 93, "unrouted": 280, "reconstructed": true}
+{"frame": 187, "t": 7582.0, "phase": "route", "step": "freerouting: /SIM2_CLK", "placed": 78, "vias": 93, "unrouted": 278, "reconstructed": true}
+{"frame": 188, "t": 7582.0, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_CTS", "placed": 78, "vias": 93, "unrouted": 277, "reconstructed": true}
+{"frame": 189, "t": 7582.1, "phase": "route", "step": "freerouting: /Host and flash/HOST_XC1", "placed": 78, "vias": 93, "unrouted": 277, "reconstructed": true}
+{"frame": 190, "t": 7582.2, "phase": "route", "step": "freerouting: /SIM1_IO", "placed": 78, "vias": 93, "unrouted": 275, "reconstructed": true}
+{"frame": 191, "t": 7582.3, "phase": "route", "step": "freerouting: /SIM1_CLK", "placed": 78, "vias": 93, "unrouted": 273, "reconstructed": true}
+{"frame": 192, "t": 7582.4, "phase": "route", "step": "freerouting: /SIM1_RST", "placed": 78, "vias": 93, "unrouted": 271, "reconstructed": true}
+{"frame": 193, "t": 7582.4, "phase": "route", "step": "freerouting: /Modem and SIM/SIM2_RST_RAW", "placed": 78, "vias": 95, "unrouted": 270, "reconstructed": true}
+{"frame": 194, "t": 7582.5, "phase": "route", "step": "freerouting: /Modem and SIM/SIM2_CLK_RAW", "placed": 78, "vias": 97, "unrouted": 269, "reconstructed": true}
+{"frame": 195, "t": 7582.7, "phase": "route", "step": "freerouting: /CARRIER_MODEM_DEBUG_RX", "placed": 78, "vias": 97, "unrouted": 268, "reconstructed": true}
+{"frame": 196, "t": 7582.8, "phase": "route", "step": "freerouting: /GNSS/GNSS_G7", "placed": 78, "vias": 99, "unrouted": 267, "reconstructed": true}
+{"frame": 197, "t": 7582.9, "phase": "route", "step": "freerouting: /Modem and SIM/SIM2_IO_RAW", "placed": 78, "vias": 101, "unrouted": 266, "reconstructed": true}
+{"frame": 198, "t": 7583.0, "phase": "route", "step": "freerouting: /CARRIER_MODEM_DEBUG_TX", "placed": 78, "vias": 101, "unrouted": 265, "reconstructed": true}
+{"frame": 199, "t": 7583.1, "phase": "route", "step": "freerouting: /Host and flash/HOST_DECD", "placed": 78, "vias": 101, "unrouted": 262, "reconstructed": true}
+{"frame": 200, "t": 7583.1, "phase": "route", "step": "freerouting: /Host and flash/HOST_RESET_IC", "placed": 78, "vias": 101, "unrouted": 260, "reconstructed": true}
+{"frame": 201, "t": 7583.2, "phase": "route", "step": "freerouting: /Host and flash/HOST_XL2", "placed": 78, "vias": 101, "unrouted": 260, "reconstructed": true}
+{"frame": 202, "t": 7583.3, "phase": "route", "step": "freerouting: /MODEM_USB_VBUS", "placed": 78, "vias": 102, "unrouted": 259, "reconstructed": true}
+{"frame": 203, "t": 7583.4, "phase": "route", "step": "freerouting: /MODEM_USB_DP", "placed": 78, "vias": 103, "unrouted": 258, "reconstructed": true}
+{"frame": 204, "t": 7583.4, "phase": "route", "step": "freerouting: /MODEM_USB_DN", "placed": 78, "vias": 104, "unrouted": 257, "reconstructed": true}
+{"frame": 205, "t": 7583.5, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_UART_RX", "placed": 78, "vias": 105, "unrouted": 256, "reconstructed": true}
+{"frame": 206, "t": 7583.6, "phase": "route", "step": "freerouting: /SIM2_VOUT", "placed": 78, "vias": 106, "unrouted": 255, "reconstructed": true}
+{"frame": 207, "t": 7583.7, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_POWERKEY", "placed": 78, "vias": 108, "unrouted": 254, "reconstructed": true}
+{"frame": 208, "t": 7583.8, "phase": "route", "step": "freerouting: /Carrier pads/GPIO4", "placed": 78, "vias": 108, "unrouted": 253, "reconstructed": true}
+{"frame": 209, "t": 7583.9, "phase": "route", "step": "freerouting: /Host and flash/HOST_DECA", "placed": 78, "vias": 109, "unrouted": 248, "reconstructed": true}
+{"frame": 210, "t": 7583.9, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_STATUS", "placed": 78, "vias": 112, "unrouted": 247, "reconstructed": true}
+{"frame": 211, "t": 7584.0, "phase": "route", "step": "freerouting: /Carrier pads/GPIO3", "placed": 78, "vias": 113, "unrouted": 246, "reconstructed": true}
+{"frame": 212, "t": 7584.1, "phase": "route", "step": "freerouting: /Carrier pads/HOST_SWDIO", "placed": 78, "vias": 114, "unrouted": 245, "reconstructed": true}
+{"frame": 213, "t": 7584.2, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_SPI_MOSI", "placed": 78, "vias": 114, "unrouted": 244, "reconstructed": true}
+{"frame": 214, "t": 7584.3, "phase": "route", "step": "freerouting: /Carrier pads/GPIO1_AIN1", "placed": 78, "vias": 115, "unrouted": 243, "reconstructed": true}
+{"frame": 215, "t": 7584.3, "phase": "route", "step": "freerouting: /Carrier pads/HOST_SWDCLK", "placed": 78, "vias": 115, "unrouted": 242, "reconstructed": true}
+{"frame": 216, "t": 7584.4, "phase": "route", "step": "freerouting: /Carrier pads/GPIO0_AIN0", "placed": 78, "vias": 116, "unrouted": 241, "reconstructed": true}
+{"frame": 217, "t": 7584.5, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_SPI_CS", "placed": 78, "vias": 119, "unrouted": 240, "reconstructed": true}
+{"frame": 218, "t": 7584.6, "phase": "route", "step": "freerouting: /Host and flash/FLASH_MOSI", "placed": 78, "vias": 121, "unrouted": 239, "reconstructed": true}
+{"frame": 219, "t": 7584.7, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_SPI_MISO", "placed": 78, "vias": 121, "unrouted": 238, "reconstructed": true}
+{"frame": 220, "t": 7584.8, "phase": "route", "step": "freerouting: /Carrier pads/HOST_nRESET", "placed": 78, "vias": 122, "unrouted": 235, "reconstructed": true}
+{"frame": 221, "t": 7584.9, "phase": "route", "step": "freerouting: /Modem and SIM/SIM1_IO_RAW", "placed": 78, "vias": 125, "unrouted": 234, "reconstructed": true}
+{"frame": 222, "t": 7584.9, "phase": "route", "step": "freerouting: /Modem and SIM/SIM1_CLK_RAW", "placed": 78, "vias": 128, "unrouted": 233, "reconstructed": true}
+{"frame": 223, "t": 7585.0, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_SPI_SCK", "placed": 78, "vias": 129, "unrouted": 232, "reconstructed": true}
+{"frame": 224, "t": 7585.1, "phase": "route", "step": "freerouting: /Host and flash/HOST_MODEM_NETWORK", "placed": 78, "vias": 133, "unrouted": 231, "reconstructed": true}
+{"frame": 225, "t": 7585.2, "phase": "route", "step": "freerouting: /Modem and SIM/SIM1_RST_RAW", "placed": 78, "vias": 136, "unrouted": 230, "reconstructed": true}
+{"frame": 226, "t": 7585.3, "phase": "route", "step": "freerouting: /SIM2_DET", "placed": 78, "vias": 137, "unrouted": 229, "reconstructed": true}
+{"frame": 227, "t": 7585.4, "phase": "route", "step": "freerouting: /Carrier pads/GPIO2", "placed": 78, "vias": 139, "unrouted": 228, "reconstructed": true}
+{"frame": 228, "t": 7585.5, "phase": "route", "step": "freerouting: /Host and flash/HOST_MODEM_TX", "placed": 78, "vias": 143, "unrouted": 227, "reconstructed": true}
+{"frame": 229, "t": 7585.6, "phase": "route", "step": "freerouting: /Host and flash/HOST_MODEM_RX", "placed": 78, "vias": 145, "unrouted": 226, "reconstructed": true}
+{"frame": 230, "t": 7585.6, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_I2C_SDA", "placed": 78, "vias": 147, "unrouted": 224, "reconstructed": true}
+{"frame": 231, "t": 7585.7, "phase": "route", "step": "freerouting: /Modem and SIM/MODEM_nRESET", "placed": 78, "vias": 150, "unrouted": 223, "reconstructed": true}
+{"frame": 232, "t": 7585.8, "phase": "route", "step": "freerouting: /Host and flash/HOST_MODEM_CTS", "placed": 78, "vias": 152, "unrouted": 222, "reconstructed": true}
+{"frame": 233, "t": 7585.9, "phase": "route", "step": "freerouting: /Host and flash/FLASH_SCK", "placed": 78, "vias": 156, "unrouted": 221, "reconstructed": true}
+{"frame": 234, "t": 7586.0, "phase": "route", "step": "freerouting: /Host and flash/HOST_MODEM_RTS", "placed": 78, "vias": 158, "unrouted": 220, "reconstructed": true}
+{"frame": 235, "t": 7586.1, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_I2C_SCL", "placed": 78, "vias": 161, "unrouted": 218, "reconstructed": true}
+{"frame": 236, "t": 7586.3, "phase": "route", "step": "freerouting: /SIM1_VOUT", "placed": 78, "vias": 162, "unrouted": 216, "reconstructed": true}
+{"frame": 237, "t": 7586.4, "phase": "route", "step": "freerouting: /Host and flash/FLASH_MISO", "placed": 78, "vias": 164, "unrouted": 215, "reconstructed": true}
+{"frame": 238, "t": 7586.5, "phase": "route", "step": "freerouting: /Host and flash/HOST_MODEM_STATUS", "placed": 78, "vias": 167, "unrouted": 214, "reconstructed": true}
+{"frame": 239, "t": 7586.6, "phase": "route", "step": "freerouting: /GNSS/GNSS_HOST_TX", "placed": 78, "vias": 170, "unrouted": 213, "reconstructed": true}
+{"frame": 240, "t": 7586.6, "phase": "route", "step": "freerouting: /GNSS/GNSS_HOST_RX", "placed": 78, "vias": 172, "unrouted": 212, "reconstructed": true}
+{"frame": 241, "t": 7586.8, "phase": "route", "step": "freerouting: /Modem interface/HOST_MODEM_RESET", "placed": 78, "vias": 174, "unrouted": 210, "reconstructed": true}
+{"frame": 242, "t": 7586.8, "phase": "route", "step": "freerouting: /Modem interface/HOST_MODEM_POWERKEY", "placed": 78, "vias": 176, "unrouted": 208, "reconstructed": true}
+{"frame": 243, "t": 7587.0, "phase": "route", "step": "freerouting: /Host and flash/FLASH_CS", "placed": 78, "vias": 179, "unrouted": 206, "reconstructed": true}
+{"frame": 244, "t": 7587.1, "phase": "route", "step": "freerouting: /SIM1_DET_N", "placed": 78, "vias": 181, "unrouted": 204, "reconstructed": true}
+{"frame": 245, "t": 7587.2, "phase": "route", "step": "freerouting: /GPIO5", "placed": 78, "vias": 182, "unrouted": 203, "reconstructed": true}
+{"frame": 246, "t": 7587.3, "phase": "route", "step": "freerouting: /Carrier pads/CARRIER_UART_TX", "placed": 78, "vias": 184, "unrouted": 202, "reconstructed": true}
+{"frame": 247, "t": 7594.7, "phase": "route", "step": "autorouted vias moved out of SMD pads (8 moved, 2 left)", "placed": 78, "vias": 184, "unrouted": 202}
+{"frame": 248, "t": 7596.8, "phase": "pour", "step": "In1 solid GND reference plane", "placed": 78, "vias": 184, "unrouted": 123}
+{"frame": 249, "t": 7597.1, "phase": "pour", "step": "In3 VDD_HOST_1V8 plane", "placed": 78, "vias": 184, "unrouted": 105}
+{"frame": 250, "t": 7598.5, "phase": "pour", "step": "F.Cu GND pour (coplanar ground for RF)", "placed": 78, "vias": 184, "unrouted": 4}
+{"frame": 251, "t": 7599.9, "phase": "pour", "step": "In2/In4/B.Cu GND fill", "placed": 78, "vias": 184, "unrouted": 0}
+{"frame": 252, "t": 7604.0, "phase": "route", "step": "silkscreen: reference designators hidden (kept on F.Fab)", "placed": 78, "vias": 184, "unrouted": 0}

@@ -1,0 +1,306 @@
+{
+ "contestant": "claudemax-tsc-1",
+ "tool": "tscircuit 0.0.3350 (@tscircuit/core 0.0.2531 pack layout + @tscircuit/capacity-autorouter 0.0.1178), circuit-json-to-kicad 0.0.285 export, pcbnew import onto the input board",
+ "final_tscircuit_run": "x0",
+ "tscircuit_run_stats": {
+  "secs": 126.743,
+  "components": 78,
+  "traces": 315,
+  "vias": 224,
+  "pours": 32,
+  "errors": 65,
+  "errorTypes": [
+   "pcb_trace_error",
+   "pcb_via_trace_clearance_error"
+  ]
+ },
+ "drc": {
+  "errors": 89,
+  "warnings": 92,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "by_type": {
+   "items_not_allowed/error": 26,
+   "clearance/error": 58,
+   "copper_edge_clearance/error": 5,
+   "silk_overlap/warning": 24,
+   "silk_over_copper/warning": 52,
+   "copper_sliver/warning": 16
+  },
+  "command": "kicad-cli pcb drc --severity-all --schematic-parity --format json"
+ },
+ "board": {
+  "outline_mm": [
+   33.0,
+   31.0
+  ],
+  "area_mm2": 1023.0,
+  "layers": 6,
+  "footprints": 78,
+  "all_parts_top": true,
+  "j20_pinned_at_board_centre": true
+ },
+ "routing": {
+  "vias": 224,
+  "track_length_mm": 2093.1,
+  "via_size_mm": "0.36/0.15",
+  "gnd_zones": "tscircuit copper pours on F.Cu, In1.Cu, In4.Cu, B.Cu",
+  "gnd_zone_pieces": 32
+ },
+ "rf": {
+  "LTE_ANT": {
+   "length_mm": 4.03,
+   "vias": 0,
+   "widths": [
+    0.199
+   ],
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  "GNSS_ANT": {
+   "length_mm": 14.55,
+   "vias": 2,
+   "widths": [
+    0.1
+   ],
+   "layers": [
+    "F.Cu",
+    "In3.Cu"
+   ]
+  },
+  "HOST_RF": {
+   "length_mm": 7.03,
+   "vias": 0,
+   "widths": [
+    0.1
+   ],
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  "RF_MATCH1": {
+   "length_mm": 4.15,
+   "vias": 0,
+   "widths": [
+    0.1,
+    0.199
+   ],
+   "layers": [
+    "F.Cu"
+   ]
+  },
+  "RF_MATCH2": {
+   "length_mm": 4.81,
+   "vias": 2,
+   "widths": [
+    0.199
+   ],
+   "layers": [
+    "B.Cu",
+    "F.Cu"
+   ]
+  },
+  "BLE_UFL": {
+   "length_mm": 5.53,
+   "vias": 0,
+   "widths": [
+    0.199
+   ],
+   "layers": [
+    "F.Cu"
+   ]
+  }
+ },
+ "decoupling_median_mm": 6.3,
+ "decoupling_per_cap": {
+  "C31": [
+   2.53,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C34": [
+   3.55,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C80": [
+   2.75,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C8": [
+   2.72,
+   "U1",
+   "VIN"
+  ],
+  "C37": [
+   6.3,
+   "U5",
+   "HOST_DECA"
+  ],
+  "C22": [
+   5.69,
+   "U3",
+   "MODEM_IO_1V8"
+  ],
+  "C81": [
+   4.69,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C6": [
+   4.58,
+   "U1",
+   "VIN"
+  ],
+  "C5": [
+   6.58,
+   "U1",
+   "VIN"
+  ],
+  "C43": [
+   3.11,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C39": [
+   7.17,
+   "U5",
+   "HOST_DECA"
+  ],
+  "C9": [
+   3.27,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C4": [
+   7.81,
+   "U1",
+   "VIN"
+  ],
+  "C26": [
+   9.17,
+   "U3",
+   "SIM1_VOUT"
+  ],
+  "C33": [
+   4.67,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C44": [
+   6.51,
+   "U5",
+   "HOST_RESET_IC"
+  ],
+  "C3": [
+   11.15,
+   "U1",
+   "VIN"
+  ],
+  "C35": [
+   6.9,
+   "U5",
+   "HOST_DECD"
+  ],
+  "C36": [
+   10.0,
+   "U5",
+   "HOST_DECA"
+  ],
+  "C7": [
+   8.65,
+   "U1",
+   "VIN"
+  ],
+  "C32": [
+   4.02,
+   "U5",
+   "VDD_HOST_1V8"
+  ],
+  "C30": [
+   5.36,
+   "U8",
+   "VDD_HOST_1V8"
+  ],
+  "C2": [
+   6.45,
+   "U3",
+   "VIN"
+  ],
+  "C1": [
+   11.42,
+   "U1",
+   "VIN"
+  ]
+ },
+ "frames": {
+  "count": 260,
+  "reconstructed": true,
+  "dir": "frames/"
+ },
+ "wall_clock_min": 97.1,
+ "cost_usd": {
+  "heypcb": 0.0,
+  "note": "no paid service used; LLM token cost not metered here"
+ },
+ "final_checks": {
+  "footprints": 78,
+  "bottom_side": [],
+  "j20_pos_mm": [
+   100.0,
+   100.0
+  ],
+  "j20_rot": 0.0,
+  "edge_items": 4,
+  "outline_mm": [
+   33.1,
+   31.1
+  ],
+  "min_courtyard_to_castellation_pad_mm": [
+   0.658,
+   "C8"
+  ],
+  "zones": [
+   [
+    "F.Cu",
+    "GND"
+   ],
+   [
+    "F.Cu",
+    "GND"
+   ],
+   [
+    "F.Cu",
+    "GND"
+   ]
+  ],
+  "n_zones": 32
+ },
+ "visual_verdict": [
+  "Placement reads cleanly: modem U3 hard against the left keep-in, host U5 (with Y1) top-right, GNSS U10 and flash U8 down the right column, LTE U.FL J1 in the top-left corner beside U3's antenna pin, BLE matching chain along the top edge, buck U1/L1 and bulk caps along the bottom; all parts inside the castellation keep-in, no courtyard overlaps. Packer artifact: the 32 kHz crystal Y2 landed bottom-left, ~20 mm from U5.",
+  "Routing is complete (0 unconnected, schematic parity 0) but machine-looking: a dense via fan-out around U5/U10, long diagonal runs, signals threading under U3, mostly 0.1-0.127 mm tracks; tscircuit GND floods on F.Cu/In1/In4/B.Cu tidy it up.",
+  "RF is now mostly sound (LTE 4.0 mm, HOST_RF, RF_MATCH1 and BLE_UFL short and via-free) but RF_MATCH2 and GNSS (14.6 mm) still take 2 vias; decoupling caps sit 1-12 mm from their pins (median 6.3 mm) and Y2's long XL traces need a manual fix before fab."
+ ],
+ "method": [
+  "Circuit written in tscircuit (tsc/gen.ts + tsc/runs/P5.json) from the input board: 78 chips with custom footprints built from the exact KiCad pad geometry (pad numbers kept, U10 ball names as pin labels, L1 custom polygon pads), 86 routed nets, RF50 traces 0.199 mm.",
+  "Placement: tscircuit pcbPack inside one subcircuit group whose width/height (29.3x27.3) is the castellation keep-in minus a 0.35 mm courtyard inset; pack gap 0.8 mm (0.1 mm real courtyard gap). J20 is the only pinned part (board centre, token courtyard so the packer does not treat the ring as one solid box).",
+  "The packer always seeds its first part at the group origin, which would put the 18 mm modem dead centre and leave no room for U5. U3 sits alone in a one-part group with pcbMarginRight=11.0 mm so the packer's own seed lands it on the left. The packer orders parts by pad count, so the BLE matching network is split into two 3-part groups (L4/C40/L5, C41/L6/C42): they pack after the flash and before J2, which then lands on the chain. Everything else is packed automatically (most pads first, minimum squared distance to its nets).",
+  "Routing: tscircuit capacity autorouter, 6 layers, min track 0.1, clearance 0.1, via 0.36/0.15 (0.36 instead of 0.30 so trace-to-drill clearance meets the 0.2 mm hole rule), routeRemaining. GND copper pours (tscircuit <copperpour>) on top, inner1, inner4, bottom, 0.2 mm clearance.",
+  "Export with circuit-json-to-kicad, then pcbnew import onto the input board: footprint position/rotation, tracks, vias, pour outlines+fills and Edge.Cuts copied 1:1; every copper pad verified to land on its tscircuit pad (max error 0.0 mm). Pour fills arrive as thousands of triangles and were unioned back into the same polygons (area unchanged)."
+ ],
+ "tool_could": [
+  "6-layer board, exact custom footprints incl. polygon pads and castellated plated holes, pinned J20 on the board edge.",
+  "Fully automatic placement of 77 parts with bounded pack + courtyard-aware gaps; complete autorouting of all 315 connections in ~2.5 min; copper pours.",
+  "Clean hand-off to KiCad: 0 unconnected, 0 schematic-parity differences after import."
+ ],
+ "tool_couldnt": [
+  "No per-net clearance: RF50 needs 0.15 mm, router uses one value; global 0.125/0.15 made the router emit shorting tracks, so ~75-80 RF50 clearance errors remain.",
+  "maxViaCount=0 on RF traces is only reported after routing, not enforced; routingPhaseIndex/autoroutingphase for RF had no visible effect. Antenna nets keep 2 vias each.",
+  "Footprint keepouts: tscircuit rotates keepout centres but not their width/height; even rotation-proof square tiles made the router produce shorts, so the U.FL body keepouts were left to KiCad (~41 'items not allowed', GND tracks under the U.FL bodies).",
+  "Packer: first part always at the group origin, 'first_to_last' actually sorts by ascending pad count, multi-part groups collide pad-by-pad (parts fall into gaps of LGA/QFN pad fields), asymmetric margins on a single part are applied inconsistently; J20 pad positions cannot attract parts. Any extra functional grouping (BLE chain, decoupling clusters) made the greedy packer fail.",
+  "Castellations: router runs GND tracks along the board edge between adjacent GND castellations (7 copper-edge errors).",
+  "circuit-json-to-kicad needs the missing 'polygon-clipping' package (stubbed locally; only used for multi-outline boards) and triangulates pour fills."
+ ]
+}

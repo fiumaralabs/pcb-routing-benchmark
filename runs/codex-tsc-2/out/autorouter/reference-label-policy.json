@@ -1,0 +1,7 @@
+{
+  "source": "attempts/repair26/labels-silk-clear.json",
+  "preserved_reference_data": true,
+  "unplaced_reference_layer": "F.Fab",
+  "fabrication_positions": "native component packing centers",
+  "hide_unplaced_silkscreen": true
+}
